@@ -1,0 +1,17 @@
+{
+  "title": "Tin nhắn báo tạm hoãn xuất cảnh vì nợ thuế",
+  "caption": "Từ 27/11, Thuế TP Hà Nội bắt đầu gửi tin nhắn SMS mang tên THUE_HANOI tới người nộp thuế đã hoặc sắp bị tạm hoãn xuất cảnh – gửi cho chủ doanh nghiệp/người đại diện pháp luật, chủ hộ và cá nhân kinh doanh. Theo Cục Thuế, đến 31/10 cả nước đã có hơn 250.000 thông báo tạm hoãn xuất cảnh, trong đó hơn 240.000 trường hợp là chủ doanh nghiệp, hộ kinh doanh không hoạt động tại địa chỉ đăng ký. SMS chỉ là kênh nhắc nhở bổ sung: không nhận tin không có nghĩa là không bị tạm hoãn. Nên tự tra cứu trên eTax Mobile hoặc cổng thông tin chính thức của ngành Thuế trước khi đi nước ngoài, và cập nhật số điện thoại, email đã đăng ký thuế. Bạn đã từng kiểm tra chưa? 👇\nNguồn: Thanh Niên, Dân trí. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#thue", "#tamhoanxuatcanh", "#etax", "#tintuc"],
+  "sources": [
+    { "name": "Thanh Niên", "title": "Thuế chính thức nhắn tin thông báo về tạm hoãn xuất cảnh", "url": "https://thanhnien.vn/thue-chinh-thuc-nhan-tin-thong-bao-ve-tam-hoan-xuat-canh-18526112821452582.htm", "date": "28/11/2026" },
+    { "name": "Dân trí", "title": "Thuế TP Hà Nội nhắn tin SMS báo tạm hoãn xuất cảnh cho người nợ thuế", "url": "https://dantri.com.vn/kinh-doanh/thue-tp-ha-noi-nhan-tin-sms-bao-tam-hoan-xuat-canh-cho-nguoi-no-thue-20261129110520753.htm", "date": "29/11/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Nợ thuế? Có thể nhận tin nhắn này", "voice": "Nợ thuế, bạn có thể sắp nhận một tin nhắn quan trọng." },
+    { "type": "stat", "label": "Thông báo tạm hoãn xuất cảnh", "value": "250.000+", "unit": "trường hợp cả nước", "note": "Theo Cục Thuế, tính đến 31/10", "voice": "Theo Cục Thuế, đến cuối tháng mười, cả nước đã có hơn hai trăm năm mươi nghìn thông báo tạm hoãn xuất cảnh liên quan đến thuế." },
+    { "type": "points", "heading": "Có gì mới?", "items": ["Thuế Hà Nội nhắn tin từ 27/11", "Tên người gửi: THUE_HANOI", "Gửi chủ doanh nghiệp, hộ kinh doanh"], "voice": "Từ ngày hai mươi bảy tháng mười một, Thuế Hà Nội bắt đầu gửi tin nhắn mang tên THUẾ HÀ NỘI tới chủ doanh nghiệp, chủ hộ và cá nhân kinh doanh thuộc diện tạm hoãn." },
+    { "type": "points", "heading": "Ai bị nhiều nhất?", "items": ["Hơn 240.000 ca: không hoạt động tại địa chỉ đăng ký", "Gần 30.000 người đã nộp đủ"], "voice": "Phần lớn, hơn hai trăm bốn mươi nghìn trường hợp, là doanh nghiệp, hộ kinh doanh không còn hoạt động tại địa chỉ đã đăng ký." },
+    { "type": "points", "heading": "Nên lưu ý", "items": ["Không nhận tin vẫn có thể bị hoãn", "Tự tra cứu trên eTax Mobile", "Cập nhật số điện thoại, email"], "voice": "Lưu ý, không nhận tin nhắn vẫn có thể bị tạm hoãn. Hãy tự tra cứu trên eTax Mobile trước khi ra nước ngoài, và cập nhật số điện thoại, email đã đăng ký thuế." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Xăng giảm hơn 7.600 đồng/lít, dầu thế giới bật tăng",
+  "caption": "Sau 6 kỳ điều hành liên tiếp từ 1/11 đến 26/11, xăng E5 RON92 đã giảm tổng cộng 7.630 đồng/lít, xăng RON95 giảm 6.680 đồng/lít. Từ 15h ngày 26/11, giá trần E5 RON92 là 18.391 đồng/lít, E10 RON95-III 19.056 đồng/lít, dầu diesel 24.965 đồng/lít. Tuy vậy, tuần qua dầu Brent tăng khoảng 3%, chốt tuần ở 95,44 USD/thùng do lo ngại nguồn cung Trung Đông; OPEC+ họp tối 29/11 bàn chính sách sản lượng 2027. Giá xăng kỳ tới còn tùy diễn biến thế giới. Bạn đổ xăng mỗi tuần hết bao nhiêu? 👇\nNguồn: Dân trí, Báo Chính phủ. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#taichinh", "#giaxang", "#xangdau", "#tintuc"],
+  "sources": [
+    { "name": "Dân trí", "title": "Giá xăng đã giảm hơn 7.600 đồng/lít chỉ trong gần một tháng", "url": "https://dantri.com.vn/kinh-doanh/gia-xang-da-giam-hon-7600-donglit-chi-trong-gan-mot-thang-20261127093827246.htm", "date": "27/11/2026" },
+    { "name": "Báo Chính phủ", "title": "Giá xăng dầu tiếp tục giảm", "url": "https://baochinhphu.vn/gia-xang-dau-tiep-tuc-giam-102261126150028394.htm", "date": "26/11/2026" },
+    { "name": "Dân trí", "title": "Giá dầu hôm nay 29/11: Brent vượt 95 USD/thùng, chờ phán quyết từ OPEC+", "url": "https://dantri.com.vn/kinh-doanh/gia-dau-hom-nay-2911-brent-vuot-95-usdthung-cho-phan-quyet-tu-opec-20261129064910284.htm", "date": "29/11/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Xăng rẻ hơn 7.600 đồng mỗi lít?", "voice": "Chưa đầy một tháng, mỗi lít xăng rẻ đi hơn bảy nghìn sáu trăm đồng." },
+    { "type": "stat", "label": "Xăng E5 RON92 (giá trần)", "value": "18.391", "unit": "đồng/lít", "change": "-7.630", "note": "Tổng giảm sau 6 kỳ, từ 1/11 đến 26/11", "voice": "Sau sáu kỳ giảm liên tiếp, xăng E năm RON chín hai còn khoảng mười tám nghìn ba trăm đồng một lít, giảm tổng cộng bảy nghìn sáu trăm ba mươi đồng." },
+    { "type": "chart", "heading": "Mức giảm từ 1/11 (đồng/lít)", "bars": [{ "label": "E5 RON92", "value": 7630 }, { "label": "RON95", "value": 6680 }, { "label": "Diesel", "value": 5280 }], "unit": "đồng/lít", "voice": "Xăng RON chín lăm giảm sáu nghìn sáu trăm tám mươi đồng, dầu diesel giảm năm nghìn hai trăm tám mươi đồng mỗi lít." },
+    { "type": "points", "heading": "Nhưng dầu thế giới tăng lại", "items": ["Brent tăng khoảng 3% trong tuần", "Chốt tuần 95,44 USD/thùng", "OPEC+ họp tối 29/11"], "voice": "Nhưng tuần qua, dầu Brent tăng khoảng ba phần trăm, lên hơn chín mươi lăm đô la một thùng, do lo ngại nguồn cung Trung Đông. Tối nay, OPEC cộng họp bàn sản lượng năm hai nghìn không trăm hai mươi bảy." },
+    { "type": "points", "heading": "Nên lưu ý", "items": ["Giá xăng điều chỉnh theo kỳ", "Kỳ tới tùy diễn biến thế giới", "Theo dõi thông báo chính thức"], "voice": "Giá xăng trong nước điều chỉnh theo từng kỳ, nên kỳ tới tăng hay giảm còn tùy giá thế giới. Hãy theo dõi thông báo chính thức của liên bộ." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}
