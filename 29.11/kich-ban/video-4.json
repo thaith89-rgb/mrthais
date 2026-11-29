@@ -1,0 +1,18 @@
+{
+  "title": "Từ 2027, hàng \"Made in Vietnam\" phải đạt tiêu chí gì?",
+  "caption": "Nghị định 384/2026/NĐ-CP của Chính phủ về xác định xuất xứ Việt Nam với hàng sản xuất, lưu thông trong nước có hiệu lực từ 1/1/2027. Hàng dùng nguyên liệu nhập muốn ghi xuất xứ Việt Nam phải chuyển đổi mã số hàng hóa ở cấp 4 số, hoặc đạt hàm lượng giá trị Việt Nam tối thiểu 30% trên giá xuất xưởng. Các công đoạn đơn giản như đóng gói, dán nhãn, chia lô, lắp ráp đơn giản không đủ để tạo xuất xứ. Doanh nghiệp tự công bố, không cần xin giấy chứng nhận, nhưng phải lưu hồ sơ chứng minh khi cơ quan chức năng hậu kiểm. Bạn có hay xem nhãn xuất xứ khi mua hàng? 👇\nNguồn: Dân trí, Bộ Công Thương, VietnamPlus. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#madeinvietnam", "#hangviet", "#chinhsachmoi", "#tintuc"],
+  "sources": [
+    { "name": "Dân trí", "title": "Từ năm 2027, hàng hóa cần điều kiện gì mới được gắn mác \"Made in Vietnam\"?", "url": "https://dantri.com.vn/kinh-doanh/tu-nam-2027-hang-hoa-can-dieu-kien-gi-moi-duoc-gan-mac-made-in-vietnam-20261129102811479.htm", "date": "29/11/2026" },
+    { "name": "Bộ Công Thương", "title": "Nhận diện và bảo vệ hàng hoá có xuất xứ Việt Nam: Bước đột phá từ Nghị định số 384/2026/NĐ-CP", "url": "https://moit.gov.vn/tin-tuc/nhan-dien-va-bao-ve-hang-hoa-co-xuat-xu-viet-nam-buoc-dot-pha-tu-nghi-dinh-so-384-2026-nd-cp.html", "date": "10/11/2026" },
+    { "name": "VietnamPlus", "title": "Quy định xác định xuất xứ Việt Nam với hàng hóa sản xuất, lưu thông trong nước", "url": "https://www.vietnamplus.vn/quy-dinh-xac-dinh-xuat-xu-viet-nam-voi-hang-hoa-san-xuat-luu-thong-trong-nuoc-post1141275.vnp", "date": "10/10/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Dán nhãn thôi chưa đủ là hàng Việt", "voice": "Từ năm sau, chỉ dán nhãn thôi thì chưa đủ để là hàng Việt." },
+    { "type": "stat", "label": "Hàm lượng giá trị Việt Nam tối thiểu", "value": "30%", "unit": "trên giá xuất xưởng", "note": "Nghị định 384/2026 – hiệu lực từ 1/1/2027", "voice": "Theo Nghị định ba trăm tám mươi tư của Chính phủ, từ một tháng một năm hai nghìn không trăm hai mươi bảy, hàng dùng nguyên liệu nhập muốn ghi xuất xứ Việt Nam cần đạt ít nhất ba mươi phần trăm giá trị Việt Nam." },
+    { "type": "points", "heading": "Hai cách đạt chuẩn", "items": ["Giá trị Việt Nam từ 30%", "Hoặc chuyển đổi mã hàng hóa cấp 4 số", "Chi phí R&D, thiết kế được tính"], "voice": "Doanh nghiệp chọn một trong hai cách: đạt từ ba mươi phần trăm giá trị Việt Nam, hoặc sản xuất làm thay đổi mã hàng hóa ở cấp bốn số." },
+    { "type": "points", "heading": "Không tạo xuất xứ", "items": ["Đóng gói, dán nhãn", "Chia lô, phân loại", "Lắp ráp đơn giản"], "voice": "Các công đoạn đơn giản như đóng gói, dán nhãn, chia lô hay lắp ráp đơn giản không được tính để gắn mác hàng Việt." },
+    { "type": "points", "heading": "Nên lưu ý", "items": ["Doanh nghiệp tự công bố, không cần giấy", "Phải lưu hồ sơ khi hậu kiểm", "Nhãn cũ dùng đến hết hạn sử dụng"], "voice": "Doanh nghiệp tự công bố, không cần xin giấy chứng nhận, nhưng phải lưu hồ sơ để chứng minh khi bị kiểm tra. Hàng đã dán nhãn đúng trước năm hai nghìn không trăm hai mươi bảy được dùng đến hết hạn." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}

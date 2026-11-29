@@ -1,0 +1,17 @@
+{
+  "title": "Vì sao vé máy bay Tết ngày càng đắt?",
+  "caption": "Vé khứ hồi TP.HCM – Huế dịp Tết (đi 28 Tết, về 14/2/2027) có trường hợp đã trên 10 triệu đồng/người gồm thuế phí (ví dụ được Dân trí ghi nhận). Vì sao? Khách dồn về quê vài ngày trước Tết, chiều ngược lại gần như trống (Tết 2025, có ngày tỷ lệ đặt chỗ TP.HCM – Huế 99,31% trong khi chiều về chỉ 12,2%); vé rẻ bán hết sớm; hãng khó tăng tàu bay khi 17 chiếc A321neo phải dừng khai thác dài hạn do thiếu động cơ. Nguồn cung vẫn tăng: Vietnam Airlines Group mở gần 3,7 triệu chỗ (+11%), Vietjet 3,1 triệu vé (+6%). Bạn đã đặt vé Tết chưa? 👇\nNguồn: Dân trí, VietnamPlus. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#vemaybay", "#vetet", "#tet2027", "#tintuc"],
+  "sources": [
+    { "name": "Dân trí", "title": "Vì sao giá vé máy bay ngày càng đắt, nhất là dịp Tết?", "url": "https://dantri.com.vn/kinh-doanh/vi-sao-gia-ve-may-bay-ngay-cang-dat-nhat-la-dip-tet-20261129130836220.htm", "date": "29/11/2026" },
+    { "name": "VietnamPlus", "title": "Vietnam Airlines mở bán gần 3,7 triệu vé máy bay Tết Nguyên đán 2027", "url": "https://www.vietnamplus.vn/vietnam-airlines-mo-ban-gan-37-trieu-ve-may-bay-tet-nguyen-dan-2027-post1131268.vnp", "date": "20/08/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Vé Tết khứ hồi hơn 10 triệu?", "voice": "Một vé máy bay Tết khứ hồi có thể hơn mười triệu đồng." },
+    { "type": "stat", "label": "Khứ hồi TP.HCM – Huế dịp Tết", "value": "10+", "unit": "triệu đồng/người", "note": "Một ví dụ Dân trí ghi nhận, đã gồm thuế phí", "voice": "Dân trí ghi nhận, vé khứ hồi Thành phố Hồ Chí Minh đi Huế, bay ngày hai mươi tám Tết, đã trên mười triệu đồng một người." },
+    { "type": "points", "heading": "Vì sao đắt?", "items": ["Khách dồn một chiều trước Tết", "Chiều ngược lại gần như trống", "Vé rẻ bán hết rất sớm"], "voice": "Lý do đầu tiên là lệch cung cầu. Trước Tết, khách dồn về quê, chiều ngược lại gần như trống. Vé giá thấp thì bán hết rất sớm." },
+    { "type": "points", "heading": "Khó tăng chuyến", "items": ["17 tàu A321neo dừng khai thác dài hạn", "Sân bay lớn quá tải giờ bay", "Chi phí nhiên liệu, thuê tàu bay"], "voice": "Các hãng cũng khó tăng chuyến, vì mười bảy tàu bay A ba hai mốt neo phải dừng khai thác do thiếu động cơ, sân bay lớn quá tải giờ cất hạ cánh." },
+    { "type": "points", "heading": "Nên lưu ý", "items": ["Vietnam Airlines Group: gần 3,7 triệu chỗ (+11%)", "Vietjet: 3,1 triệu vé (+6%)", "So sánh giá, linh hoạt ngày bay"], "voice": "Nguồn cung vẫn tăng, gần ba triệu bảy trăm nghìn chỗ ở nhóm Vietnam Airlines và ba triệu một trăm nghìn vé ở Vietjet. Hãy so sánh giá và cân nhắc ngày bay linh hoạt." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}
