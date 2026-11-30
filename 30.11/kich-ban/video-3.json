@@ -1,0 +1,17 @@
+{
+  "title": "Chứng khoán Mỹ sắp giao dịch 23 giờ mỗi ngày",
+  "caption": "Từ tối Chủ nhật 6/12 (giờ Mỹ), Nasdaq dự kiến mở thêm phiên qua đêm 21h – 3h55 giờ New York, tức khoảng 9h – 15h55 giờ Việt Nam. Cộng các phiên sẵn có, thị trường mở 23 giờ mỗi ngày, 5 ngày mỗi tuần, chỉ nghỉ 1 tiếng để xử lý nghiệp vụ. Lý do: nhà đầu tư ở nhiều múi giờ muốn giao dịch trong giờ sinh hoạt của mình – theo một chuyên gia được Dân trí dẫn lại, khoảng 80% giao dịch ngoài giờ cổ phiếu Mỹ đến từ châu Á – Thái Bình Dương. Lưu ý: ngoài phiên chính, thanh khoản thấp, chênh lệch giá mua – bán có thể lớn và giá dễ biến động mạnh. Bạn nghĩ sao về thị trường gần như không ngủ? 👇\nNguồn: VnExpress, Dân trí. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#taichinh", "#chungkhoanmy", "#nasdaq", "#tintuc"],
+  "sources": [
+    { "name": "VnExpress", "title": "Chứng khoán Mỹ sắp giao dịch 23 giờ mỗi ngày", "url": "https://vnexpress.net/chung-khoan-my-sap-giao-dich-23-gio-moi-ngay-5150207.html", "date": "29/11/2026" },
+    { "name": "Dân trí", "title": "Chứng khoán Mỹ giao dịch 23 giờ mỗi ngày từ tháng 12", "url": "https://dantri.com.vn/kinh-doanh/chung-khoan-my-giao-dich-23-gio-moi-ngay-tu-thang-12-20261130145642316.htm", "date": "30/11/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Chứng khoán Mỹ sắp gần như không ngủ", "voice": "Chứng khoán Mỹ sắp mở cửa gần như cả ngày lẫn đêm." },
+    { "type": "stat", "label": "Nasdaq – thời gian giao dịch", "value": "23", "unit": "giờ mỗi ngày", "note": "5 ngày/tuần, dự kiến từ 6/12 (giờ Mỹ)", "voice": "Từ tối Chủ nhật sáu tháng mười hai theo giờ Mỹ, sàn Nasdaq dự kiến giao dịch hai mươi ba giờ mỗi ngày, năm ngày mỗi tuần." },
+    { "type": "points", "heading": "Phiên qua đêm mới", "items": ["21h – 3h55 giờ New York", "Khoảng 9h – 15h55 giờ Việt Nam", "Chỉ nghỉ 1 tiếng mỗi ngày"], "voice": "Phiên mới chạy từ chín giờ tối đến gần bốn giờ sáng giờ New York, tức khoảng chín giờ sáng đến gần bốn giờ chiều giờ Việt Nam. Mỗi ngày chỉ nghỉ một tiếng để xử lý nghiệp vụ." },
+    { "type": "points", "heading": "Vì sao kéo dài?", "items": ["Nhà đầu tư ở nhiều múi giờ", "~80% giao dịch ngoài giờ từ châu Á", "Phản ứng nhanh hơn với tin tức"], "voice": "Lý do là nhà đầu tư ở nhiều múi giờ muốn giao dịch trong giờ sinh hoạt của mình. Theo một chuyên gia, khoảng tám mươi phần trăm giao dịch ngoài giờ đến từ châu Á Thái Bình Dương." },
+    { "type": "points", "heading": "Nên lưu ý", "items": ["Ngoài phiên chính, thanh khoản thấp", "Chênh lệch giá mua – bán có thể lớn", "Giá dễ biến động mạnh hơn"], "voice": "Lưu ý, ngoài phiên chính, thanh khoản thường thấp, chênh lệch giá mua bán có thể lớn, và giá dễ biến động mạnh hơn." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}
