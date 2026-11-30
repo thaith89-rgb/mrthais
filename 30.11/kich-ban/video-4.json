@@ -1,0 +1,17 @@
+{
+  "title": "12/12 – Ngày Thương mại điện tử quốc gia đầu tiên",
+  "caption": "Theo Nghị định 248/2026/NĐ-CP, từ năm nay ngày 12/12 hằng năm là Ngày Thương mại điện tử quốc gia. Tuần lễ Thương mại điện tử quốc gia – Online Friday 2026 diễn ra từ 10 đến 16/12, với hoạt động hưởng ứng ở cả 34 tỉnh, thành. Bộ Công Thương ước quy mô bán lẻ trực tuyến năm 2026 đạt 37,2–37,8 tỷ USD, tăng 20–22%. Tết Đinh Mùi rơi vào 6/2/2027, người lao động nghỉ từ 4/2 đến 10/2 – nhiều người đã bắt đầu sắm Tết sớm trên mạng. Mẹo nhỏ: lập danh sách và ngân sách trước, so sánh giá trước và trong đợt giảm giá, kiểm tra kỹ người bán. Bạn đã bắt đầu sắm Tết chưa? 👇\nNguồn: Bộ Công Thương, VnExpress. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#muasamonline", "#onlinefriday", "#samtet", "#tintuc"],
+  "sources": [
+    { "name": "Bộ Công Thương", "title": "Bộ Công Thương lan tỏa mạnh mẽ thông điệp \"Không khoảng cách\" và chuỗi các hoạt động hưởng ứng ngày Thương mại điện tử quốc gia 12/12", "url": "https://moit.gov.vn/tin-tuc/bo-cong-thuong-lan-toa-manh-me-thong-diep-khong-khoang-cach-va-chuoi-cac-hoat-dong-huong-ung-ngay-thuong-mai-dien-tu-quo.html", "date": "14/11/2026" },
+    { "name": "VnExpress", "title": "Rục rịch sắm Tết sớm", "url": "https://vnexpress.net/ruc-rich-sam-tet-som-5149569.html", "date": "30/11/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "12/12 – lần đầu có ngày mua sắm online quốc gia", "voice": "Năm nay, lần đầu tiên Việt Nam có Ngày Thương mại điện tử quốc gia." },
+    { "type": "stat", "label": "Bán lẻ online Việt Nam 2026 (ước)", "value": "37,8", "unit": "tỷ USD", "change": "+20–22%", "note": "Ước 37,2–37,8 tỷ USD – Bộ Công Thương", "voice": "Theo Bộ Công Thương, bán lẻ trực tuyến năm nay ước đạt khoảng ba mươi bảy đến gần ba mươi tám tỷ đô la, tăng hai mươi đến hai mươi hai phần trăm." },
+    { "type": "points", "heading": "Lịch cần nhớ", "items": ["12/12 hằng năm: Ngày TMĐT quốc gia", "10–16/12: Tuần lễ Online Friday", "Theo Nghị định 248/2026"], "voice": "Theo nghị định mới, ngày mười hai tháng mười hai hằng năm là Ngày Thương mại điện tử quốc gia. Năm nay, tuần lễ mua sắm trực tuyến diễn ra từ mùng mười đến mười sáu tháng mười hai." },
+    { "type": "points", "heading": "Người Việt sắm Tết sớm", "items": ["Mùng 1 Tết Đinh Mùi: 6/2/2027", "Nghỉ Tết từ 4/2 đến 10/2", "Nhiều shop mở bán đồ Tết sớm"], "voice": "Tết Đinh Mùi rơi vào ngày sáu tháng hai năm sau, người lao động được nghỉ từ mùng bốn đến mùng mười tháng hai. Nhiều người đã bắt đầu sắm Tết trên mạng từ bây giờ." },
+    { "type": "points", "heading": "Nên lưu ý", "items": ["Lập danh sách và ngân sách trước", "So sánh giá trước và khi giảm giá", "Kiểm tra kỹ người bán, đơn hàng"], "voice": "Trước khi chốt đơn, hãy lập danh sách và ngân sách, so sánh giá trước và trong đợt giảm giá, và kiểm tra kỹ người bán." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}

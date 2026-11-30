@@ -1,0 +1,17 @@
+{
+  "title": "Mua vàng xong bán ngay, lỗ 5 triệu mỗi lượng",
+  "caption": "Sáng 30/11, vàng miếng SJC giữ 131 triệu đồng/lượng mua vào – 136 triệu đồng/lượng bán ra. Tức là mua xong bán lại ngay, mỗi lượng hụt khoảng 5 triệu đồng; có nơi chênh tới 6,5 triệu. Trước đây mức chênh thường chỉ 1–2 triệu. Theo chuyên gia, 2–3 tháng gần đây người bán vàng nhiều hơn người mua, doanh nghiệp hạ giá mua vào để phòng rủi ro khi giá thế giới đi xuống. Giá vàng thế giới quy đổi khoảng 116 triệu đồng/lượng, thấp hơn SJC gần 20 triệu. Khi xem giá vàng, đừng chỉ nhìn giá bán – hãy nhìn cả giá mua vào. 👇\nNguồn: Dân trí, VietnamPlus. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#taichinh", "#giavang", "#vangSJC", "#tintuc"],
+  "sources": [
+    { "name": "Dân trí", "title": "Vì sao cách biệt giá mua - bán vàng trong nước lên 5-6 triệu đồng/lượng?", "url": "https://dantri.com.vn/kinh-doanh/vi-sao-cach-biet-gia-mua-ban-vang-trong-nuoc-len-5-6-trieu-dongluong-20261130003645025.htm", "date": "30/11/2026" },
+    { "name": "VietnamPlus", "title": "Giá vàng SJC giữ mốc 136 triệu đồng/lượng sáng 30/11", "url": "https://www.vietnamplus.vn/gia-vang-mieng-sjc-giao-dich-quanh-muc-136-trieu-dong-moi-luong-post1151328.vnp", "date": "30/11/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Mua vàng xong bán ngay, lỗ 5 triệu?", "voice": "Mua một lượng vàng rồi bán lại ngay, bạn có thể hụt năm triệu đồng." },
+    { "type": "stat", "label": "Chênh lệch mua – bán vàng SJC", "value": "5", "unit": "triệu đồng/lượng", "note": "Mua vào 131 – bán ra 136 triệu (sáng 30/11)", "voice": "Sáng nay, vàng miếng SJC mua vào một trăm ba mươi mốt triệu, bán ra một trăm ba mươi sáu triệu đồng một lượng. Chênh nhau năm triệu đồng." },
+    { "type": "chart", "heading": "Chênh lệch vàng miếng (triệu/lượng)", "bars": [{ "label": "SJC", "value": 5 }, { "label": "DOJI", "value": 5 }, { "label": "Bảo Tín MC", "value": 6.5 }], "unit": "triệu đồng/lượng", "voice": "Cuối tuần qua, có nơi chênh tới sáu triệu rưỡi đồng. Trước đây, mức chênh thường chỉ một đến hai triệu." },
+    { "type": "points", "heading": "Vì sao chênh lệch lớn?", "items": ["Người bán vàng nhiều hơn người mua", "Doanh nghiệp hạ giá mua để phòng rủi ro", "Giá thế giới đi xuống mấy tháng qua"], "voice": "Theo chuyên gia, mấy tháng gần đây người bán vàng nhiều hơn người mua. Khi giá thế giới đi xuống, doanh nghiệp hạ giá mua vào để phòng rủi ro." },
+    { "type": "points", "heading": "Nên lưu ý", "items": ["Xem cả giá mua vào, không chỉ giá bán", "SJC cao hơn thế giới gần 20 triệu", "So sánh giá giữa các cửa hàng"], "voice": "Giá vàng miếng trong nước đang cao hơn thế giới gần hai mươi triệu đồng một lượng. Khi xem giá, hãy nhìn cả giá mua vào, và so sánh giữa các cửa hàng." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}

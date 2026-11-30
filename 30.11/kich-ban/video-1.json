@@ -1,0 +1,18 @@
+{
+  "title": "Agribank hạ lãi gửi online 6 tháng còn 3,5%",
+  "caption": "Agribank vừa giảm mạnh lãi suất gửi tiết kiệm trực tuyến: kỳ hạn 6 và 9 tháng từ 6,6% xuống 3,5%/năm, kỳ hạn 1–3 tháng còn 2,6–2,9%/năm, kỳ hạn từ 12 tháng không quá 5,5%/năm. Lãi tại quầy giữ nguyên, cao nhất 5,5%/năm. Trong tháng 11 có 9 ngân hàng giảm lãi huy động. Lãi online kỳ 6 tháng hiện: Vietcombank 3%, Agribank 3,5%, BIDV và VietinBank 6,6%. Kỳ hạn 12 tháng, mức niêm yết cao nhất thị trường khoảng 7%/năm. Trước khi gửi hay tái tục, nên so sánh biểu lãi và đọc kỹ điều kiện ưu đãi. Bạn đang gửi kỳ hạn mấy tháng? 👇\nNguồn: VnExpress, Dân trí. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#taichinh", "#laisuat", "#guitietkiem", "#tintuc"],
+  "sources": [
+    { "name": "VnExpress", "title": "'Ông lớn' Agribank giảm mạnh lãi suất tiền gửi", "url": "https://vnexpress.net/ong-lon-agribank-giam-manh-lai-suat-tien-gui-5150003.html", "date": "28/11/2026" },
+    { "name": "Dân trí", "title": "9 ngân hàng giảm lãi suất huy động trong tháng 11", "url": "https://dantri.com.vn/kinh-doanh/9-ngan-hang-giam-lai-suat-huy-dong-trong-thang-11-20261130112411962.htm", "date": "30/11/2026" },
+    { "name": "VnExpress", "title": "Ngân hàng cho vay lãi suất bình quân vượt 11% một năm", "url": "https://vnexpress.net/ngan-hang-cho-vay-lai-suat-binh-quan-vuot-11-mot-nam-5150533.html", "date": "30/11/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Agribank hạ lãi gửi online gần một nửa?", "voice": "Gửi tiết kiệm online ở Agribank, lãi suất vừa giảm gần một nửa." },
+    { "type": "stat", "label": "Agribank – gửi online 6 tháng", "value": "3,5", "unit": "%/năm", "change": "-3,1", "note": "Trước đó 6,6%/năm (kỳ 6 và 9 tháng)", "voice": "Agribank vừa hạ lãi suất gửi trực tuyến kỳ hạn sáu và chín tháng, từ sáu phẩy sáu xuống còn ba phẩy năm phần trăm một năm." },
+    { "type": "chart", "heading": "Lãi online kỳ 6 tháng (%/năm)", "bars": [{ "label": "Vietcombank", "value": 3.0 }, { "label": "Agribank", "value": 3.5 }, { "label": "BIDV", "value": 6.6 }, { "label": "VietinBank", "value": 6.6 }], "unit": "%/năm", "voice": "Giờ đây, lãi online kỳ sáu tháng của Agribank gần bằng Vietcombank, thấp hơn nhiều so với BIDV và VietinBank, đang ở sáu phẩy sáu phần trăm." },
+    { "type": "points", "heading": "Tháng 11: 9 ngân hàng giảm lãi", "items": ["Có cả BIDV, Techcombank, VPBank", "Kỳ 12 tháng: cao nhất khoảng 7%", "Lãi tại quầy Agribank tối đa 5,5%"], "voice": "Trong tháng mười một, có chín ngân hàng giảm lãi huy động. Kỳ hạn mười hai tháng, mức niêm yết cao nhất thị trường hiện khoảng bảy phần trăm một năm." },
+    { "type": "points", "heading": "Nên lưu ý", "items": ["So sánh lãi online và tại quầy", "Đọc kỹ điều kiện lãi ưu đãi", "Kiểm tra lãi trước khi tái tục"], "voice": "Trước khi gửi hay tái tục, hãy so sánh lãi online và tại quầy, đọc kỹ điều kiện của các mức lãi ưu đãi." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}
