@@ -1,0 +1,76 @@
+{
+  "title": "Thu thuế thương mại điện tử tăng 42%",
+  "caption": "10 tháng năm 2026, thu thuế từ thương mại điện tử đạt khoảng 241.000 tỷ đồng, tăng 42% so với cùng kỳ (theo Bộ Tài chính, VnExpress đưa tin). Cơ quan thuế đang quản lý hơn 104.000 doanh nghiệp và hơn 1 triệu hộ, cá nhân kinh doanh online; kho dữ liệu có hơn 14 tỷ giao dịch, kết nối với 96 ngân hàng và 105 doanh nghiệp vận chuyển. Bán trên sàn có thanh toán tích hợp: sàn khấu trừ, nộp thuế thay. Bán qua mạng xã hội, nhận chuyển khoản: người bán tự kê khai, nộp thuế. Bạn bán hàng trên sàn hay qua mạng xã hội? 👇\nNguồn: VnExpress, Dân trí. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": [
+    "#kinhte",
+    "#thue",
+    "#banhangonline",
+    "#thuongmaidientu",
+    "#tintuc"
+  ],
+  "sources": [
+    {
+      "name": "VnExpress",
+      "title": "Thu thuế từ thương mại điện tử tăng 42%",
+      "url": "https://vnexpress.net/thu-thue-tu-thuong-mai-dien-tu-tang-42-5150914.html",
+      "date": "01/12/2026"
+    },
+    {
+      "name": "Dân trí",
+      "title": "Cơ quan thuế nắm dữ liệu hơn 14 tỷ giao dịch thương mại điện tử",
+      "url": "https://dantri.com.vn/kinh-doanh/co-quan-thue-nam-du-lieu-hon-14-ty-giao-dich-thuong-mai-dien-tu-20261201132431869.htm",
+      "date": "01/12/2026"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Bán hàng online: thuế thu tăng 42%",
+      "voice": "Bán hàng online, tiền thuế thu về vừa tăng bốn mươi hai phần trăm."
+    },
+    {
+      "type": "stat",
+      "label": "Thuế từ thương mại điện tử – 10 tháng",
+      "value": "241.000",
+      "unit": "tỷ đồng",
+      "change": "+42%",
+      "note": "So với cùng kỳ năm trước (Bộ Tài chính)",
+      "voice": "Theo Bộ Tài chính, mười tháng năm nay, thuế từ thương mại điện tử đạt khoảng hai trăm bốn mươi mốt nghìn tỷ đồng, tăng bốn mươi hai phần trăm."
+    },
+    {
+      "type": "points",
+      "heading": "Cơ quan thuế nắm gì?",
+      "items": [
+        "Hơn 14 tỷ giao dịch",
+        "96 ngân hàng, 105 đơn vị vận chuyển",
+        "Hơn 1 triệu hộ, cá nhân bán online"
+      ],
+      "voice": "Cơ quan thuế nắm dữ liệu hơn mười bốn tỷ giao dịch, kết nối chín mươi sáu ngân hàng và một trăm lẻ năm đơn vị vận chuyển."
+    },
+    {
+      "type": "points",
+      "heading": "Ai nộp thuế?",
+      "items": [
+        "Bán trên sàn: sàn khấu trừ, nộp thay",
+        "Bán qua mạng xã hội: tự kê khai",
+        "Thuế suất 1,5–7% doanh thu"
+      ],
+      "voice": "Nếu bán trên sàn có thanh toán tích hợp, sàn sẽ khấu trừ và nộp thuế thay. Còn chốt đơn qua mạng xã hội, nhận chuyển khoản, người bán phải tự kê khai và nộp."
+    },
+    {
+      "type": "points",
+      "heading": "Người bán nên lưu ý",
+      "items": [
+        "Lưu chứng từ, đối soát doanh thu",
+        "Kiểm tra khoản sàn đã khấu trừ",
+        "Hỏi cơ quan thuế khi chưa rõ"
+      ],
+      "voice": "Người bán nên lưu chứng từ, đối soát doanh thu với khoản sàn đã khấu trừ, và hỏi cơ quan thuế khi chưa rõ."
+    },
+    {
+      "type": "cta",
+      "text": "Theo dõi để cập nhật 17h mỗi ngày",
+      "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày."
+    }
+  ]
+}

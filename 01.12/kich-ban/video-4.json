@@ -1,0 +1,85 @@
+{
+  "title": "Vì sao dầu diesel đắt hơn xăng gần 6.600 đồng/lít?",
+  "caption": "Theo giá bán lẻ tối đa áp dụng từ 15h ngày 26/11: xăng E5 RON 92 là 18.390 đồng/lít, E10 RON 95-III 19.050 đồng/lít, còn dầu diesel 24.960 đồng/lít – đắt hơn E5 khoảng 6.570 đồng/lít. Trước đây diesel thường rẻ hơn xăng 2.000–5.000 đồng. Lý do: trên thị trường quốc tế, giá thành phẩm diesel bình quân khoảng 136,6 USD/thùng, cao hơn nhiều so với xăng RON 92 (91,4 USD) dù cả hai đều giảm; nguồn cung diesel từ Trung Đông và Nga vẫn thấp. Kỳ điều hành giá tiếp theo dự kiến ngày 3/12. Bạn đổ xăng hay dầu? 👇\nNguồn: Dân trí, VietnamPlus. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": [
+    "#kinhte",
+    "#giaxang",
+    "#xangdau",
+    "#tieudung",
+    "#tintuc"
+  ],
+  "sources": [
+    {
+      "name": "Dân trí",
+      "title": "Giá xăng về quanh 19.000 đồng/lít, vì sao dầu diesel vẫn đắt hơn tới gần 6.600 đồng?",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-xang-ve-quanh-19000-donglit-vi-sao-dau-diesel-van-dat-hon-toi-gan-6600-dong-20261201125354385.htm",
+      "date": "01/12/2026"
+    },
+    {
+      "name": "VietnamPlus",
+      "title": "Giá xăng tiếp tục điều chỉnh, dầu diesel giảm gần 1.400 đồng từ 15 giờ hôm nay",
+      "url": "https://www.vietnamplus.vn/gia-xang-tiep-tuc-dieu-chinh-dau-diesel-giam-gan-1400-dong-tu-15-gio-hom-nay-post1150673.vnp",
+      "date": "26/11/2026"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Dầu diesel đắt hơn xăng gần 6.600 đồng?",
+      "voice": "Vì sao bây giờ dầu diesel lại đắt hơn xăng gần sáu nghìn sáu trăm đồng một lít?"
+    },
+    {
+      "type": "chart",
+      "heading": "Giá bán lẻ tối đa từ 26/11",
+      "bars": [
+        {
+          "label": "E5 RON 92",
+          "value": 18.39
+        },
+        {
+          "label": "E10 RON 95",
+          "value": 19.05
+        },
+        {
+          "label": "Diesel",
+          "value": 24.96
+        }
+      ],
+      "unit": "nghìn đồng/lít",
+      "voice": "Hiện xăng E5 khoảng mười tám nghìn bốn trăm đồng một lít, E10 khoảng mười chín nghìn, còn diesel gần hai mươi lăm nghìn đồng."
+    },
+    {
+      "type": "stat",
+      "label": "Diesel đắt hơn xăng E5",
+      "value": "6.570",
+      "unit": "đồng/lít",
+      "note": "Trước đây diesel thường rẻ hơn xăng 2.000–5.000 đồng",
+      "voice": "Diesel đang đắt hơn xăng E5 khoảng sáu nghìn năm trăm bảy mươi đồng một lít. Trước đây, diesel thường rẻ hơn xăng từ hai đến năm nghìn đồng."
+    },
+    {
+      "type": "points",
+      "heading": "Vì sao diesel vẫn đắt?",
+      "items": [
+        "Diesel thế giới ~136,6 USD/thùng",
+        "Xăng RON 92 chỉ ~91,4 USD/thùng",
+        "Nguồn cung Trung Đông, Nga còn thấp"
+      ],
+      "voice": "Nguyên nhân là diesel thành phẩm trên thế giới khoảng một trăm ba mươi sáu đô một thùng, cao hơn xăng rất nhiều, trong khi nguồn cung còn thấp."
+    },
+    {
+      "type": "points",
+      "heading": "Nên lưu ý",
+      "items": [
+        "Kỳ điều hành tới: dự kiến 3/12",
+        "Giá trên là mức bán lẻ tối đa",
+        "Cửa hàng có thể lệch vài đồng"
+      ],
+      "voice": "Kỳ điều hành giá tiếp theo dự kiến vào ngày ba tháng mười hai. Các mức trên là giá bán lẻ tối đa, giữa các cửa hàng có thể lệch vài đồng."
+    },
+    {
+      "type": "cta",
+      "text": "Theo dõi để cập nhật 17h mỗi ngày",
+      "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày."
+    }
+  ]
+}
