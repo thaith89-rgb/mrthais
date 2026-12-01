@@ -1,0 +1,86 @@
+{
+  "title": "Vàng SJC giảm, chênh mua – bán thu hẹp còn 4,5 triệu",
+  "caption": "Trưa 1/12, vàng miếng SJC ở mức 130,4 triệu đồng/lượng mua vào – 134,9 triệu đồng/lượng bán ra, giảm 800.000 đồng so với hôm trước. Chênh lệch mua – bán thu hẹp còn 4,5 triệu đồng/lượng, từ mức 5 triệu sáng hôm trước. Vàng nhẫn SJC 130,2 – 134,7 triệu. Giá vàng thế giới khoảng 3.614 – 3.632 USD/ounce, quy đổi khoảng 113,5 – 114 triệu đồng/lượng, thấp hơn vàng miếng trong nước khoảng 21 triệu. Đồng USD mạnh lên và lo ngại Fed giữ lãi suất cao lâu hơn đang gây sức ép lên giá vàng. Khi xem giá, hãy nhìn cả giá mua vào. 👇\nNguồn: VnExpress, Dân trí. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": [
+    "#kinhte",
+    "#taichinh",
+    "#giavang",
+    "#vangSJC",
+    "#tintuc"
+  ],
+  "sources": [
+    {
+      "name": "Dân trí",
+      "title": "Giá bán vàng SJC giảm hơn 1 triệu đồng/lượng sau hai phiên, chênh lệch mua - bán thu hẹp",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-ban-vang-sjc-giam-hon-1-trieu-dongluong-sau-hai-phien-chenh-lech-mua-ban-thu-hep-20261201124806594.htm",
+      "date": "01/12/2026"
+    },
+    {
+      "name": "VnExpress",
+      "title": "Giá vàng miếng giảm gần một triệu đồng",
+      "url": "https://vnexpress.net/gia-vang-moi-nhat-hom-nay-ngay-1-12-5150886.html",
+      "date": "01/12/2026"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Vàng giảm, nhưng điều đáng chú ý ở chỗ khác",
+      "voice": "Giá vàng giảm, nhưng điều đáng chú ý lại nằm ở chỗ khác."
+    },
+    {
+      "type": "stat",
+      "label": "Vàng miếng SJC bán ra – trưa 1/12",
+      "value": "134,9",
+      "unit": "triệu đồng/lượng",
+      "change": "-0,8",
+      "note": "Mua vào 130,4 triệu đồng/lượng",
+      "voice": "Trưa nay, vàng miếng SJC bán ra một trăm ba mươi tư phẩy chín triệu đồng một lượng, giảm tám trăm nghìn đồng."
+    },
+    {
+      "type": "chart",
+      "heading": "Chênh lệch mua – bán SJC",
+      "bars": [
+        {
+          "label": "Trước đây",
+          "value": 2
+        },
+        {
+          "label": "Sáng 30/11",
+          "value": 5
+        },
+        {
+          "label": "Trưa 1/12",
+          "value": 4.5
+        }
+      ],
+      "unit": "triệu đồng/lượng",
+      "voice": "Điểm đáng chú ý: chênh lệch giữa giá mua và giá bán đã thu hẹp còn bốn phẩy năm triệu đồng một lượng, từ năm triệu hôm trước. Trước đây, mức chênh thường chỉ một đến hai triệu."
+    },
+    {
+      "type": "points",
+      "heading": "Vì sao vàng giảm?",
+      "items": [
+        "Thế giới quanh 3.614–3.632 USD/ounce",
+        "USD mạnh lên",
+        "Lo Fed giữ lãi suất cao lâu hơn"
+      ],
+      "voice": "Vàng thế giới giảm về quanh ba nghìn sáu trăm hai mươi đô một ounce, do đô la mạnh lên và lo ngại Fed giữ lãi suất cao lâu hơn."
+    },
+    {
+      "type": "points",
+      "heading": "Nên lưu ý",
+      "items": [
+        "Nhìn cả giá mua vào",
+        "Chênh với thế giới khoảng 21 triệu",
+        "Giá có thể đổi nhiều lần trong ngày"
+      ],
+      "voice": "Khi theo dõi giá vàng, hãy nhìn cả giá mua vào, và nhớ rằng giá có thể thay đổi nhiều lần trong ngày."
+    },
+    {
+      "type": "cta",
+      "text": "Theo dõi để cập nhật 17h mỗi ngày",
+      "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Từ 1/12: 15 dấu hiệu giao dịch tài sản mã hoá đáng ngờ",
+  "caption": "Từ 1/12/2026, Luật số 23/2026/QH16 (sửa đổi Luật Ngân hàng Nhà nước, Luật Phòng, chống rửa tiền và Luật Các tổ chức tín dụng) có hiệu lực. Dịch vụ tài sản mã hoá được đưa vào nhóm đối tượng phải báo cáo về phòng, chống rửa tiền; luật nêu 15 dấu hiệu giao dịch đáng ngờ, như chia nhỏ giao dịch để né ngưỡng nhận biết khách hàng, nạp – mua bán – rút liên tục ngay sau khi mở tài khoản, dùng dịch vụ trộn giao dịch để giấu nguồn tiền, hay người ít hiểu biết nhưng giao dịch lớn theo chỉ dẫn của người khác. Dấu hiệu đáng ngờ là căn cứ để sàng lọc, không có nghĩa giao dịch đó mặc nhiên vi phạm. Đừng cho mượn tài khoản, đừng làm theo chỉ dẫn của người lạ. 👇\nNguồn: Dân trí, Tạp chí Thị trường Tài chính Tiền tệ, Tuổi Trẻ. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#taichinh", "#phapluat", "#chinhsachmoi", "#tintuc"],
+  "sources": [
+    { "name": "Dân trí", "title": "Tiền số, tài sản mã hóa được đưa vào diện phòng, chống rửa tiền từ tháng 12", "url": "https://dantri.com.vn/kinh-doanh/tien-so-tai-san-ma-hoa-duoc-dua-vao-dien-phong-chong-rua-tien-tu-thang-12-20261201095915589.htm", "date": "01/12/2026" },
+    { "name": "Thị trường Tài chính Tiền tệ", "title": "Công bố Lệnh của Chủ tịch nước về Luật sửa đổi, bổ sung một số điều của Luật Ngân hàng Nhà nước Việt Nam…", "url": "https://thitruongtaichinhtiente.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-ngan-hang-nha-nuoc-viet-nam-luat-phong-chong-rua-tien-va-luat-cac-to-chuc-tin-dung-85453.html", "date": "10/09/2026" },
+    { "name": "Tuổi Trẻ", "title": "Trình Quốc hội chính sách kiểm soát các dấu hiệu đáng ngờ trong giao dịch tài sản mã hóa", "url": "https://tuoitre.vn/trinh-quoc-hoi-chinh-sach-kiem-soat-cac-dau-hieu-dang-ngo-trong-giao-dich-tai-san-ma-hoa-100260805095832692.htm", "date": "05/08/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Từ hôm nay, giao dịch kiểu này bị soi kỹ", "voice": "Từ hôm nay, những kiểu giao dịch này sẽ bị theo dõi kỹ hơn." },
+    { "type": "stat", "label": "Dấu hiệu đáng ngờ với tài sản mã hoá", "value": "15", "unit": "dấu hiệu", "note": "Luật 23/2026/QH16, hiệu lực từ 1/12/2026", "voice": "Từ ngày một tháng mười hai, luật sửa đổi về phòng, chống rửa tiền có hiệu lực, nêu mười lăm dấu hiệu giao dịch đáng ngờ trong lĩnh vực tài sản mã hoá." },
+    { "type": "points", "heading": "Ví dụ dấu hiệu đáng ngờ", "items": ["Chia nhỏ giao dịch để né ngưỡng", "Vừa mở tài khoản đã nạp, rút liên tục", "Dùng dịch vụ trộn để giấu nguồn tiền"], "voice": "Ví dụ: chia nhỏ giao dịch để né ngưỡng kiểm tra, vừa mở tài khoản đã nạp rồi rút liên tục, hay dùng dịch vụ trộn giao dịch để che nguồn tiền." },
+    { "type": "points", "heading": "Điều gì thay đổi?", "items": ["Dịch vụ tài sản mã hoá phải báo cáo", "Nằm trong diện phòng, chống rửa tiền", "Đáng ngờ chưa có nghĩa là vi phạm"], "voice": "Các đơn vị cung cấp dịch vụ tài sản mã hoá nay thuộc diện phải báo cáo về phòng, chống rửa tiền. Tuy vậy, dấu hiệu đáng ngờ chỉ là căn cứ sàng lọc, chưa có nghĩa là vi phạm." },
+    { "type": "points", "heading": "Bạn nên lưu ý", "items": ["Không cho mượn, thuê tài khoản", "Không giao dịch theo chỉ dẫn người lạ", "Cảnh giác lời mời lợi nhuận cao"], "voice": "Bạn đừng cho mượn hay cho thuê tài khoản, đừng giao dịch theo chỉ dẫn của người lạ, và cảnh giác với lời mời hứa lợi nhuận cao." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}
