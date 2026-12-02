@@ -1,0 +1,17 @@
+{
+  "title": "Tết Đinh Mùi: siết đầu cơ, găm hàng, giữ giá ổn định",
+  "caption": "Tại họp báo Chính phủ thường kỳ ngày 2/12, Bộ Công Thương cho biết đang triển khai 5 nhóm giải pháp bảo đảm nguồn cung hàng thiết yếu và bình ổn thị trường từ cuối năm 2026 đến Tết Nguyên đán Đinh Mùi 2027. Địa phương, doanh nghiệp phải lên kế hoạch dự trữ hàng; doanh nghiệp xăng dầu phải dự trữ đúng quy định; đẩy mạnh chương trình bình ổn giá, hội chợ hàng Việt, đưa hàng về nông thôn, vùng sâu, hải đảo và ưu tiên vùng bị thiên tai. Lực lượng quản lý thị trường kiểm tra giá, chất lượng, an toàn thực phẩm, xử lý đầu cơ, găm hàng, tăng giá bất hợp lý, kể cả hàng bán online (Chỉ thị 12/CT-BCT). Bạn bắt đầu sắm Tết chưa? 👇\nNguồn: Dân trí, Bộ Công Thương. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#tetdinhmui", "#giaca", "#tieudung", "#tintuc"],
+  "sources": [
+    { "name": "Dân trí", "title": "Siết kiểm tra đầu cơ, găm hàng, giữ ổn định giá cả dịp Tết Đinh Mùi", "url": "https://dantri.com.vn/kinh-doanh/siet-kiem-tra-dau-co-gam-hang-giu-on-dinh-gia-ca-dip-tet-dinh-mui-20261202142251357.htm", "date": "02/12/2026" },
+    { "name": "Bộ Công Thương", "title": "Bộ Công Thương ban hành Chỉ thị bình ổn thị trường dịp cuối năm 2026 và Tết Nguyên đán Đinh Mùi 2027", "url": "https://moit.gov.vn/tin-tuc/bo-cong-thuong-ban-hanh-chi-thi-binh-on-thi-truong-dip-cuoi-nam-2026-va-tet-nguyen-dan-dinh-mui-2027.html", "date": "30/10/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Sắm Tết: hàng có đủ, giá có ổn?", "voice": "Sắm Tết năm nay, hàng có đủ, giá có ổn không?" },
+    { "type": "stat", "label": "Bộ Công Thương – bình ổn thị trường Tết Đinh Mùi", "value": "5", "unit": "nhóm giải pháp", "note": "Từ cuối năm 2026 đến Tết Nguyên đán 2027", "voice": "Tại họp báo Chính phủ ngày hai tháng mười hai, Bộ Công Thương cho biết đang triển khai năm nhóm giải pháp bảo đảm nguồn hàng và bình ổn giá, từ nay đến Tết Đinh Mùi." },
+    { "type": "points", "heading": "Nguồn hàng", "items": ["Lên kế hoạch dự trữ hàng thiết yếu", "Xăng dầu dự trữ đúng quy định", "Đưa hàng về nông thôn, hải đảo"], "voice": "Địa phương và doanh nghiệp phải lên kế hoạch dự trữ hàng thiết yếu, doanh nghiệp xăng dầu dự trữ đúng quy định. Hàng bình ổn giá, hội chợ và đưa hàng về nông thôn, hải đảo được đẩy mạnh." },
+    { "type": "points", "heading": "Quản lý thị trường kiểm tra", "items": ["Đầu cơ, găm hàng", "Tăng giá bất hợp lý", "Hàng kém chất lượng, bán online"], "voice": "Quản lý thị trường sẽ kiểm tra giá, chất lượng, an toàn thực phẩm, xử lý đầu cơ, găm hàng, tăng giá bất hợp lý, kể cả hàng bán trên mạng." },
+    { "type": "points", "heading": "Khi sắm Tết", "items": ["So sánh giá trước khi mua", "Xem kỹ nhãn mác, nguồn gốc", "Cẩn trọng hàng online"], "voice": "Khi sắm Tết, hãy so sánh giá, xem kỹ nhãn mác, nguồn gốc, nhất là thực phẩm và hàng mua trên mạng." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}

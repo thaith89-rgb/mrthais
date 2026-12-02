@@ -1,0 +1,81 @@
+{
+  "title": "Giá USD ngân hàng lên cao nhất 3 tháng",
+  "caption": "Ngày 2/12, tỷ giá trung tâm do Ngân hàng Nhà nước công bố lên 25.700 đồng/USD, tăng 15 đồng. Vietcombank bán ra 26.320 đồng/USD, tăng 150 đồng so với hôm trước – mức cao nhất khoảng 3 tháng; BIDV bán ra 26.215, ACB khoảng 26.180. Trên thế giới, chỉ số DXY lên gần 105 điểm, cao nhất kể từ tháng 3/2025, do dữ liệu việc làm Mỹ tốt hơn dự báo và kỳ vọng Fed tăng lãi suất. Ngân hàng Nhà nước cho biết tỷ giá hiện vẫn thấp hơn cuối năm 2025 hơn 1% và thông báo thêm 2 tỷ USD hoán đổi ngoại tệ kỳ hạn 6 tháng để hỗ trợ thanh khoản cuối năm. Bạn có đang cần đổi USD không? 👇\nNguồn: Dân trí, VnExpress. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": [
+    "#kinhte",
+    "#taichinh",
+    "#tygia",
+    "#giaUSD",
+    "#tintuc"
+  ],
+  "sources": [
+    {
+      "name": "Dân trí",
+      "title": "Đồng USD cao nhất gần hai năm, tỷ giá tại Việt Nam đi lên",
+      "url": "https://dantri.com.vn/kinh-doanh/dong-usd-cao-nhat-gan-hai-nam-ty-gia-tai-viet-nam-di-len-20261202120603472.htm",
+      "date": "02/12/2026"
+    },
+    {
+      "name": "VnExpress",
+      "title": "Giá USD tăng nhanh, lên cao nhất 3 tháng",
+      "url": "https://vnexpress.net/gia-usd-tang-nhanh-len-cao-nhat-3-thang-5151448.html",
+      "date": "02/12/2026"
+    },
+    {
+      "name": "Dân trí",
+      "title": "Tỷ giá USD/VND giảm hơn 1% so với cuối năm 2025",
+      "url": "https://dantri.com.vn/kinh-doanh/ty-gia-usdvnd-giam-hon-1-so-voi-cuoi-nam-2025-20261202133849488.htm",
+      "date": "02/12/2026"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Giá USD lên cao nhất 3 tháng",
+      "voice": "Giá đô la Mỹ ở ngân hàng vừa lên cao nhất ba tháng."
+    },
+    {
+      "type": "stat",
+      "label": "USD bán ra tại Vietcombank – 2/12",
+      "value": "26.320",
+      "unit": "đồng/USD",
+      "change": "+150",
+      "note": "Tỷ giá trung tâm: 25.700 đồng (+15)",
+      "voice": "Ngày hai tháng mười hai, Vietcombank bán ra đô la ở mức hai mươi sáu nghìn ba trăm hai mươi đồng, tăng một trăm năm mươi đồng. Tỷ giá trung tâm lên hai mươi lăm nghìn bảy trăm đồng."
+    },
+    {
+      "type": "points",
+      "heading": "Vì sao USD tăng?",
+      "items": [
+        "DXY gần 105 điểm, cao nhất từ 3/2025",
+        "Việc làm Mỹ tốt hơn dự báo",
+        "Cuối năm cần nhiều ngoại tệ"
+      ],
+      "voice": "Chỉ số đô la thế giới lên gần một trăm linh năm điểm, do việc làm ở Mỹ tốt hơn dự báo. Cuối năm, nhu cầu ngoại tệ trong nước cũng tăng."
+    },
+    {
+      "type": "points",
+      "heading": "Ngân hàng Nhà nước cho biết",
+      "items": [
+        "Tỷ giá thấp hơn cuối 2025 hơn 1%",
+        "Thêm 2 tỷ USD hoán đổi 6 tháng",
+        "Can thiệp khi cần"
+      ],
+      "voice": "Ngân hàng Nhà nước cho biết tỷ giá vẫn thấp hơn cuối năm ngoái hơn một phần trăm, và thêm hai tỷ đô la hoán đổi ngoại tệ để hỗ trợ thanh khoản."
+    },
+    {
+      "type": "points",
+      "heading": "Nên lưu ý",
+      "items": [
+        "So giá giữa các ngân hàng",
+        "Mua bán ngoại tệ ở nơi được phép"
+      ],
+      "voice": "Nếu cần đô la để du học hay du lịch, hãy so sánh giá các ngân hàng và chỉ đổi ngoại tệ ở nơi được phép."
+    },
+    {
+      "type": "cta",
+      "text": "Theo dõi để cập nhật 17h mỗi ngày",
+      "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày."
+    }
+  ]
+}

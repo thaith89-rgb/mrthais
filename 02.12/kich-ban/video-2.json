@@ -1,0 +1,86 @@
+{
+  "title": "Cùng là xăng E10, vì sao có nơi bán hơn 21.000 đồng?",
+  "caption": "Theo giá áp dụng từ 15h ngày 26/11, xăng E10 RON 95-III vùng 1 khoảng 19.050 đồng/lít, nhưng E10 RON 95-V của Petrolimex khoảng 21.050 đồng/lít. Lý do: đây là hai loại khác nhau. E10 RON 95-III có giá cơ sở do Nhà nước công bố; E10 RON 95-V đáp ứng tiêu chuẩn khí thải tương đương Euro 5, giá do doanh nghiệp tự công bố và kê khai. Ngoài ra, giá ở vùng 2 (xa kho, cảng) được phép cao hơn nhưng không quá 2% giá điều hành. Khi đổ xăng, hãy xem ký hiệu chủng loại và vùng giá. Kỳ điều hành tiếp theo dự kiến ngày 3/12 – giá có thể thay đổi. Bạn hay đổ loại nào? 👇\nNguồn: Dân trí, VietnamPlus. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": [
+    "#kinhte",
+    "#giaxang",
+    "#xangE10",
+    "#tieudung",
+    "#tintuc"
+  ],
+  "sources": [
+    {
+      "name": "Dân trí",
+      "title": "Xăng E10 giá 19.050 đồng/lít, vì sao có nơi bán hơn 21.000 đồng?",
+      "url": "https://dantri.com.vn/kinh-doanh/xang-e10-gia-19050-donglit-vi-sao-co-noi-ban-hon-21000-dong-20261202113524425.htm",
+      "date": "02/12/2026"
+    },
+    {
+      "name": "VietnamPlus",
+      "title": "Giá xăng tiếp tục điều chỉnh, dầu diesel giảm gần 1.400 đồng từ 15 giờ hôm nay",
+      "url": "https://www.vietnamplus.vn/gia-xang-tiep-tuc-dieu-chinh-dau-diesel-giam-gan-1400-dong-tu-15-gio-hom-nay-post1150673.vnp",
+      "date": "26/11/2026"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Cùng là E10, sao có nơi hơn 21.000?",
+      "voice": "Cùng là xăng E10, sao có nơi bán mười chín nghìn, có nơi hơn hai mươi mốt nghìn đồng?"
+    },
+    {
+      "type": "chart",
+      "heading": "Giá xăng vùng 1 từ 26/11",
+      "bars": [
+        {
+          "label": "E5 RON 92",
+          "value": 18.39
+        },
+        {
+          "label": "E10 95-III",
+          "value": 19.05
+        },
+        {
+          "label": "E10 95-V",
+          "value": 21.05
+        }
+      ],
+      "unit": "nghìn đồng/lít",
+      "voice": "Từ hai mươi sáu tháng mười một, xăng E10 RON chín lăm loại ba khoảng mười chín nghìn đồng một lít, còn E10 loại năm của Petrolimex khoảng hai mươi mốt nghìn."
+    },
+    {
+      "type": "points",
+      "heading": "Khác nhau ở đâu?",
+      "items": [
+        "95-III: Nhà nước công bố giá cơ sở",
+        "95-V: chuẩn khí thải Euro 5",
+        "95-V: doanh nghiệp tự định giá"
+      ],
+      "voice": "Đây là hai loại khác nhau. E10 loại ba có giá cơ sở do Nhà nước công bố. E10 loại năm đạt chuẩn khí thải Euro năm, giá do doanh nghiệp tự công bố."
+    },
+    {
+      "type": "points",
+      "heading": "Vì sao giá còn chênh?",
+      "items": [
+        "Vùng 2 xa kho, cảng: giá cao hơn",
+        "Nhưng không quá 2% giá điều hành"
+      ],
+      "voice": "Ngoài ra, ở vùng hai, xa kho và cảng, giá được phép cao hơn, nhưng không quá hai phần trăm giá điều hành."
+    },
+    {
+      "type": "points",
+      "heading": "Khi đổ xăng",
+      "items": [
+        "Xem ký hiệu: 95-III hay 95-V",
+        "Xem giá vùng 1 hay vùng 2",
+        "Giá có thể đổi từ 3/12"
+      ],
+      "voice": "Khi đổ xăng, hãy nhìn kỹ ký hiệu trên cột bơm. Từ ngày ba tháng mười hai, giá có thể thay đổi."
+    },
+    {
+      "type": "cta",
+      "text": "Theo dõi để cập nhật 17h mỗi ngày",
+      "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày."
+    }
+  ]
+}
