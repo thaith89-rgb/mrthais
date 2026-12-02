@@ -1,0 +1,93 @@
+{
+  "title": "20/34 tỉnh, thành ước tăng trưởng hai con số",
+  "caption": "Theo Bộ Tài chính tại họp báo Chính phủ thường kỳ ngày 2/12, 20/34 địa phương ước đạt tăng trưởng GRDP từ 10% trở lên trong năm 2026. Dẫn đầu là Quảng Ninh (13,19%), Bắc Ninh (12,67%), Hải Phòng (12,48%); Hà Nội khoảng 10,26%, TP HCM 10,12%. Sản xuất công nghiệp 11 tháng tăng khoảng 13%, vốn FDI đăng ký hơn 58 tỷ USD, khách quốc tế khoảng 21,55 triệu lượt. CPI tháng 11 ước giảm khoảng 1–1,5% so với tháng trước nhờ giữ thuế tiêu thụ đặc biệt với xăng ở 0%, giảm 2% thuế VAT và giảm giá điện. Tỉnh, thành của bạn có trong danh sách? 👇\nNguồn: VnExpress, Dân trí. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": [
+    "#kinhte",
+    "#tangtruong",
+    "#GDP",
+    "#vimo",
+    "#tintuc"
+  ],
+  "sources": [
+    {
+      "name": "VnExpress",
+      "title": "20 địa phương ước tăng trưởng hai chữ số năm nay",
+      "url": "https://vnexpress.net/20-dia-phuong-uoc-tang-truong-hai-chu-so-nam-nay-5151316.html",
+      "date": "02/12/2026"
+    },
+    {
+      "name": "Dân trí",
+      "title": "Bộ Tài chính: 20/34 địa phương đạt tăng trưởng hai con số, CPI hạ nhiệt",
+      "url": "https://dantri.com.vn/kinh-doanh/bo-tai-chinh-2034-dia-phuong-dat-tang-truong-hai-con-so-cpi-ha-nhiet-20261202133003118.htm",
+      "date": "02/12/2026"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "20 tỉnh, thành tăng trưởng hai con số",
+      "voice": "Hai mươi tỉnh, thành dự kiến tăng trưởng hai con số năm nay."
+    },
+    {
+      "type": "stat",
+      "label": "Địa phương ước tăng trưởng từ 10% năm 2026",
+      "value": "20/34",
+      "unit": "tỉnh, thành",
+      "note": "Theo Bộ Tài chính, họp báo Chính phủ 2/12",
+      "voice": "Theo Bộ Tài chính, hai mươi trên ba mươi tư địa phương ước tăng trưởng từ mười phần trăm trở lên trong năm hai nghìn không trăm hai mươi sáu."
+    },
+    {
+      "type": "chart",
+      "heading": "Tăng trưởng GRDP ước 2026",
+      "bars": [
+        {
+          "label": "Quảng Ninh",
+          "value": 13.19
+        },
+        {
+          "label": "Bắc Ninh",
+          "value": 12.67
+        },
+        {
+          "label": "Hải Phòng",
+          "value": 12.48
+        },
+        {
+          "label": "Hà Nội",
+          "value": 10.26
+        },
+        {
+          "label": "TP HCM",
+          "value": 10.12
+        }
+      ],
+      "unit": "%",
+      "voice": "Dẫn đầu là Quảng Ninh, khoảng mười ba phẩy hai phần trăm, tiếp theo là Bắc Ninh và Hải Phòng. Hà Nội và Thành phố Hồ Chí Minh cùng trên mười phần trăm."
+    },
+    {
+      "type": "points",
+      "heading": "Động lực tăng trưởng",
+      "items": [
+        "Công nghiệp 11 tháng +13%",
+        "FDI đăng ký hơn 58 tỷ USD",
+        "21,55 triệu lượt khách quốc tế"
+      ],
+      "voice": "Động lực đến từ công nghiệp tăng khoảng mười ba phần trăm, vốn FDI đăng ký hơn năm mươi tám tỷ đô la, và hơn hai mươi mốt triệu lượt khách quốc tế."
+    },
+    {
+      "type": "points",
+      "heading": "Còn giá cả?",
+      "items": [
+        "CPI tháng 11 ước giảm 1–1,5%",
+        "Giảm 2% thuế VAT đến hết năm",
+        "Giá điện giảm 2% đến 31/3/2027"
+      ],
+      "voice": "Về giá cả, chỉ số giá tiêu dùng tháng mười một ước giảm khoảng một đến một phẩy năm phần trăm so với tháng trước, nhờ giảm thuế và giảm giá điện."
+    },
+    {
+      "type": "cta",
+      "text": "Theo dõi để cập nhật 17h mỗi ngày",
+      "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày."
+    }
+  ]
+}
