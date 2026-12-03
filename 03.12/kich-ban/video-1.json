@@ -1,0 +1,17 @@
+{
+  "title": "Xăng giảm kỳ thứ 7 liên tiếp, E10 còn 18.580 đồng",
+  "caption": "Từ 15h ngày 3/12, liên Bộ Công Thương – Tài chính điều chỉnh giá xăng dầu: xăng E5 RON 92 giảm 550 đồng, còn 17.840 đồng/lít; xăng E10 RON 95-III giảm 470 đồng, còn 18.580 đồng/lít; dầu diesel giảm 180 đồng, còn 24.780 đồng/lít; riêng mazut tăng 10 đồng, lên 17.580 đồng/kg. Theo Dân trí, đây là kỳ giảm thứ 7 liên tiếp với xăng và thứ 6 với diesel. Kỳ này trích lại 600 đồng/lít xăng vào Quỹ bình ổn giá và không chi quỹ. Giá dầu thế giới mấy phiên gần đây lại tăng do căng thẳng ở Trung Đông, nên các kỳ tới chưa chắc tiếp tục giảm. Bạn đổ xăng hôm nay hay đợi? 👇\nNguồn: Dân trí, VnExpress. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#giaxang", "#xangdau", "#tieudung", "#tintuc"],
+  "sources": [
+    { "name": "Dân trí", "title": "Giá xăng dầu giảm tiếp, xăng E10 còn hơn 18.000 đồng/lít", "url": "https://dantri.com.vn/kinh-doanh/gia-xang-dau-giam-tiep-xang-e10-con-hon-18000-donglit-20261203135229488.htm", "date": "03/12/2026" },
+    { "name": "VnExpress", "title": "Giá xăng, dầu cùng giảm", "url": "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-3-12-5151895.html", "date": "03/12/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Xăng giảm kỳ thứ 7 liên tiếp", "voice": "Giá xăng vừa giảm kỳ thứ bảy liên tiếp." },
+    { "type": "stat", "label": "Xăng E10 RON 95-III – từ 15h ngày 3/12", "value": "18.580", "unit": "đồng/lít", "change": "-470", "note": "E5 RON 92: 17.840 đồng (-550)", "voice": "Từ mười lăm giờ hôm nay, xăng E mười còn mười tám nghìn năm trăm tám mươi đồng một lít, giảm bốn trăm bảy mươi đồng. Xăng E năm còn mười bảy nghìn tám trăm bốn mươi đồng." },
+    { "type": "chart", "heading": "Mức giảm kỳ này (đồng/lít)", "bars": [ { "label": "E5 RON 92", "value": 550 }, { "label": "E10 95-III", "value": 470 }, { "label": "Diesel", "value": 180 } ], "unit": "đồng/lít", "voice": "Dầu diesel chỉ giảm một trăm tám mươi đồng, còn hai mươi bốn nghìn bảy trăm tám mươi đồng một lít." },
+    { "type": "points", "heading": "Quỹ bình ổn kỳ này", "items": ["Trích 600 đồng/lít xăng vào quỹ", "Không chi quỹ bình ổn", "Mazut tăng nhẹ 10 đồng/kg"], "voice": "Kỳ này, cơ quan điều hành trích sáu trăm đồng mỗi lít xăng vào quỹ bình ổn, và không chi quỹ." },
+    { "type": "points", "heading": "Nên lưu ý", "items": ["Dầu thế giới vừa tăng 3 phiên", "Kỳ tới chưa chắc giảm tiếp"], "voice": "Giá dầu thế giới vừa tăng ba phiên liên tiếp vì căng thẳng ở Trung Đông, nên kỳ tới chưa chắc giảm tiếp." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}
