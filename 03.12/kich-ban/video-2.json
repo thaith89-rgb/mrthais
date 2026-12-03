@@ -1,0 +1,17 @@
+{
+  "title": "CPI tháng 11 giảm 1,41% – xăng rẻ kéo giá cả đi xuống",
+  "caption": "Theo Cục Thống kê, chỉ số giá tiêu dùng (CPI) tháng 11/2026 giảm 1,41% so với tháng trước, nhưng vẫn tăng 3,14% so với cùng kỳ; bình quân 11 tháng tăng 4,44%. Nguyên nhân chính: giá xăng trong nước giảm 21,5%, dầu diesel giảm 5,7%, khiến nhóm giao thông giảm 10,51% và kéo CPI chung giảm 1,05 điểm phần trăm. Thịt lợn giảm 3,39%, rau giảm 3,35%, vé máy bay giảm 6,07%. Ngược lại, nhóm giáo dục tăng 0,36% do một số trường dân lập tăng học phí. Lạm phát cơ bản giảm 0,11% so với tháng trước, tăng 3,68% so với cùng kỳ. Tháng này bạn thấy chi tiêu nhẹ hơn chưa? 👇\nNguồn: Dân trí, VietnamPlus (số liệu Cục Thống kê). Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#CPI", "#giaca", "#lamphat", "#tintuc"],
+  "sources": [
+    { "name": "Dân trí", "title": "Giá xăng giảm liên tục, chỉ số giá tiêu dùng đi xuống", "url": "https://dantri.com.vn/kinh-doanh/gia-xang-giam-lien-tuc-chi-so-gia-tieu-dung-di-xuong-20261203112829282.htm", "date": "03/12/2026" },
+    { "name": "VietnamPlus", "title": "Chỉ số giá tiêu dùng tháng 11/2026 giảm 1,41% do giá xăng dầu thế giới hạ nhiệt", "url": "https://www.vietnamplus.vn/chi-so-gia-tieu-dung-thang-112026-giam-141-do-gia-xang-dau-the-gioi-ha-nhiet-post1152054.vnp", "date": "03/12/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Giá cả tháng 11 bất ngờ giảm", "voice": "Giá cả tháng mười một bất ngờ đi xuống." },
+    { "type": "stat", "label": "CPI tháng 11/2026 so với tháng trước", "value": "-1,41", "unit": "%", "note": "So với cùng kỳ: vẫn tăng 3,14%", "voice": "Theo Cục Thống kê, chỉ số giá tiêu dùng tháng mười một giảm một phẩy bốn mốt phần trăm so với tháng trước, nhưng vẫn tăng ba phẩy mười bốn phần trăm so với cùng kỳ." },
+    { "type": "chart", "heading": "Mặt hàng giảm mạnh (%)", "bars": [ { "label": "Xăng", "value": 21.5 }, { "label": "Vé máy bay", "value": 6.07 }, { "label": "Diesel", "value": 5.7 }, { "label": "Thịt lợn", "value": 3.39 } ], "unit": "% giảm", "voice": "Thủ phạm chính là giá xăng, giảm hai mươi mốt phẩy năm phần trăm. Vé máy bay, dầu diesel và thịt lợn cũng rẻ hơn." },
+    { "type": "points", "heading": "Vẫn có thứ tăng giá", "items": ["Giáo dục +0,36%", "Một số trường dân lập tăng học phí", "Thuốc, dịch vụ y tế +0,1%"], "voice": "Ngược lại, nhóm giáo dục tăng do một số trường dân lập điều chỉnh học phí. Y tế cũng nhích nhẹ." },
+    { "type": "points", "heading": "Nên lưu ý", "items": ["Bình quân 11 tháng CPI +4,44%", "Giá xăng có thể đổi chiều"], "voice": "Tính chung mười một tháng, giá cả vẫn tăng bốn phẩy bốn bốn phần trăm. Giá xăng cũng có thể đổi chiều." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}

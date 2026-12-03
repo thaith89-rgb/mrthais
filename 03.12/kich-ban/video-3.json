@@ -1,0 +1,17 @@
+{
+  "title": "Xuất siêu tháng thứ 3 liên tiếp, nhưng 11 tháng vẫn nhập siêu",
+  "caption": "Theo Cục Thống kê, tháng 11/2026 Việt Nam xuất siêu khoảng 4,24 tỷ USD – tháng thứ ba liên tiếp. Xuất khẩu tháng 11 đạt 65,32 tỷ USD, nhập khẩu 61,08 tỷ USD. Tuy vậy, cộng dồn 11 tháng vẫn nhập siêu 7,81 tỷ USD (cùng kỳ năm trước xuất siêu 20,63 tỷ USD) vì nhập khẩu tăng 39,5%, nhanh hơn xuất khẩu tăng 31%. Phần lớn hàng nhập là máy móc, nguyên liệu phục vụ sản xuất (94,1%). Mỹ là thị trường xuất khẩu lớn nhất (179,03 tỷ USD), Trung Quốc là nguồn nhập khẩu lớn nhất (240,05 tỷ USD). Bạn nghĩ cả năm sẽ xuất siêu hay nhập siêu? 👇\nNguồn: Dân trí, VietnamPlus (số liệu Cục Thống kê). Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#xuatkhau", "#xuatnhapkhau", "#vimo", "#tintuc"],
+  "sources": [
+    { "name": "Dân trí", "title": "Việt Nam xuất siêu tháng thứ ba liên tiếp", "url": "https://dantri.com.vn/kinh-doanh/viet-nam-xuat-sieu-thang-thu-ba-lien-tiep-20261203114714775.htm", "date": "03/12/2026" },
+    { "name": "VietnamPlus", "title": "Kim ngạch xuất nhập khẩu 11 tháng tăng trưởng mạnh đạt hơn 1,13 nghìn tỷ USD", "url": "https://www.vietnamplus.vn/kim-ngach-xuat-nhap-khau-11-thang-tang-truong-manh-dat-hon-113-nghin-ty-usd-post1152078.vnp", "date": "03/12/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Xuất siêu 3 tháng, vẫn nhập siêu?", "voice": "Ba tháng liền xuất siêu, sao vẫn nhập siêu?" },
+    { "type": "stat", "label": "Xuất siêu tháng 11/2026", "value": "4,24", "unit": "tỷ USD", "note": "Xuất khẩu 65,32 – nhập khẩu 61,08 tỷ USD", "voice": "Theo Cục Thống kê, tháng mười một Việt Nam xuất siêu khoảng bốn phẩy hai bốn tỷ đô la, tháng thứ ba liên tiếp." },
+    { "type": "chart", "heading": "11 tháng 2026 (tỷ USD)", "bars": [ { "label": "Xuất khẩu", "value": 564.68 }, { "label": "Nhập khẩu", "value": 572.49 } ], "unit": "tỷ USD", "voice": "Nhưng cộng cả mười một tháng, nhập khẩu vẫn nhiều hơn xuất khẩu, nhập siêu bảy phẩy tám mốt tỷ đô la." },
+    { "type": "points", "heading": "Vì sao vẫn nhập siêu?", "items": ["Nhập khẩu tăng 39,5%, xuất khẩu 31%", "94% hàng nhập phục vụ sản xuất", "Nhập nhiều nhất từ Trung Quốc"], "voice": "Lý do là nhập khẩu tăng nhanh hơn. Phần lớn là máy móc và nguyên liệu để sản xuất, nhiều nhất từ Trung Quốc." },
+    { "type": "points", "heading": "Nên lưu ý", "items": ["Mỹ: thị trường xuất khẩu lớn nhất", "Số liệu còn có thể điều chỉnh"], "voice": "Mỹ vẫn là thị trường xuất khẩu lớn nhất. Số liệu là ước tính và có thể còn điều chỉnh." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}

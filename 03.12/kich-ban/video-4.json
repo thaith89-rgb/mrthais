@@ -1,0 +1,16 @@
+{
+  "title": "96% doanh nghiệp dự kiến tăng lương năm 2027",
+  "caption": "Theo khảo sát thị trường Việt Nam của Robert Walters được VnExpress dẫn lại, 96% doanh nghiệp tham gia dự kiến tăng lương năm 2027; 91% tăng từ 3% trở lên và 35% sẵn sàng tăng hơn 7%. Mặt bằng điều chỉnh được dự báo khoảng 5–10%, nhưng doanh nghiệp sẽ chọn lọc, ưu tiên vị trí tạo doanh thu, năng suất và chuyển đổi số. 47% doanh nghiệp dự kiến tăng nhân sự từ 5% trở lên, song 78% gặp khó khi tìm ứng viên vừa có chuyên môn vừa có kinh nghiệm thực tế. Ngành điện tử, AI, kỹ thuật, bán dẫn, chuỗi cung ứng đang cần nhiều người. Năm sau bạn mong được tăng bao nhiêu? 👇\nNguồn: VnExpress. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#tangluong", "#vieclam", "#taichinh", "#tintuc"],
+  "sources": [
+    { "name": "VnExpress", "title": "Doanh nghiệp rục rịch tăng lương năm 2027", "url": "https://vnexpress.net/doanh-nghiep-ruc-rich-tang-luong-nam-2027-5151143.html", "date": "02/12/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Năm 2027 có được tăng lương?", "voice": "Năm hai không hai bảy, bạn có được tăng lương?" },
+    { "type": "stat", "label": "Doanh nghiệp dự kiến tăng lương 2027", "value": "96", "unit": "%", "note": "Khảo sát của Robert Walters, theo VnExpress", "voice": "Theo một khảo sát của Robert Walters được VnExpress dẫn lại, chín mươi sáu phần trăm doanh nghiệp tham gia dự kiến tăng lương năm sau." },
+    { "type": "chart", "heading": "Kế hoạch tăng lương (% doanh nghiệp)", "bars": [ { "label": "Tăng lương", "value": 96 }, { "label": "Tăng từ 3%", "value": 91 }, { "label": "Tăng hơn 7%", "value": 35 } ], "unit": "%", "voice": "Chín mươi mốt phần trăm tăng từ ba phần trăm trở lên, ba mươi lăm phần trăm sẵn sàng tăng hơn bảy phần trăm." },
+    { "type": "points", "heading": "Nhưng không tăng đều", "items": ["Mặt bằng dự báo 5–10%", "Ưu tiên vị trí tạo doanh thu", "78% khó tìm người giỏi"], "voice": "Mặt bằng dự báo khoảng năm đến mười phần trăm, nhưng doanh nghiệp sẽ chọn lọc, ưu tiên vị trí tạo doanh thu và người giỏi." },
+    { "type": "points", "heading": "Nên lưu ý", "items": ["Ngành cần người: điện tử, AI, bán dẫn", "Kỹ năng thực tế được trả cao hơn"], "voice": "Các ngành điện tử, AI, bán dẫn đang cần nhiều người. Kỹ năng thực tế giúp bạn có lợi thế khi bàn chuyện lương." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}
