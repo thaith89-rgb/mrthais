@@ -1,0 +1,96 @@
+{
+  "title": "Từ 1/1/2027, 4 tuyến cao tốc tăng phí",
+  "caption": "Từ 0h ngày 1/1/2027, ô tô dưới 12 chỗ đi cao tốc Hà Nội – Hải Phòng sẽ trả khoảng 246.000 đồng/lượt (trước đó 220.000 đồng), tăng khoảng 12% theo lộ trình hợp đồng BOT; xe tải từ 10 tấn và container giữ nguyên. Ba tuyến khác cũng dự kiến nâng giá cơ sở từ 1.700 lên 1.900 đồng/km với xe nhóm 1: Diễn Châu – Bãi Vọt (gần 94.000 đồng/lượt), Nha Trang – Cam Lâm (hơn 93.000 đồng/lượt) và Cam Lâm – Vĩnh Hảo (146.000–149.000 đồng/lượt, tuỳ thuế VAT). Mức phí ba tuyến này vẫn là dự kiến, chờ cơ quan có thẩm quyền chấp thuận. Tết Dương lịch này bạn có đi cao tốc không? 👇\nNguồn: Dân trí, VnExpress, Tiền Phong. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": [
+    "#kinhte",
+    "#caotoc",
+    "#phiBOT",
+    "#giaothong",
+    "#tintuc"
+  ],
+  "sources": [
+    {
+      "name": "Dân trí",
+      "title": "Nhiều tuyến cao tốc đồng loạt tăng phí",
+      "url": "https://dantri.com.vn/kinh-doanh/nhieu-tuyen-cao-toc-dong-loat-tang-phi-20261204113713590.htm",
+      "date": "04/12/2026"
+    },
+    {
+      "name": "VnExpress",
+      "title": "Cao tốc từ Nha Trang tới Vĩnh Hảo sẽ tăng phí",
+      "url": "https://vnexpress.net/cao-toc-tu-nha-trang-toi-vinh-hao-se-tang-phi-5151984.html",
+      "date": "03/12/2026"
+    },
+    {
+      "name": "Tiền Phong",
+      "title": "Chi tiết mức tăng phí trên 4 tuyến cao tốc từ tháng 1/2027",
+      "url": "https://tienphong.vn/chi-tiet-muc-tang-phi-tren-4-tuyen-cao-toc-tu-thang-1-2027-post1900067.tpo",
+      "date": "12/2026"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Đi cao tốc sắp tốn thêm tiền?",
+      "voice": "Đi cao tốc sắp phải trả thêm tiền."
+    },
+    {
+      "type": "stat",
+      "label": "Cao tốc Hà Nội – Hải Phòng, ô tô dưới 12 chỗ",
+      "value": "246.000",
+      "unit": "đồng/lượt",
+      "change": "+26.000",
+      "note": "Từ 1/1/2027, tăng khoảng 12%",
+      "voice": "Từ một tháng một năm sau, ô tô dưới mười hai chỗ đi cao tốc Hà Nội – Hải Phòng sẽ trả khoảng hai trăm bốn mươi sáu nghìn đồng mỗi lượt, tăng khoảng mười hai phần trăm."
+    },
+    {
+      "type": "chart",
+      "heading": "Phí ô tô con (nghìn đồng/lượt)",
+      "bars": [
+        {
+          "label": "HN – Hải Phòng",
+          "value": 246
+        },
+        {
+          "label": "Cam Lâm – Vĩnh Hảo",
+          "value": 149
+        },
+        {
+          "label": "Diễn Châu – Bãi Vọt",
+          "value": 94
+        },
+        {
+          "label": "Nha Trang – Cam Lâm",
+          "value": 93
+        }
+      ],
+      "unit": "nghìn đồng",
+      "voice": "Ba tuyến khác cũng dự kiến tăng. Cam Lâm – Vĩnh Hảo tới một trăm bốn mươi chín nghìn đồng, hai tuyến còn lại khoảng chín mươi ba nghìn đồng mỗi lượt."
+    },
+    {
+      "type": "points",
+      "heading": "Vì sao tăng?",
+      "items": [
+        "Lộ trình trong hợp đồng BOT",
+        "1.700 → 1.900 đồng/km",
+        "Xe tải nặng HN–HP giữ nguyên"
+      ],
+      "voice": "Nhà đầu tư cho biết đây là lộ trình trong hợp đồng BOT. Giá cơ sở xe nhóm một tăng từ một nghìn bảy trăm lên một nghìn chín trăm đồng mỗi ki lô mét."
+    },
+    {
+      "type": "points",
+      "heading": "Nên lưu ý",
+      "items": [
+        "3 tuyến vẫn là dự kiến",
+        "Nha Trang – Vĩnh Hảo: ~240.000đ",
+        "Tính trước chi phí đi Tết"
+      ],
+      "voice": "Mức phí ba tuyến còn lại vẫn là dự kiến. Đi từ Nha Trang tới Vĩnh Hảo, ô tô con trả khoảng hai trăm bốn mươi nghìn đồng."
+    },
+    {
+      "type": "cta",
+      "text": "Theo dõi để cập nhật 17h mỗi ngày",
+      "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày."
+    }
+  ]
+}

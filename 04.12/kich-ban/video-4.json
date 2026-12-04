@@ -1,0 +1,90 @@
+{
+  "title": "Lãi vay mua nhà: ưu đãi 9%, thả nổi tới 15%",
+  "caption": "Lãi suất cho vay đã hạ nhiệt nhưng người mua nhà vẫn dè dặt. Theo khảo sát của Dân trí và Tuổi Trẻ, lãi suất ưu đãi vay mua nhà hiện khoảng 9–10,35%/năm, chỉ cố định từ 6 tháng đến 3 năm đầu; sau đó lãi thả nổi phổ biến khoảng 12–15%/năm. Ví dụ minh hoạ (tính gần đúng): vay 1 tỷ đồng, lãi 9%/năm thì tiền lãi năm đầu khoảng 90 triệu; nếu lãi 15%/năm thì khoảng 150 triệu. Chuyên gia cho rằng lãi suất có thể giảm rõ hơn từ khoảng quý III–IV/2027 nếu giá dầu giảm và lạm phát dịu. Trước khi vay, nên hỏi kỹ cách tính lãi sau ưu đãi và giữ tiền trả nợ gốc + lãi dưới 40% thu nhập. Bạn đang vay mua nhà hay còn chờ? 👇\nNguồn: Dân trí, Tuổi Trẻ, VietnamPlus. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": [
+    "#kinhte",
+    "#laisuat",
+    "#vaymuanha",
+    "#batdongsan",
+    "#tintuc"
+  ],
+  "sources": [
+    {
+      "name": "Dân trí",
+      "title": "Lãi suất cho vay hạ nhiệt, người mua nhà vẫn dè dặt",
+      "url": "https://dantri.com.vn/kinh-doanh/lai-suat-cho-vay-ha-nhiet-nguoi-mua-nha-van-de-dat-20261203170314088.htm",
+      "date": "04/12/2026"
+    },
+    {
+      "name": "Tuổi Trẻ",
+      "title": "Lãi vay hạ nhiệt, giá nhà thứ cấp giảm, thời điểm xuống tiền đã đến?",
+      "url": "https://tuoitre.vn/lai-vay-ha-nhiet-gia-nha-thu-cap-giam-thoi-diem-xuong-tien-da-den-100261202142357713.htm",
+      "date": "02/12/2026"
+    },
+    {
+      "name": "VietnamPlus",
+      "title": "Sacombank dành 10.000 tỷ đồng cho khách hàng cá nhân vay mua nhà",
+      "url": "https://www.vietnamplus.vn/sacombank-danh-10000-ty-dong-cho-khach-hang-ca-nhan-vay-mua-nha-post1151922.vnp",
+      "date": "02/12/2026"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Lãi vay mua nhà đã rẻ chưa?",
+      "voice": "Lãi vay mua nhà đã thật sự rẻ chưa?"
+    },
+    {
+      "type": "stat",
+      "label": "Lãi thả nổi vay mua nhà hiện nay",
+      "value": "12–15",
+      "unit": "%/năm",
+      "note": "Ưu đãi ban đầu khoảng 9–10,35%/năm",
+      "voice": "Các gói ưu đãi hiện có lãi khoảng chín đến mười phẩy ba lăm phần trăm một năm. Nhưng hết ưu đãi, lãi thả nổi phổ biến khoảng mười hai đến mười lăm phần trăm."
+    },
+    {
+      "type": "chart",
+      "heading": "Lãi năm đầu khi vay 1 tỷ (triệu đồng)",
+      "bars": [
+        {
+          "label": "Lãi 9%",
+          "value": 90
+        },
+        {
+          "label": "Lãi 12%",
+          "value": 120
+        },
+        {
+          "label": "Lãi 15%",
+          "value": 150
+        }
+      ],
+      "unit": "triệu đồng",
+      "voice": "Ví dụ, vay một tỷ đồng, lãi chín phần trăm thì tiền lãi năm đầu khoảng chín mươi triệu. Lên mười lăm phần trăm thì khoảng một trăm năm mươi triệu."
+    },
+    {
+      "type": "points",
+      "heading": "Vì sao còn dè dặt?",
+      "items": [
+        "Ưu đãi chỉ vài năm đầu",
+        "Hết ưu đãi, trả góp tăng mạnh",
+        "Lãi có thể giảm rõ từ cuối 2027"
+      ],
+      "voice": "Ưu đãi chỉ cố định vài năm đầu, sau đó tiền trả góp có thể tăng mạnh. Chuyên gia cho rằng lãi suất có thể giảm rõ hơn từ khoảng quý ba, quý bốn năm sau."
+    },
+    {
+      "type": "points",
+      "heading": "Trước khi vay",
+      "items": [
+        "Hỏi rõ lãi sau ưu đãi",
+        "Gốc + lãi dưới 40% thu nhập"
+      ],
+      "voice": "Trước khi vay, hãy hỏi rõ cách tính lãi sau ưu đãi. Chuyên gia khuyên giữ tiền trả gốc và lãi dưới bốn mươi phần trăm thu nhập."
+    },
+    {
+      "type": "cta",
+      "text": "Theo dõi để cập nhật 17h mỗi ngày",
+      "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày."
+    }
+  ]
+}

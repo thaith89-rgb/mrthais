@@ -1,0 +1,87 @@
+{
+  "title": "Nâng hạng rồi, vì sao VN-Index về đáy 7 tháng?",
+  "caption": "Phiên 3/12, VN-Index giảm 20 điểm, về khoảng 1.650 điểm – thấp nhất 7 tháng, dù FTSE Russell đã nâng hạng thị trường Việt Nam lên mới nổi từ 21/9. Từ 18/9 đến 3/12, chỉ số giảm 9,1%. Khối ngoại bán ròng 9/10 phiên gần nhất, cộng dồn 11 tháng năm 2026 hơn 127.000 tỷ đồng. Các chuyên gia được báo chí dẫn lại nêu nguyên nhân: tâm lý \"bán theo tin\" sau nâng hạng, lãi suất trong nước và quốc tế neo cao, USD mạnh và rủi ro địa chính trị. Dòng vốn từ nâng hạng được giải ngân theo 4 đợt đến tháng 9/2027. Bạn nghĩ gì về diễn biến này? 👇\nNguồn: Dân trí, VnExpress. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": [
+    "#kinhte",
+    "#chungkhoan",
+    "#vnindex",
+    "#taichinh",
+    "#tintuc"
+  ],
+  "sources": [
+    {
+      "name": "Dân trí",
+      "title": "Vì sao chứng khoán thấp nhất 7 tháng sau nâng hạng?",
+      "url": "https://dantri.com.vn/kinh-doanh/vi-sao-chung-khoan-thap-nhat-7-thang-sau-nang-hang-20261204082829595.htm",
+      "date": "04/12/2026"
+    },
+    {
+      "name": "Dân trí",
+      "title": "VN-Index lại mất 20 điểm, về vùng thấp nhất 7 tháng",
+      "url": "https://dantri.com.vn/kinh-doanh/vn-index-lai-mat-20-diem-ve-vung-thap-nhat-7-thang-20261203150052923.htm",
+      "date": "03/12/2026"
+    },
+    {
+      "name": "VnExpress",
+      "title": "Vì sao chứng khoán giảm sau khi nâng hạng?",
+      "url": "https://vnexpress.net/vi-sao-chung-khoan-giam-sau-khi-nang-hang-5150758.html",
+      "date": "03/12/2026"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Nâng hạng rồi, sao chứng khoán giảm?",
+      "voice": "Nâng hạng rồi, sao chứng khoán vẫn giảm?"
+    },
+    {
+      "type": "stat",
+      "label": "VN-Index phiên 3/12 – thấp nhất 7 tháng",
+      "value": "1.650",
+      "unit": "điểm",
+      "change": "-20",
+      "note": "Giảm 9,1% từ 18/9 đến 3/12",
+      "voice": "Phiên ba tháng mười hai, VN-Index mất hai mươi điểm, về khoảng một nghìn sáu trăm năm mươi điểm, thấp nhất bảy tháng."
+    },
+    {
+      "type": "chart",
+      "heading": "Khối ngoại bán ròng (nghìn tỷ đồng)",
+      "bars": [
+        {
+          "label": "Năm 2025",
+          "value": 125
+        },
+        {
+          "label": "11 tháng 2026",
+          "value": 127
+        }
+      ],
+      "unit": "nghìn tỷ đồng",
+      "voice": "Khối ngoại bán ròng chín trên mười phiên gần nhất. Mười một tháng năm nay, họ đã bán ròng hơn một trăm hai mươi bảy nghìn tỷ đồng, vượt cả năm ngoái."
+    },
+    {
+      "type": "points",
+      "heading": "Vì sao giảm?",
+      "items": [
+        "\"Bán theo tin\" sau nâng hạng",
+        "Lãi suất neo cao",
+        "USD mạnh, rủi ro địa chính trị"
+      ],
+      "voice": "Theo các chuyên gia, nhiều nhà đầu tư bán theo tin sau nâng hạng. Lãi suất trong nước và quốc tế neo cao, đồng đô la mạnh khiến dòng tiền thận trọng."
+    },
+    {
+      "type": "points",
+      "heading": "Nên lưu ý",
+      "items": [
+        "Vốn nâng hạng vào 4 đợt, đến 9/2027",
+        "Kinh tế tăng chưa chắc chứng khoán tăng"
+      ],
+      "voice": "Dòng vốn từ nâng hạng được giải ngân bốn đợt, kéo dài tới tháng chín năm hai nghìn không trăm hai mươi bảy. Và kinh tế tăng trưởng tốt chưa chắc chứng khoán sẽ tăng ngay."
+    },
+    {
+      "type": "cta",
+      "text": "Theo dõi để cập nhật 17h mỗi ngày",
+      "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày."
+    }
+  ]
+}
