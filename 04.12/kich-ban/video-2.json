@@ -1,0 +1,72 @@
+{
+  "title": "100% người bán online phải xác thực danh tính",
+  "caption": "Ngày 3/12, Đề án phòng, chống hàng giả và bảo vệ người tiêu dùng trên nền tảng số giai đoạn 2027–2030 được phê duyệt. Mục tiêu giai đoạn 2027–2028: 100% người bán, người livestream bán hàng và người tiếp thị liên kết trên nền tảng số được xác thực danh tính điện tử; sản phẩm rủi ro cao thuộc diện bắt buộc phải có thông tin định danh và truy xuất nguồn gốc. Bộ Công Thương sẽ xây dựng hệ thống cảnh báo gian lận thương mại trực tuyến dùng AI, đối chiếu mã số, mã vạch với lô hàng thực tế. Số vụ kiểm tra, xử lý hàng giả trên sàn được đặt mục tiêu tăng ít nhất 20% mỗi năm so với 2026. Bạn từng mua phải hàng giả online chưa? 👇\nNguồn: Dân trí, VnExpress. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": [
+    "#kinhte",
+    "#thuongmaidientu",
+    "#hanggia",
+    "#banhangonline",
+    "#tintuc"
+  ],
+  "sources": [
+    {
+      "name": "Dân trí",
+      "title": "100% người bán hàng trên nền tảng số phải xác thực danh tính điện tử",
+      "url": "https://dantri.com.vn/kinh-doanh/100-nguoi-ban-hang-tren-nen-tang-so-phai-xac-thuc-danh-tinh-dien-tu-20261203191357608.htm",
+      "date": "03/12/2026"
+    },
+    {
+      "name": "VnExpress",
+      "title": "Sẽ dùng AI cảnh báo hàng giả trên nền tảng số",
+      "url": "https://vnexpress.net/se-dung-ai-canh-bao-hang-gia-tren-nen-tang-so-5152347.html",
+      "date": "04/12/2026"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Bán hàng online sắp phải định danh hết?",
+      "voice": "Bán hàng online sắp phải định danh hết."
+    },
+    {
+      "type": "stat",
+      "label": "Người bán online được xác thực danh tính",
+      "value": "100%",
+      "note": "Mục tiêu giai đoạn 2027–2028",
+      "voice": "Đề án chống hàng giả trên nền tảng số vừa được phê duyệt. Mục tiêu: một trăm phần trăm người bán, người livestream và tiếp thị liên kết được xác thực danh tính điện tử."
+    },
+    {
+      "type": "points",
+      "heading": "Siết gian hàng, sản phẩm",
+      "items": [
+        "Sàn xác thực người bán, livestream",
+        "Hàng rủi ro cao phải truy xuất"
+      ],
+      "voice": "Từ năm hai nghìn không trăm hai mươi bảy, sàn phải xác thực người bán và người livestream. Hàng rủi ro cao phải truy xuất được nguồn gốc."
+    },
+    {
+      "type": "points",
+      "heading": "AI soi hàng giả",
+      "items": [
+        "Cảnh báo gian lận bằng AI",
+        "Đối chiếu mã vạch với lô hàng",
+        "Xử lý vi phạm tăng ≥20%/năm"
+      ],
+      "voice": "Bộ Công Thương sẽ dùng AI phát hiện sớm gian hàng vi phạm và đối chiếu mã vạch với lô hàng thật. Số vụ xử lý đặt mục tiêu tăng ít nhất hai mươi phần trăm mỗi năm."
+    },
+    {
+      "type": "points",
+      "heading": "Người mua nên lưu ý",
+      "items": [
+        "Giữ bằng chứng giao dịch",
+        "Khiếu nại để đổi trả, hoàn tiền"
+      ],
+      "voice": "Khi mua online, hãy giữ lại hoá đơn, tin nhắn. Gặp hàng giả, hãy khiếu nại để được đổi trả, hoàn tiền."
+    },
+    {
+      "type": "cta",
+      "text": "Theo dõi để cập nhật 17h mỗi ngày",
+      "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày."
+    }
+  ]
+}
