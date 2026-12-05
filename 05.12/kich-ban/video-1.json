@@ -1,0 +1,17 @@
+{
+  "title": "Vàng miếng tăng 2,5 triệu, lên 138 triệu đồng/lượng",
+  "caption": "Sáng 5/12, vàng miếng SJC tăng 2,5 triệu đồng, lên 134–138 triệu đồng/lượng (mua vào – bán ra), cao nhất kể từ 13/11. Vàng nhẫn SJC khoảng 133,8–137,8 triệu đồng/lượng. Giá thế giới lên khoảng 3.794 USD/ounce, tăng phiên thứ ba liên tiếp, quy đổi khoảng 121 triệu đồng/lượng – thấp hơn giá vàng miếng trong nước khoảng 17 triệu. Nguyên nhân được báo chí nêu: báo cáo việc làm tháng 11 của Mỹ yếu bất ngờ (mất 6.000 việc làm, trong khi dự báo tăng 92.000) và nhu cầu trú ẩn tăng. Chênh lệch mua – bán hiện khoảng 4 triệu đồng/lượng; tuần tới Fed họp chính sách. Bạn đang giữ vàng hay tiền mặt? 👇\nNguồn: VnExpress, Dân trí. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#giavang", "#vangSJC", "#taichinh", "#tintuc"],
+  "sources": [
+    { "name": "VnExpress", "title": "Mỗi lượng vàng miếng tăng 2,5 triệu đồng", "url": "https://vnexpress.net/moi-luong-vang-mieng-tang-2-5-trieu-dong-5152645.html", "date": "05/12/2026" },
+    { "name": "Dân trí", "title": "Giá vàng miếng SJC tăng mạnh 2,5 triệu đồng/lượng, cao nhất 3 tuần", "url": "https://dantri.com.vn/kinh-doanh/gia-vang-mieng-sjc-tang-manh-25-trieu-dongluong-cao-nhat-3-tuan-20261205102339018.htm", "date": "05/12/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Vàng vừa tăng 2,5 triệu một lượng!", "voice": "Vàng miếng vừa tăng hai triệu rưỡi một lượng." },
+    { "type": "stat", "label": "Vàng miếng SJC – giá bán sáng 5/12", "value": "138", "unit": "triệu đồng/lượng", "change": "+2,5", "note": "Cao nhất kể từ 13/11", "voice": "Sáng nay, vàng miếng SJC tăng hai triệu rưỡi, lên một trăm ba mươi tám triệu đồng mỗi lượng, cao nhất kể từ mười ba tháng mười một." },
+    { "type": "points", "heading": "Vì sao tăng?", "items": ["Thế giới lên gần 3.800 USD/ounce", "Mỹ bất ngờ mất 6.000 việc làm", "Nhu cầu trú ẩn tăng"], "voice": "Giá thế giới tăng phiên thứ ba liên tiếp, lên gần ba nghìn tám trăm đô một ounce. Báo cáo việc làm của Mỹ yếu bất ngờ, khiến nhu cầu trú ẩn vào vàng tăng." },
+    { "type": "chart", "heading": "Trong nước vs thế giới (triệu đồng/lượng)", "bars": [{ "label": "SJC bán ra", "value": 138 }, { "label": "Thế giới quy đổi", "value": 121 }], "unit": "triệu đồng/lượng", "voice": "Quy đổi ra, vàng thế giới chỉ khoảng một trăm hai mươi mốt triệu đồng, thấp hơn giá vàng miếng trong nước khoảng mười bảy triệu." },
+    { "type": "points", "heading": "Nên lưu ý", "items": ["Chênh mua – bán khoảng 4 triệu", "Tuần tới Fed họp chính sách"], "voice": "Chênh lệch giữa giá mua và giá bán vẫn khoảng bốn triệu đồng mỗi lượng. Tuần tới, Cục Dự trữ Liên bang Mỹ họp, giá có thể biến động mạnh." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}

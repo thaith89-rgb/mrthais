@@ -1,0 +1,17 @@
+{
+  "title": "Vé máy bay Tết tăng thêm tới gần 2 triệu đồng",
+  "caption": "Chỉ trong vài tuần, giá vé nhiều chặng nội địa dịp Tết Đinh Mùi 2027 tăng thêm khoảng 900.000 đồng đến gần 2 triệu đồng/vé (khảo sát của Dân trí, đã gồm thuế phí). Ví dụ: TP.HCM – Huế khứ hồi ngày 28 tháng Chạp lên khoảng 10 triệu đồng/người; TP.HCM – Vinh khoảng 5,5–5,9 triệu, TP.HCM – Thanh Hoá khoảng 5,8 triệu đồng một chiều; TP.HCM – Hà Nội ngày 4/2 khoảng 3,2–3,7 triệu đồng. Cao điểm Tết (21/1–20/2/2027) dự kiến có hơn 41.000 chuyến bay, gần 9 triệu ghế, tăng 21%, trong đó khoảng 4.900 chuyến bay đêm. Giá vé vẫn neo cao vì nhu cầu dồn vào sát Tết và nhiên liệu bay còn đắt. Giá chỉ là khảo sát tại thời điểm đăng, có thể thay đổi theo ngày, giờ bay. Tết này bạn về quê bằng gì? 👇\nNguồn: Dân trí, Thanh Niên. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#vemaybay", "#tet2027", "#tieudung", "#tintuc"],
+  "sources": [
+    { "name": "Dân trí", "title": "Bamboo Airways vắng mặt, giá vé máy bay Tết này có tăng cao?", "url": "https://dantri.com.vn/kinh-doanh/bamboo-airways-vang-mat-gia-ve-may-bay-tet-nay-co-tang-cao-20261205103816369.htm", "date": "05/12/2026" },
+    { "name": "Thanh Niên", "title": "Nhiều chuyến bay tết đã hết vé, giá neo cao", "url": "https://thanhnien.vn/nhieu-chuyen-bay-tet-da-het-ve-gia-neo-cao-185261204185543176.htm", "date": "04/12/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Vé Tết lại tăng gần 2 triệu?", "voice": "Vé máy bay Tết lại vừa tăng gần hai triệu đồng." },
+    { "type": "stat", "label": "TP.HCM – Huế khứ hồi, 28 Chạp", "value": "10", "unit": "triệu đồng/người", "change": "+3", "note": "Trước đó khoảng 6,5–7 triệu", "voice": "Chặng Thành phố Hồ Chí Minh đi Huế, khứ hồi ngày hai mươi tám tháng Chạp, đã lên khoảng mười triệu đồng mỗi người. Vài tuần trước chỉ khoảng sáu triệu rưỡi đến bảy triệu." },
+    { "type": "chart", "heading": "Vé một chiều từ TP.HCM (triệu đồng)", "bars": [{ "label": "Hà Nội", "value": 3.4 }, { "label": "Vinh", "value": 5.7 }, { "label": "Thanh Hoá", "value": 5.8 }], "unit": "triệu đồng", "voice": "Vé một chiều đi Vinh và Thanh Hoá khoảng năm triệu bảy đến năm triệu tám. Đi Hà Nội ổn định hơn, khoảng ba triệu bốn." },
+    { "type": "points", "heading": "Vì sao vẫn đắt?", "items": ["Gần 9 triệu ghế, tăng 21%", "Nhu cầu dồn sát Tết", "Nhiên liệu bay còn cao"], "voice": "Dịp Tết có gần chín triệu ghế, tăng hai mươi mốt phần trăm. Nhưng nhu cầu dồn vào sát Tết, nhiên liệu bay còn đắt, nên giá khó giảm." },
+    { "type": "points", "heading": "Nên lưu ý", "items": ["So nhiều ngày, giờ bay", "Có khoảng 4.900 chuyến bay đêm", "Giá thay đổi từng ngày"], "voice": "Nếu đã chốt lịch, hãy so sánh nhiều ngày và giờ bay. Dịp này có khoảng bốn nghìn chín trăm chuyến bay đêm. Giá vé thay đổi theo từng ngày." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Trung Quốc mua 17,7 tỷ USD nông sản Việt",
+  "caption": "11 tháng đầu năm 2026, xuất khẩu nông, lâm, thuỷ sản của Việt Nam sang Trung Quốc đạt khoảng 17,7 tỷ USD, tăng 19,4%, chiếm 25,2% tổng kim ngạch – vẫn là thị trường lớn nhất, tăng nhanh hơn Mỹ (2,9%) và Nhật Bản (5,7%). Sầu riêng xuất khẩu gần 4 tỷ USD trong 10 tháng, vượt cả năm trước; riêng Trung Quốc nhập khoảng 3,3 tỷ USD trong 9 tháng. Gạo sang Trung Quốc tăng 79%, cà phê tăng 52,5% về giá trị. Lý do được nêu: vận chuyển gần, giá cạnh tranh (sầu riêng Việt rẻ hơn hàng Thái khoảng 14–15%), vùng trồng và truy xuất nguồn gốc tốt hơn. Thách thức: yêu cầu kiểm dịch, dư lượng thuốc bảo vệ thực vật ngày càng chặt. Bạn nghĩ sao về việc phụ thuộc một thị trường? 👇\nNguồn: VnExpress, Dân trí. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#xuatkhau", "#nongsan", "#saurieng", "#tintuc"],
+  "sources": [
+    { "name": "VnExpress", "title": "Vì sao Trung Quốc tăng mạnh nhập nông sản Việt?", "url": "https://vnexpress.net/vi-sao-trung-quoc-tang-manh-nhap-nong-san-viet-5152408.html", "date": "05/12/2026" },
+    { "name": "VnExpress", "title": "Xuất khẩu sầu riêng cao kỷ lục, tăng gấp 9 lần sau 4 năm", "url": "https://vnexpress.net/xuat-khau-sau-rieng-cao-ky-luc-tang-gap-9-lan-sau-4-nam-5151016.html", "date": "11/2026" },
+    { "name": "Dân trí", "title": "Xuất khẩu rau quả vượt 9,2 tỷ USD, sầu riêng xuất sang Trung Quốc mang về 3,3 tỷ USD", "url": "https://dantri.com.vn/kinh-doanh/xuat-khau-rau-qua-vuot-92-ty-usd-sau-rieng-xuat-sang-trung-quoc-mang-ve-33-ty-usd-20261121093504710.htm", "date": "21/11/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Trung Quốc đang mua mạnh nông sản Việt", "voice": "Trung Quốc đang mua nông sản Việt rất mạnh." },
+    { "type": "stat", "label": "Nông, lâm, thuỷ sản sang Trung Quốc – 11 tháng", "value": "17,7", "unit": "tỷ USD", "change": "+19,4%", "note": "Chiếm 25,2% tổng kim ngạch", "voice": "Mười một tháng năm nay, xuất khẩu nông, lâm, thuỷ sản sang Trung Quốc đạt khoảng mười bảy phẩy bảy tỷ đô, tăng hơn mười chín phần trăm." },
+    { "type": "chart", "heading": "Tăng trưởng theo thị trường (%)", "bars": [{ "label": "Trung Quốc", "value": 19.4 }, { "label": "Nhật Bản", "value": 5.7 }, { "label": "Mỹ", "value": 2.9 }], "unit": "%", "voice": "Mức tăng này vượt xa Nhật Bản và Mỹ. Trung Quốc vẫn là thị trường lớn nhất, chiếm một phần tư kim ngạch." },
+    { "type": "points", "heading": "Mua gì nhiều nhất?", "items": ["Sầu riêng gần 4 tỷ USD (10 tháng)", "Gạo tăng 79%", "Cà phê tăng 52,5%"], "voice": "Sầu riêng mang về gần bốn tỷ đô trong mười tháng, phần lớn sang Trung Quốc. Gạo tăng bảy mươi chín phần trăm, cà phê tăng hơn năm mươi phần trăm." },
+    { "type": "points", "heading": "Nên lưu ý", "items": ["Gần, giá rẻ hơn hàng Thái", "Kiểm dịch ngày càng chặt", "Rủi ro phụ thuộc một thị trường"], "voice": "Lợi thế là vận chuyển gần và giá cạnh tranh. Nhưng yêu cầu kiểm dịch, dư lượng thuốc ngày càng chặt, và phụ thuộc một thị trường luôn có rủi ro." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}

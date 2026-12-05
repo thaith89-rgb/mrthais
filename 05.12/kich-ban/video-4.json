@@ -1,0 +1,17 @@
+{
+  "title": "Mua online: sàn lớn phải cho bạn chọn hãng giao hàng",
+  "caption": "Theo Luật Thương mại điện tử số 122/2025/QH15 (hiệu lực từ 1/7/2026), nền tảng lớn (trên 3 triệu người dùng) phải hiển thị đầy đủ các đơn vị vận chuyển đáp ứng tiêu chí và cho người mua lựa chọn. Tại diễn đàn ngày 3/12, Cục Thương mại điện tử (Bộ Công Thương) cho biết từ 1/1/2027 các nền tảng phải thực hiện nghiêm việc mở quyền chọn đơn vị vận chuyển; theo cơ quan này, việc hiển thị hiện vẫn ưu tiên đơn vị trong hệ sinh thái của nền tảng. Hiện có 9 nền tảng trên 3 triệu người dùng; thương mại điện tử bán lẻ năm 2026 ước đạt 37 tỷ USD. Lưu ý: không phải đơn nào cũng hiện đủ hãng – tuỳ tuyến đường, loại hàng và dịch vụ. Bạn đã từng tự chọn hãng giao hàng chưa? 👇\nNguồn: VnExpress, Báo Đầu tư. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#muasamonline", "#thuongmaidientu", "#giaohang", "#tintuc"],
+  "sources": [
+    { "name": "VnExpress", "title": "Các nền tảng số bị giục mở quyền chọn đơn vị giao hàng cho người dùng", "url": "https://vnexpress.net/cac-nen-tang-so-bi-giuc-mo-quyen-chon-don-vi-giao-hang-cho-nguoi-dung-5152112.html", "date": "04/12/2026" },
+    { "name": "Báo Đầu tư", "title": "Được chọn hãng giao hàng khi mua trên sàn online, nhưng ai quyết định những cái tên được hiện ra?", "url": "https://baodautu.vn/duoc-chon-hang-giao-hang-khi-mua-tren-san-online-nhung-ai-quyet-dinh-nhung-cai-ten-duoc-hien-ra-d710002.html", "date": "30/09/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Mua online, bạn được chọn hãng giao?", "voice": "Mua hàng online, bạn có biết mình được chọn hãng giao hàng?" },
+    { "type": "stat", "label": "Nền tảng trên 3 triệu người dùng phải cho chọn hãng giao", "value": "9", "unit": "nền tảng", "note": "Yêu cầu làm nghiêm từ 1/1/2027", "voice": "Cả nước có chín nền tảng trên ba triệu người dùng. Cục Thương mại điện tử yêu cầu từ một tháng một năm sau, các nền tảng phải làm nghiêm việc cho chọn đơn vị vận chuyển." },
+    { "type": "points", "heading": "Luật nói gì?", "items": ["Luật TMĐT hiệu lực từ 1/7/2026", "Hiện đủ hãng đạt tiêu chí", "Người mua được chọn"], "voice": "Theo Luật Thương mại điện tử có hiệu lực từ tháng bảy, nền tảng lớn phải hiển thị đủ các hãng vận chuyển đạt tiêu chí, để người mua tự chọn." },
+    { "type": "points", "heading": "Vì sao bị giục?", "items": ["Vẫn ưu tiên hãng \"nhà\"", "Hãng Việt nhận đơn lẻ, xa"], "voice": "Theo Cục Thương mại điện tử, việc hiển thị vẫn ưu tiên đơn vị trong hệ sinh thái của nền tảng. Các hãng vận chuyển Việt phản ánh chỉ nhận đơn ít, ở tỉnh xa." },
+    { "type": "points", "heading": "Nên lưu ý", "items": ["Không phải đơn nào cũng đủ hãng", "Xem mục vận chuyển trước khi đặt", "So phí và thời gian giao"], "voice": "Không phải đơn nào cũng hiện đủ hãng, tuỳ tuyến đường và loại hàng. Trước khi đặt, hãy xem mục vận chuyển, so sánh phí và thời gian giao." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}
