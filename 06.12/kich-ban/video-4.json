@@ -1,0 +1,76 @@
+{
+  "title": "Mua online: AI sẽ cảnh báo gian hàng bán hàng giả",
+  "caption": "Ngày 3/12/2026, Thủ tướng Chính phủ phê duyệt Đề án phòng, chống hàng giả, bảo vệ người tiêu dùng trên nền tảng số giai đoạn 2027–2030 (Quyết định 2368/QĐ-TTg). Điểm chính: Bộ Công Thương xây dựng hệ thống cảnh báo gian lận thương mại trực tuyến, dùng AI và phân tích dữ liệu để phát hiện gian hàng bán hàng giả; giai đoạn 2027–2028, 100% người bán, người livestream bán hàng và người tiếp thị liên kết phải xác thực điện tử danh tính; số vụ kiểm tra, xử lý hàng giả trên môi trường số tăng ít nhất 20% mỗi năm so với 2026; 100% yêu cầu hỗ trợ thương lượng của người tiêu dùng về hàng giả (thuộc thẩm quyền) được chuyển tới doanh nghiệp đúng hạn; vi phạm thuộc diện phải công khai sẽ được đăng cảnh báo. Thương mại điện tử Việt Nam ước khoảng 37 tỷ USD năm 2026. Khi mua online: giữ lại hoá đơn, tin nhắn, video mở hàng để khiếu nại khi cần. Bạn từng mua phải hàng giả online chưa? 👇\nNguồn: VnExpress, VietnamPlus. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": [
+    "#kinhte",
+    "#muasamonline",
+    "#hanggia",
+    "#nguoitieudung",
+    "#tintuc"
+  ],
+  "sources": [
+    {
+      "name": "VnExpress",
+      "title": "Sẽ dùng AI cảnh báo hàng giả trên nền tảng số",
+      "url": "https://vnexpress.net/se-dung-ai-canh-bao-hang-gia-tren-nen-tang-so-5152347.html",
+      "date": "04/12/2026"
+    },
+    {
+      "name": "VietnamPlus",
+      "title": "100% người bán trên nền tảng số được xác thực điện tử danh tính",
+      "url": "https://www.vietnamplus.vn/100-nguoi-ban-tren-nen-tang-so-duoc-xac-thuc-dien-tu-danh-tinh-post1152362.vnp",
+      "date": "04/12/2026"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Mua online sắp có AI soi hàng giả",
+      "voice": "Mua sắm online sắp có AI giúp soi hàng giả."
+    },
+    {
+      "type": "stat",
+      "label": "Thương mại điện tử Việt Nam 2026 (ước)",
+      "value": "37",
+      "unit": "tỷ USD",
+      "change": "~+20%/năm",
+      "note": "Đề án chống hàng giả 2027–2030 vừa được duyệt",
+      "voice": "Thương mại điện tử Việt Nam ước khoảng ba mươi bảy tỷ đô năm nay. Ngày ba tháng mười hai, Thủ tướng đã duyệt đề án chống hàng giả trên nền tảng số đến năm hai nghìn không trăm ba mươi."
+    },
+    {
+      "type": "points",
+      "heading": "Có gì mới?",
+      "items": [
+        "AI cảnh báo gian hàng rủi ro",
+        "100% người bán, livestream xác thực danh tính",
+        "Kiểm tra hàng giả tăng ≥ 20%/năm"
+      ],
+      "voice": "Bộ Công Thương sẽ dùng AI để phát hiện gian hàng có nguy cơ bán hàng giả. Mọi người bán, người livestream phải xác thực danh tính. Số vụ kiểm tra tăng ít nhất hai mươi phần trăm mỗi năm."
+    },
+    {
+      "type": "points",
+      "heading": "Người mua được gì?",
+      "items": [
+        "Khiếu nại được chuyển tới người bán",
+        "Vi phạm bị công khai cảnh báo",
+        "Hàng rủi ro cao phải truy xuất nguồn gốc"
+      ],
+      "voice": "Khiếu nại của người mua về hàng giả sẽ được chuyển tới người bán. Gian hàng vi phạm bị công khai, hàng rủi ro cao phải truy xuất nguồn gốc."
+    },
+    {
+      "type": "points",
+      "heading": "Khi mua online",
+      "items": [
+        "Giữ hoá đơn, tin nhắn",
+        "Quay video lúc mở hàng",
+        "Kiểm tra mã vạch, thông tin người bán"
+      ],
+      "voice": "Khi mua online, hãy giữ hoá đơn, tin nhắn và quay video lúc mở hàng để có bằng chứng khiếu nại."
+    },
+    {
+      "type": "cta",
+      "text": "Theo dõi để cập nhật 17h mỗi ngày",
+      "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày."
+    }
+  ]
+}
