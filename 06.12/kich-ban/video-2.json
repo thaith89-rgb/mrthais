@@ -1,0 +1,17 @@
+{
+  "title": "58 tỷ USD vốn ngoại đổ vào Việt Nam sau 11 tháng",
+  "caption": "11 tháng năm 2026, tổng vốn đầu tư nước ngoài đăng ký vào Việt Nam đạt 58,11 tỷ USD, tăng 72,5% so với cùng kỳ (Cục Thống kê, Cục Đầu tư nước ngoài – Bộ Tài chính). Trong đó vốn cấp mới 31,59 tỷ USD, tăng 98%. Quan trọng hơn, vốn FDI thực hiện – tức tiền đã thực sự giải ngân – ước 26,8 tỷ USD, tăng 13,6%, cao nhất cùng kỳ 5 năm. TP.HCM dẫn đầu với hơn 20,5 tỷ USD, khoảng 35% cả nước, nhờ các dự án lớn như cảng trung chuyển quốc tế Cần Giờ. Chế biến, chế tạo chiếm gần 83% vốn thực hiện. Vốn đăng ký là cam kết, còn vốn thực hiện mới là tiền đã vào nền kinh tế. Theo bạn, dòng vốn này tạo thêm việc làm ở đâu? 👇\nNguồn: Báo Đầu tư, Dân trí. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#FDI", "#dautu", "#vimo", "#tintuc"],
+  "sources": [
+    { "name": "Báo Đầu tư", "title": "Vốn FDI vào Việt Nam duy trì đà tăng tốc, 11 tháng đạt 58,11 tỷ USD", "url": "https://baodautu.vn/von-fdi-vao-viet-nam-duy-tri-da-tang-toc-11-thang-dat-5811-ty-usd-d753331.html", "date": "03/12/2026" },
+    { "name": "Dân trí", "title": "Hơn 20,5 tỷ USD vốn FDI đổ vào TPHCM, dẫn đầu cả nước về vốn đăng ký mới", "url": "https://dantri.com.vn/kinh-doanh/hon-205-ty-usd-von-fdi-do-vao-tphcm-dan-dau-ca-nuoc-ve-von-dang-ky-moi-20261205095905924.htm", "date": "05/12/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "58 tỷ USD vốn ngoại vừa đổ vào Việt Nam", "voice": "Năm mươi tám tỷ đô vốn ngoại vừa đổ vào Việt Nam." },
+    { "type": "stat", "label": "Vốn FDI đăng ký 11 tháng 2026", "value": "58,11", "unit": "tỷ USD", "change": "+72,5%", "note": "So với cùng kỳ năm trước", "voice": "Mười một tháng năm nay, tổng vốn đầu tư nước ngoài đăng ký đạt năm mươi tám phẩy một tỷ đô, tăng bảy mươi hai phần trăm so với cùng kỳ." },
+    { "type": "points", "heading": "Tiền thật đã vào", "items": ["Vốn giải ngân 26,8 tỷ USD", "Tăng 13,6%, cao nhất 5 năm", "Gần 83% vào chế biến, chế tạo"], "voice": "Quan trọng hơn, tiền đã thực sự giải ngân đạt hai mươi sáu phẩy tám tỷ đô, cao nhất cùng kỳ năm năm. Gần tám mươi ba phần trăm chảy vào nhà máy chế biến, chế tạo." },
+    { "type": "chart", "heading": "Vốn đăng ký 11 tháng", "bars": [{ "label": "Cả nước", "value": 58.11 }, { "label": "Cấp mới", "value": 31.59 }, { "label": "TP.HCM", "value": 20.52 }], "unit": "tỷ USD", "voice": "Riêng Thành phố Hồ Chí Minh hút hơn hai mươi tỷ đô, khoảng một phần ba cả nước, nhờ các dự án lớn như cảng trung chuyển Cần Giờ." },
+    { "type": "points", "heading": "Nên hiểu đúng", "items": ["Vốn đăng ký là cam kết", "Vốn thực hiện mới là tiền đã chi", "Nhà máy mới thường kéo theo việc làm"], "voice": "Cần phân biệt: vốn đăng ký chỉ là cam kết, vốn thực hiện mới là tiền đã chi. Nhà máy mới thường kéo theo việc làm và nhu cầu nhà ở quanh khu công nghiệp." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}

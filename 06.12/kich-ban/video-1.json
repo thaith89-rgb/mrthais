@@ -1,0 +1,17 @@
+{
+  "title": "Vé tàu Tết: giường nằm lên gần 6 triệu đồng",
+  "caption": "Vé tàu Tết Đinh Mùi 2027 giá phổ thông đang cạn dần. Theo khảo sát của Dân trí ngày 5/12, chuyến SE22 Sài Gòn – Đà Nẵng ngày 25 tháng Chạp (1/2/2027) chỉ còn vài giường nằm khoang 4 giá khoảng 5,9 triệu đồng – gấp hơn 5 lần mức khoảng 1,1 triệu đồng ghi nhận ngày 30/11 cho cùng chặng. Một số chuyến chỉ còn khoang VIP 7,2–7,8 triệu đồng. Sau 3 tháng mở bán, ngành đường sắt bán khoảng 107.000 vé, bằng 88% cùng kỳ. Giá vé Tết năm nay tăng khoảng 4–8% so với năm trước; chặng TP.HCM – Hà Nội phổ biến 2,5–4 triệu đồng. Chiều Hà Nội – TP.HCM sau Tết vẫn còn khá nhiều vé. Ưu đãi: mua trước từ 10 ngày (chặng từ 900 km) giảm 5–20%, sinh viên giảm 10–20%, khứ hồi giảm 5% chiều về. Giá là khảo sát tại thời điểm đăng báo, có thể thay đổi. Tết này bạn về quê bằng gì? 👇\nNguồn: Dân trí, VnExpress. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#vetau", "#tet2027", "#tieudung", "#tintuc"],
+  "sources": [
+    { "name": "Dân trí", "title": "Cạn vé tàu Tết giá rẻ, khách đặt muộn phải mua giường gần 6 triệu đồng", "url": "https://dantri.com.vn/kinh-doanh/can-ve-tau-tet-gia-re-khach-dat-muon-phai-mua-giuong-gan-6-trieu-dong-20261205195707063.htm", "date": "05/12/2026" },
+    { "name": "VnExpress", "title": "Mở bán 300.000 vé tàu Tết, giá cao nhất gần 4 triệu đồng", "url": "https://vnexpress.net/mo-ban-300-000-ve-tau-tet-gia-cao-nhat-gan-4-trieu-dong-5116787.html", "date": "05/09/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Một giường tàu Tết gần 6 triệu?", "voice": "Một giường tàu Tết, gần sáu triệu đồng?" },
+    { "type": "stat", "label": "Giường khoang 4, Sài Gòn – Đà Nẵng, 25 Chạp", "value": "5,9", "unit": "triệu đồng", "change": "gấp hơn 5 lần", "note": "So với khoảng 1,1 triệu ngày 30/11", "voice": "Theo khảo sát của báo Dân trí, chuyến Sài Gòn đi Đà Nẵng ngày hai mươi lăm tháng Chạp chỉ còn vài giường nằm, giá khoảng năm triệu chín, gấp hơn năm lần so với cuối tháng mười một." },
+    { "type": "points", "heading": "Vì sao đắt?", "items": ["Vé giá rẻ đã bán hết", "Chỉ còn chỗ cao cấp, VIP", "Giá Tết tăng 4–8% so với năm trước"], "voice": "Vé giá rẻ đã hết, nhiều chuyến chỉ còn khoang cao cấp, có nơi tới bảy triệu tám. Mặt bằng giá vé Tết năm nay cũng tăng khoảng bốn đến tám phần trăm." },
+    { "type": "chart", "heading": "Cùng chặng, giá giường khoang 4", "bars": [{ "label": "30/11", "value": 1.1 }, { "label": "Cuối tháng 11", "value": 3.4 }, { "label": "5/12", "value": 5.9 }], "unit": "triệu đồng", "voice": "Chỉ trong khoảng một tuần, cùng một chỗ nằm, giá đi từ một triệu mốt, lên ba triệu tư, rồi năm triệu chín." },
+    { "type": "points", "heading": "Nên lưu ý", "items": ["Chiều Hà Nội – TP.HCM sau Tết còn vé", "Mua trước 10 ngày giảm 5–20%", "Sinh viên giảm 10–20%"], "voice": "Chiều ra Bắc vào Nam sau Tết vẫn còn khá nhiều vé. Mua trước mười ngày, chặng dài được giảm năm đến hai mươi phần trăm, sinh viên giảm mười đến hai mươi phần trăm." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}

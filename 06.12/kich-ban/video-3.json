@@ -1,0 +1,17 @@
+{
+  "title": "Moody's nâng hạng tín nhiệm Việt Nam lên Ba1",
+  "caption": "Cuối tháng 11/2026, Moody's nâng xếp hạng tín nhiệm quốc gia của Việt Nam từ Ba2 lên Ba1, triển vọng Ổn định – chỉ còn cách nhóm \"hạng đầu tư\" một bậc. Lý do được nêu: cải cách thể chế, quản trị tốt hơn, FDI tăng mạnh và nợ công thấp (khoảng 30% GDP). Trước đó, R&I (Nhật Bản) đã nâng Việt Nam lên BBB- (hạng đầu tư) hồi tháng 10; S&P và Fitch đang ở BB+. Vì sao người bình thường nên quan tâm? Theo chuyên gia VIS Ratings được VnExpress dẫn, về lý thuyết chi phí vay vốn nước ngoài có thể giảm khoảng 0,6 điểm phần trăm; khi ngân hàng huy động vốn rẻ hơn, doanh nghiệp và người vay trong nước có thể được hưởng lãi suất cạnh tranh hơn – nhưng không phải ngay lập tức. Mục tiêu của Chính phủ: đạt hạng đầu tư vào năm 2030. 👇\nNguồn: VnExpress, VietnamPlus. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#taichinh", "#xephangtinnhiem", "#vimo", "#tintuc"],
+  "sources": [
+    { "name": "VnExpress", "title": "Doanh nghiệp lợi gì khi Việt Nam được nâng hạng tín nhiệm quốc gia?", "url": "https://vnexpress.net/doanh-nghiep-loi-gi-khi-viet-nam-duoc-nang-hang-tin-nhiem-quoc-gia-5152050.html", "date": "04/12/2026" },
+    { "name": "VietnamPlus", "title": "Moody's upgrades Vietnam's rating to Ba1, outlook stable", "url": "https://en.vietnamplus.vn/moodys-upgrades-vietnams-rating-to-ba1-outlook-stable-post356340.vnp", "date": "12/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Việt Nam vừa được nâng hạng tín nhiệm", "voice": "Việt Nam vừa được nâng hạng tín nhiệm quốc gia." },
+    { "type": "stat", "label": "Moody's – xếp hạng quốc gia", "value": "Ba1", "unit": "triển vọng Ổn định", "change": "từ Ba2", "note": "Cách hạng đầu tư 1 bậc", "voice": "Cuối tháng mười một, Moody's nâng xếp hạng của Việt Nam từ Ba hai lên Ba một, chỉ còn cách nhóm hạng đầu tư một bậc." },
+    { "type": "points", "heading": "Vì sao được nâng?", "items": ["Cải cách thể chế, quản trị", "Vốn FDI tăng mạnh", "Nợ công thấp, khoảng 30% GDP"], "voice": "Moody's đánh giá cao cải cách thể chế và quản trị, dòng vốn nước ngoài tăng mạnh, cùng nợ công thấp, khoảng ba mươi phần trăm GDP." },
+    { "type": "points", "heading": "Liên quan gì tới bạn?", "items": ["Vay vốn ngoại rẻ hơn ~0,6 điểm %", "Ngân hàng huy động vốn rẻ hơn", "Lãi vay có thể dễ chịu hơn – không ngay lập tức"], "voice": "Theo chuyên gia, về lý thuyết chi phí vay nước ngoài có thể giảm khoảng không phẩy sáu điểm phần trăm. Ngân hàng có vốn rẻ hơn thì lãi vay trong nước có thể dễ chịu hơn, nhưng cần thời gian." },
+    { "type": "points", "heading": "Nên lưu ý", "items": ["S&P, Fitch vẫn ở mức BB+", "Mục tiêu hạng đầu tư năm 2030", "Lãi suất còn phụ thuộc nhiều yếu tố"], "voice": "S và P cùng Fitch vẫn giữ mức B B cộng. Mục tiêu là đạt hạng đầu tư vào năm hai nghìn không trăm ba mươi. Lãi suất thực tế vẫn phụ thuộc nhiều yếu tố khác." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}
