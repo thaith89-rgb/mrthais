@@ -1,0 +1,16 @@
+{
+  "title": "Xăng giảm 7 kỳ, vé xe và vé tàu bắt đầu giảm",
+  "caption": "Sau 7 kỳ điều hành giảm liên tiếp (1/11–3/12), xăng E5 RON 92 còn 17.840 đồng/lít – thấp nhất từ đầu năm, giảm 8.180 đồng/lít; E10 còn 18.580 đồng/lít, giảm 7.150 đồng; dầu diesel giảm 5.460 đồng/lít. Theo Dân trí, một số nhà xe đã giảm 20.000–30.000 đồng/vé; đường sắt giảm 10–40% giá vé một số tuyến từ 2/12 đến 30/12. Bộ Xây dựng yêu cầu không để giá cước \"tăng khi nhiên liệu tăng nhưng không giảm khi nhiên liệu giảm\" và đã lập đoàn kiểm tra. Dù vậy, việc giảm giá vé chưa phổ biến. Trước khi mua vé, hãy so sánh giá niêm yết. Hãng xe bạn hay đi đã giảm giá chưa? 👇\nNguồn: Dân trí. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#giaxang", "#vexe", "#vetau", "#tintuc"],
+  "sources": [
+    { "name": "Dân trí", "title": "Xăng dầu giảm 7 phiên liên tiếp, thêm nhiều nhà xe và đường sắt hạ giá vé", "url": "https://dantri.com.vn/kinh-doanh/xang-dau-giam-7-phien-lien-tiep-them-nhieu-nha-xe-va-duong-sat-ha-gia-ve-20261207123013540.htm", "date": "07/12/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Xăng giảm 8.000đ, vé xe giảm chưa?", "voice": "Xăng đã giảm hơn tám nghìn đồng, vé xe giảm chưa?" },
+    { "type": "stat", "label": "Xăng E5 RON 92 (từ 3/12)", "value": "17.840", "unit": "đồng/lít", "change": "-8.180", "note": "7 kỳ giảm liên tiếp, thấp nhất từ đầu năm", "voice": "Sau bảy kỳ giảm liên tiếp, xăng E5 còn mười bảy nghìn tám trăm bốn mươi đồng một lít, thấp nhất từ đầu năm." },
+    { "type": "points", "heading": "Giá vé đã giảm ở đâu?", "items": ["Vài nhà xe giảm 20.000–30.000đ/vé", "Tàu hỏa giảm 10–40% một số tuyến", "Áp dụng đến 30/12"], "voice": "Theo Dân trí, một số nhà xe đã giảm hai mươi đến ba mươi nghìn đồng mỗi vé. Đường sắt giảm mười đến bốn mươi phần trăm một số tuyến đến ba mươi tháng mười hai." },
+    { "type": "points", "heading": "Vì sao còn chậm?", "items": ["Giảm giá vé chưa phổ biến", "Diesel giảm ít hơn xăng", "Bộ Xây dựng lập đoàn kiểm tra"], "voice": "Nhưng việc giảm vé chưa phổ biến, vì dầu diesel giảm ít hơn xăng. Bộ Xây dựng đã lập đoàn kiểm tra giá cước." },
+    { "type": "points", "heading": "Trước khi mua vé", "items": ["So sánh giá niêm yết", "Hỏi chương trình giảm giá", "Giữ vé, hoá đơn"], "voice": "Trước khi mua vé, hãy so sánh giá niêm yết và hỏi chương trình giảm giá." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}
