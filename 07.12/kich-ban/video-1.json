@@ -1,0 +1,22 @@
+{
+  "title": "Giá USD ngân hàng quay đầu giảm mạnh",
+  "caption": "Sau khoảng một tháng tăng gần 3%, giá USD bán ra tại ngân hàng lên đỉnh 26.550 đồng rồi quay đầu giảm mạnh hai phiên liên tiếp. Sáng 7/12, Vietcombank bán ra 26.150 đồng/USD, giảm 140 đồng so với cuối tuần trước; tỷ giá trung tâm 25.695 đồng. Nguyên nhân: số liệu việc làm Mỹ tháng 11 yếu hơn dự kiến khiến USD quốc tế suy yếu; Ngân hàng Nhà nước hoán đổi ngoại tệ, bổ sung thanh khoản tiền đồng dịp cuối năm. Nếu bạn có nhu cầu ngoại tệ thật (du học, du lịch, nhập hàng), hãy mua đúng kênh ngân hàng, tránh mua bán ngoại tệ trái phép. Bạn có hay theo dõi tỷ giá không? 👇\nNguồn: VnExpress, Tuổi Trẻ. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#taichinh", "#tygia", "#giausd", "#tintuc"],
+  "sources": [
+    { "name": "VnExpress", "title": "Giá USD giảm mạnh", "url": "https://vnexpress.net/gia-usd-giam-manh-5153199.html", "date": "07/12/2026" },
+    { "name": "Tuổi Trẻ", "title": "Giá USD ngân hàng giảm mạnh sau khi lập đỉnh", "url": "https://tuoitre.vn/gia-usd-ngan-hang-giam-manh-sau-khi-lap-dinh-100261206213201004.htm", "date": "06/12/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Giá USD vừa đảo chiều?", "voice": "Giá đô la Mỹ vừa đảo chiều." },
+    { "type": "stat", "label": "USD bán ra tại Vietcombank (7/12)", "value": "26.150", "unit": "đồng/USD", "change": "-400 so với đỉnh", "note": "Đỉnh 26.550 đồng đầu tháng 12", "voice": "Sáng bảy tháng mười hai, Vietcombank bán ra hai mươi sáu nghìn một trăm năm mươi đồng một đô, thấp hơn đỉnh gần đây khoảng bốn trăm đồng." },
+    { "type": "chart", "heading": "Giá USD bán ra (đồng)", "bars": [
+      { "label": "Đầu 11", "value": 25780 },
+      { "label": "Đỉnh 12", "value": 26550 },
+      { "label": "6/12", "value": 26280 },
+      { "label": "7/12", "value": 26150 }
+    ], "unit": "đồng/USD", "voice": "Trước đó, giá đô đã tăng gần ba phần trăm trong khoảng một tháng." },
+    { "type": "points", "heading": "Vì sao giảm?", "items": ["Việc làm Mỹ yếu, USD thế giới giảm", "NHNN hoán đổi ngoại tệ, bơm tiền đồng", "Tỷ giá trung tâm 25.695 đồng"], "voice": "Số liệu việc làm Mỹ yếu khiến đồng đô thế giới suy yếu. Ngân hàng Nhà nước cũng hoán đổi ngoại tệ, bổ sung tiền đồng dịp cuối năm." },
+    { "type": "points", "heading": "Bạn nên lưu ý", "items": ["Tỷ giá còn biến động", "Mua ngoại tệ đúng nhu cầu", "Chỉ giao dịch qua ngân hàng"], "voice": "Tỷ giá vẫn có thể biến động. Nếu cần ngoại tệ, hãy mua đúng nhu cầu và qua ngân hàng." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}

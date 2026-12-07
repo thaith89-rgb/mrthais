@@ -1,0 +1,76 @@
+{
+  "title": "Đề xuất: đơn hàng ngoại trên 100.000 đồng phải chịu thuế",
+  "caption": "Bộ Tài chính đề xuất hạ mạnh ngưỡng miễn thuế nhập khẩu với hàng giá trị nhỏ: chỉ miễn khi trị giá mỗi lần nhập khẩu từ 100.000 đồng trở xuống (hoặc số thuế từ 10.000 đồng trở xuống), thay vì 1 triệu đồng như với hàng gửi bưu chính, chuyển phát nhanh hiện nay. Mức này áp dụng chung, kể cả hàng mua qua thương mại điện tử từ nước ngoài. Lý do: đơn hàng nhỏ tăng đột biến, có tình trạng chia nhỏ đơn, khai sai trị giá để được miễn thuế, gây thiệt thòi cho doanh nghiệp trong nước nộp thuế đầy đủ. Mỹ, EU, Thái Lan cũng đang thu hẹp hoặc bỏ ngưỡng miễn thuế. Đây mới là dự thảo đang lấy ý kiến, chưa có hiệu lực. Nếu được thông qua, nhiều đơn hàng ngoại có thể đắt hơn. Bạn hay mua hàng nước ngoài trên sàn không? 👇\nNguồn: Dân trí, Tiền Phong. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": [
+    "#kinhte",
+    "#thue",
+    "#muasamonline",
+    "#thuongmaidientu",
+    "#tintuc"
+  ],
+  "sources": [
+    {
+      "name": "Dân trí",
+      "title": "Hàng mua từ nước ngoài: Đề xuất chỉ miễn thuế đơn hàng dưới 100.000 đồng",
+      "url": "https://dantri.com.vn/kinh-doanh/hang-mua-tu-nuoc-ngoai-de-xuat-chi-mien-thue-don-hang-duoi-100000-dong-20261206211343450.htm",
+      "date": "06/12/2026"
+    },
+    {
+      "name": "Tiền Phong",
+      "title": "Đề xuất siết hàng nhập khẩu trị giá nhỏ, ngăn chia 'lẻ' đơn để né thuế",
+      "url": "https://tienphong.vn/de-xuat-siet-hang-nhap-khau-tri-gia-nho-ngan-chia-le-don-de-ne-thue-post1874682.tpo",
+      "date": "08/09/2026"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Đơn hàng ngoại 100.000đ cũng có thể chịu thuế?",
+      "voice": "Đơn hàng nước ngoài trên một trăm nghìn đồng có thể phải chịu thuế."
+    },
+    {
+      "type": "stat",
+      "label": "Ngưỡng miễn thuế nhập khẩu đề xuất",
+      "value": "100.000",
+      "unit": "đồng/lần nhập khẩu",
+      "change": "-900.000 so với hiện nay",
+      "note": "Hiện nay: 1 triệu đồng. Dự thảo, chưa có hiệu lực",
+      "voice": "Bộ Tài chính đề xuất chỉ miễn thuế nhập khẩu khi mỗi lần nhập có giá trị từ một trăm nghìn đồng trở xuống, thay vì một triệu đồng như hàng chuyển phát hiện nay."
+    },
+    {
+      "type": "points",
+      "heading": "Vì sao siết?",
+      "items": [
+        "Đơn hàng nhỏ tăng đột biến",
+        "Chia nhỏ đơn để né thuế",
+        "Công bằng với doanh nghiệp trong nước"
+      ],
+      "voice": "Lý do là đơn hàng nhỏ tăng đột biến, có tình trạng chia nhỏ đơn để né thuế, gây thiệt cho doanh nghiệp trong nước."
+    },
+    {
+      "type": "points",
+      "heading": "Ảnh hưởng tới bạn",
+      "items": [
+        "Áp dụng cả hàng mua trên sàn",
+        "Đơn hàng ngoại có thể đắt hơn",
+        "Mỹ, EU, Thái Lan cũng siết"
+      ],
+      "voice": "Quy định áp dụng cả với hàng mua trên sàn thương mại điện tử, nên nhiều đơn hàng ngoại có thể đắt hơn."
+    },
+    {
+      "type": "points",
+      "heading": "Lưu ý",
+      "items": [
+        "Mới là dự thảo",
+        "Chưa áp dụng ngay",
+        "Theo dõi khi có quy định chính thức"
+      ],
+      "voice": "Đây mới là dự thảo, chưa áp dụng. Hãy theo dõi khi có quy định chính thức."
+    },
+    {
+      "type": "cta",
+      "text": "Theo dõi để cập nhật 17h mỗi ngày",
+      "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày."
+    }
+  ]
+}
