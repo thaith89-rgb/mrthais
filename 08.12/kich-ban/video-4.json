@@ -8,7 +8,7 @@
   ],
   "scenes": [
     { "type": "hook", "text": "Người Việt mua sắm online nhiều cỡ nào?", "voice": "Người Việt mua sắm online nhiều cỡ nào?" },
-    { "type": "stat", "label": "Quy mô thương mại điện tử 2026 (dự kiến)", "value": "37", "unit": "tỷ USD", "change": "+~21% so với 2025", "note": "Theo Bộ Công Thương", "voice": "Theo Bộ Công Thương, năm nay quy mô thương mại điện tử Việt Nam dự kiến vượt ba mươi bảy tỷ đô, tăng khoảng hai mươi mốt phần trăm." },
+    { "type": "stat", "label": "Quy mô thương mại điện tử 2026 (dự kiến)", "value": "37", "unit": "tỷ USD", "change": "+gần 21% so với 2025", "note": "Theo Bộ Công Thương", "voice": "Theo Bộ Công Thương, năm nay quy mô thương mại điện tử Việt Nam dự kiến vượt ba mươi bảy tỷ đô, tăng khoảng hai mươi mốt phần trăm." },
     { "type": "chart", "heading": "Quy mô TMĐT Việt Nam (tỷ USD)", "bars": [ { "label": "2025", "value": 31 }, { "label": "2026 (dự kiến)", "value": 37 } ], "unit": "tỷ USD", "voice": "Năm ngoái, con số này khoảng ba mươi mốt tỷ đô." },
     { "type": "points", "heading": "Luật chơi mới", "items": ["Luật TMĐT hiệu lực từ 1/7/2026", "Người bán, livestream phải xác thực", "Siết hàng giả, hàng nhái"], "voice": "Từ một tháng bảy, luật Thương mại điện tử có hiệu lực. Người bán và người livestream phải xác thực danh tính, hàng giả bị siết chặt." },
     { "type": "points", "heading": "Khi mua online, nhớ", "items": ["Chọn gian hàng rõ thông tin", "Kiểm tra hàng khi nhận", "Lưu lại lịch sử đơn hàng"], "voice": "Khi mua online, hãy chọn gian hàng có thông tin rõ ràng, kiểm tra hàng khi nhận và lưu lại lịch sử đơn hàng." },
