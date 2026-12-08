@@ -1,0 +1,18 @@
+{
+  "title": "Giá dầu thế giới thủng mốc 90 USD",
+  "caption": "Giá dầu Brent giảm còn khoảng 89–90 USD/thùng (8/12), thấp hơn khoảng 24% so với đỉnh gần 120 USD cuối tháng 10, dù eo biển Hormuz vẫn chưa thông suốt. Dầu WTI quanh 81 USD/thùng. Nguyên nhân theo Dân trí: Mỹ khai thác kỷ lục hơn 14 triệu thùng/ngày; xuất khẩu dầu vùng Vịnh phục hồi khoảng 80% so với trước căng thẳng nhờ tuyến thay thế; nhiều tổ chức dự báo thị trường dư cung năm 2027. Tuy vậy, rủi ro tấn công tàu chở dầu vẫn còn nên giá có thể biến động mạnh. Trong nước, xăng E5 RON 92 đang ở mức 17.840 đồng/lít sau 7 kỳ giảm liên tiếp. Bạn thấy giá xăng đã \"dễ thở\" hơn chưa? 👇\nNguồn: Dân trí. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#giadau", "#giaxang", "#thegioi", "#tintuc"],
+  "sources": [
+    { "name": "Dân trí", "title": "Nguyên nhân giá dầu thế giới giảm mạnh hơn 20% dù eo biển Hormuz vẫn nghẽn", "url": "https://dantri.com.vn/kinh-doanh/nguyen-nhan-gia-dau-the-gioi-giam-manh-hon-20-du-eo-bien-hormuz-van-nghen-20261208132535413.htm", "date": "08/12/2026" },
+    { "name": "Dân trí", "title": "Mỹ khai thác kỷ lục, vùng Vịnh xuất khẩu phục hồi: giá dầu thủng mốc 90 USD", "url": "https://dantri.com.vn/kinh-doanh/my-khai-thac-ky-luc-vung-vinh-xuat-khau-phuc-hoi-gia-dau-thung-moc-90-usd-20261208094731400.htm", "date": "08/12/2026" },
+    { "name": "Dân trí", "title": "Xăng dầu giảm 7 phiên liên tiếp, thêm nhiều nhà xe và đường sắt hạ giá vé", "url": "https://dantri.com.vn/kinh-doanh/xang-dau-giam-7-phien-lien-tiep-them-nhieu-nha-xe-va-duong-sat-ha-gia-ve-20261207123013540.htm", "date": "07/12/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Giá dầu mất hơn 20% chỉ trong một tháng", "voice": "Giá dầu thế giới vừa mất hơn hai mươi phần trăm." },
+    { "type": "stat", "label": "Dầu Brent (chiều 8/12)", "value": "89,68", "unit": "USD/thùng", "change": "-24% so với đỉnh", "note": "Đỉnh gần 120 USD cuối tháng 10", "voice": "Chiều tám tháng mười hai, dầu Brent còn khoảng tám mươi chín đô một thùng, thấp hơn khoảng hai mươi bốn phần trăm so với đỉnh gần một trăm hai mươi đô cuối tháng mười." },
+    { "type": "chart", "heading": "Dầu Brent (USD/thùng)", "bars": [ { "label": "Đỉnh T10", "value": 120 }, { "label": "Chốt 7/12", "value": 89.89 }, { "label": "Chiều 8/12", "value": 89.68 } ], "unit": "USD/thùng", "voice": "Đây đã là phiên giảm thứ tư liên tiếp, xuống dưới mốc chín mươi đô." },
+    { "type": "points", "heading": "Vì sao giảm?", "items": ["Mỹ khai thác kỷ lục 14 triệu thùng/ngày", "Xuất khẩu vùng Vịnh hồi phục khoảng 80%", "Lo dư cung năm 2027"], "voice": "Mỹ khai thác dầu ở mức kỷ lục, xuất khẩu vùng Vịnh hồi phục khoảng tám mươi phần trăm, và nhiều tổ chức dự báo dư cung năm sau." },
+    { "type": "points", "heading": "Bạn nên lưu ý", "items": ["Rủi ro Hormuz vẫn còn", "Giá dầu có thể đảo chiều nhanh", "Xăng E5 trong nước: 17.840đ/lít"], "voice": "Rủi ro vận tải ở Hormuz vẫn còn, nên giá dầu có thể đảo chiều. Trong nước, xăng E5 đang ở mức mười bảy nghìn tám trăm bốn mươi đồng một lít." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}

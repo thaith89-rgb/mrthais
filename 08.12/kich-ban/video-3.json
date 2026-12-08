@@ -1,0 +1,17 @@
+{
+  "title": "62% doanh nghiệp dự kiến tăng tuyển dụng đầu 2027",
+  "caption": "Khảo sát triển vọng việc làm của ManpowerGroup với 264 doanh nghiệp tại Việt Nam: 62% dự kiến tăng nhân sự trong quý 1/2027, 13% dự kiến giảm, 23% giữ nguyên. Chỉ số triển vọng tuyển dụng ròng của Việt Nam đạt 49%, cao hơn khu vực châu Á – Thái Bình Dương & Trung Đông (38%) và toàn cầu (31%), đứng thứ 2 trong 42 thị trường. Xây dựng và bất động sản dẫn đầu với 71%, tiếp theo là ngành thông tin (55%) và tài chính – bảo hiểm (48%). Miền Bắc tích cực nhất (63%), miền Trung thấp nhất (25%). Ngành của bạn đang tuyển thêm người không? 👇\nNguồn: Tuổi Trẻ, VnExpress (khảo sát ManpowerGroup). Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#vieclam", "#tuyendung", "#nhansu", "#tintuc"],
+  "sources": [
+    { "name": "Tuổi Trẻ", "title": "Gần 2/3 doanh nghiệp dự kiến tăng tuyển dụng, xây dựng và bất động sản dẫn đầu", "url": "https://tuoitre.vn/gan-2-3-doanh-nghiep-du-kien-tang-tuyen-dung-xay-dung-va-bat-dong-san-dan-dau-100261208123854958.htm", "date": "08/12/2026" },
+    { "name": "VnExpress", "title": "Xây dựng, bất động sản triển vọng tăng tuyển dụng vào 2027", "url": "https://vnexpress.net/xay-dung-bat-dong-san-trien-vong-tang-tuyen-dung-vao-2027-5153210.html", "date": "08/12/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Đầu năm 2027, doanh nghiệp sẽ tuyển thêm người?", "voice": "Đầu năm hai nghìn không trăm hai mươi bảy, doanh nghiệp có tuyển thêm người không?" },
+    { "type": "stat", "label": "Doanh nghiệp dự kiến tăng nhân sự quý 1/2027", "value": "62%", "unit": "doanh nghiệp được hỏi", "note": "Khảo sát ManpowerGroup, 264 doanh nghiệp", "voice": "Khảo sát của ManpowerGroup cho thấy sáu mươi hai phần trăm doanh nghiệp tại Việt Nam dự kiến tăng nhân sự trong quý một năm sau." },
+    { "type": "chart", "heading": "Triển vọng tuyển dụng ròng (%)", "bars": [ { "label": "Việt Nam", "value": 49 }, { "label": "Khu vực", "value": 38 }, { "label": "Toàn cầu", "value": 31 } ], "unit": "%", "voice": "Chỉ số triển vọng tuyển dụng ròng của Việt Nam đạt bốn mươi chín phần trăm, đứng thứ hai trong bốn mươi hai thị trường." },
+    { "type": "points", "heading": "Ngành nào cần người?", "items": ["Xây dựng, bất động sản: 71%", "Thông tin: 55%", "Tài chính, bảo hiểm: 48%"], "voice": "Xây dựng và bất động sản dẫn đầu với bảy mươi mốt phần trăm, nhờ các dự án hạ tầng. Tiếp theo là ngành thông tin, tài chính và bảo hiểm." },
+    { "type": "points", "heading": "Bạn nên lưu ý", "items": ["Miền Bắc tích cực nhất: 63%", "Miền Trung thấp nhất: 25%", "Cập nhật kỹ năng để nắm cơ hội"], "voice": "Miền Bắc có triển vọng tốt nhất, miền Trung thấp nhất. Hãy cập nhật kỹ năng để sẵn sàng cho cơ hội mới." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}
