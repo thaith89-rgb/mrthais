@@ -1,0 +1,16 @@
+{
+  "title": "Người dân bớt để tiền trong tài khoản thanh toán",
+  "caption": "Theo số liệu Ngân hàng Nhà nước, đến cuối quý III/2026, tiền gửi thanh toán của cá nhân còn hơn 1,176 triệu tỷ đồng, giảm khoảng 44.000 tỷ đồng so với cuối quý II. Trong khi đó, số tài khoản thanh toán cá nhân vẫn lập kỷ lục hơn 267,4 triệu, bình quân mỗi tài khoản khoảng 4,4 triệu đồng. Lý do: tiền gửi không kỳ hạn chỉ được trả lãi tối đa 0,5%/năm, thấp hơn nhiều so với tiền gửi có kỳ hạn, nên nhiều người chuyển sang gửi tiết kiệm. Tổng tiền gửi của dân cư vẫn tăng hơn 12,3% từ đầu năm, lên hơn 11,61 triệu tỷ đồng. Bạn để bao nhiêu tiền trong tài khoản thanh toán? 👇\nNguồn: VnExpress (số liệu Ngân hàng Nhà nước). Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#taichinh", "#nganhang", "#tietkiem", "#tintuc"],
+  "sources": [
+    { "name": "VnExpress", "title": "Người dân bớt để tiền trong tài khoản thanh toán", "url": "https://vnexpress.net/nguoi-dan-bot-de-tien-trong-tai-khoan-thanh-toan-5153366.html", "date": "08/12/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Tiền \"nằm im\" trong tài khoản đang giảm?", "voice": "Người Việt đang bớt để tiền nằm im trong tài khoản." },
+    { "type": "stat", "label": "Tiền gửi thanh toán cá nhân cuối quý III", "value": "1,176", "unit": "triệu tỷ đồng", "change": "-44.000 tỷ so với quý II", "note": "Số liệu Ngân hàng Nhà nước", "voice": "Theo Ngân hàng Nhà nước, cuối quý ba, tiền gửi thanh toán của cá nhân còn hơn một phẩy một triệu tỷ đồng, giảm bốn mươi bốn nghìn tỷ so với quý trước." },
+    { "type": "points", "heading": "Vì sao giảm?", "items": ["Không kỳ hạn: lãi tối đa 0,5%/năm", "Tiền gửi có kỳ hạn lãi cao hơn nhiều", "Nhiều người chuyển sang gửi tiết kiệm"], "voice": "Lý do là tiền gửi không kỳ hạn chỉ được trả lãi tối đa không phẩy năm phần trăm một năm, nên nhiều người chuyển sang gửi có kỳ hạn." },
+    { "type": "points", "heading": "Con số đáng chú ý", "items": ["267,4 triệu tài khoản – kỷ lục", "Bình quân ~4,4 triệu đồng/tài khoản", "Tiền gửi dân cư +12,3% từ đầu năm"], "voice": "Dù vậy, số tài khoản vẫn lập kỷ lục hai trăm sáu mươi bảy triệu, bình quân mỗi tài khoản khoảng bốn triệu bốn. Tổng tiền gửi dân cư vẫn tăng hơn mười hai phần trăm." },
+    { "type": "points", "heading": "Bạn nên lưu ý", "items": ["Giữ đủ tiền cho chi tiêu", "Rút trước hạn có thể mất lãi", "Đọc kỹ điều khoản khi gửi"], "voice": "Hãy giữ đủ tiền cho chi tiêu hằng ngày. Rút trước hạn có thể mất phần lãi, nên đọc kỹ điều khoản khi gửi." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}
