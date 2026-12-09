@@ -1,0 +1,17 @@
+{
+  "title": "Nợ thuế, ra sân bay mới biết bị tạm hoãn xuất cảnh",
+  "caption": "Cục Thuế giải thích vì sao có người ra đến sân bay mới biết bị tạm hoãn xuất cảnh: chủ yếu là doanh nghiệp, hộ kinh doanh đã ngừng hoạt động tại địa chỉ đăng ký từ lâu, thông tin liên lạc cũ nên không nhận được thông báo; giai đoạn đầu còn có lỗi đồng bộ dữ liệu, nay đã đối soát hằng ngày. Quy trình: nợ quá hạn 90 ngày → thông báo có thể bị tạm hoãn, thêm 30 ngày để nộp; chỉ ra quyết định khi nợ quá hạn từ 120 ngày. Kiểm tra trước khi đi trên ứng dụng eTax Mobile hoặc trang web Cục Thuế; cảnh báo qua VNeID dự kiến triển khai trong tháng 12; Cục Thuế cũng dự kiến cho kiều bào tra cứu bằng số hộ chiếu. Nếu bị người khác dùng danh tính lập doanh nghiệp, hãy báo công an. Bạn đã kiểm tra nghĩa vụ thuế trước chuyến đi Tết chưa? 👇\nNguồn: Tuổi Trẻ, VnExpress. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#thue", "#xuatcanh", "#tet", "#tintuc"],
+  "sources": [
+    { "name": "Tuổi Trẻ", "title": "Cục Thuế lý giải chuyện ra đến sân bay mới biết bị tạm hoãn xuất cảnh", "url": "https://tuoitre.vn/cuc-thue-ly-giai-chuyen-ra-den-san-bay-moi-biet-bi-tam-hoan-xuat-canh-100261209141701724.htm", "date": "09/12/2026" },
+    { "name": "VnExpress", "title": "Kiều bào có thể tra cứu tạm hoãn xuất cảnh bằng số hộ chiếu", "url": "https://vnexpress.net/kieu-bao-co-the-tra-cuu-tam-hoan-xuat-canh-bang-so-ho-chieu-5153898.html", "date": "08/12/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Ra sân bay mới biết không được xuất cảnh?", "voice": "Ra đến sân bay mới biết mình không được xuất cảnh?" },
+    { "type": "stat", "label": "Quyết định tạm hoãn khi nợ thuế quá hạn từ", "value": "120", "unit": "ngày", "note": "Sau 90 ngày có thông báo, thêm 30 ngày để nộp", "voice": "Theo Cục Thuế, nợ thuế quá chín mươi ngày sẽ có thông báo, người nộp thuế còn ba mươi ngày để nộp. Chỉ khi quá hạn từ một trăm hai mươi ngày mới có quyết định tạm hoãn." },
+    { "type": "points", "heading": "Vì sao không biết trước?", "items": ["Doanh nghiệp ngừng hoạt động từ lâu", "Địa chỉ, số điện thoại đăng ký đã cũ", "Lỗi đồng bộ dữ liệu, nay đã sửa"], "voice": "Phần lớn là chủ doanh nghiệp, hộ kinh doanh đã ngừng hoạt động lâu, thông tin liên lạc cũ nên không nhận được thông báo. Lỗi đồng bộ dữ liệu ban đầu nay đã được khắc phục." },
+    { "type": "points", "heading": "Kiểm tra ở đâu?", "items": ["Ứng dụng eTax Mobile", "Trang web Cục Thuế", "VNeID: dự kiến trong tháng 12"], "voice": "Bạn có thể kiểm tra trên ứng dụng e Tax Mobile hoặc trang web Cục Thuế. Cảnh báo qua VNeID dự kiến triển khai trong tháng mười hai." },
+    { "type": "points", "heading": "Bạn nên lưu ý", "items": ["Kiểm tra trước chuyến đi Tết", "Đóng mã số thuế khi ngừng kinh doanh", "Bị mạo danh lập doanh nghiệp: báo công an"], "voice": "Hãy kiểm tra trước chuyến đi Tết, đóng mã số thuế khi ngừng kinh doanh. Nếu bị người khác dùng danh tính lập doanh nghiệp, hãy báo công an." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}

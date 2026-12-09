@@ -1,0 +1,17 @@
+{
+  "title": "World Bank, ADB cùng nâng dự báo tăng trưởng Việt Nam",
+  "caption": "Ngày 9/12, Ngân hàng Thế giới (World Bank) nâng dự báo tăng trưởng GDP Việt Nam năm 2026 lên 9,2% (từ 7,4% hồi tháng 10). Ngân hàng Phát triển châu Á (ADB) nâng lên 9% (từ 7,8% hồi tháng 9) – mức điều chỉnh mạnh nhất ASEAN. Động lực: xuất khẩu mạnh, đầu tư công tăng tốc, FDI ổn định, nhu cầu hàng điện tử phục vụ AI. Rủi ro được nêu: chính sách thương mại của Mỹ, biến động tỷ giá, giá năng lượng, khả năng điều chỉnh của làn sóng đầu tư AI; World Bank khuyến nghị giám sát chặt tín dụng bất động sản. Bạn có cảm nhận kinh tế đang \"nóng\" lên không? 👇\nNguồn: VnExpress, VTV. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#taichinh", "#GDP", "#vimo", "#tintuc"],
+  "sources": [
+    { "name": "VnExpress", "title": "World Bank, ADB đồng loạt nâng dự báo tăng trưởng Việt Nam", "url": "https://vnexpress.net/world-bank-adb-dong-loat-nang-du-bao-tang-truong-viet-nam-5154091.html", "date": "09/12/2026" },
+    { "name": "VTV", "title": "ADB tăng mạnh dự báo tăng trưởng GDP Việt Nam năm 2026", "url": "https://vtv.vn/adb-tang-manh-du-bao-tang-truong-gdp-viet-nam-nam-2026-100261209105740865.htm", "date": "09/12/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Kinh tế Việt Nam tăng nhanh nhất 30 năm?", "voice": "Kinh tế Việt Nam sắp tăng nhanh nhất ba mươi năm?" },
+    { "type": "stat", "label": "World Bank dự báo GDP Việt Nam 2026", "value": "9,2", "unit": "%", "change": "+1,8 điểm % so với tháng 10", "note": "Dự báo công bố ngày 9/12", "voice": "Ngày chín tháng mười hai, Ngân hàng Thế giới nâng dự báo tăng trưởng của Việt Nam năm nay lên chín phẩy hai phần trăm, từ mức bảy phẩy bốn hồi tháng mười." },
+    { "type": "chart", "heading": "Dự báo GDP 2026: trước và nay", "bars": [ { "label": "WB T10", "value": 7.4 }, { "label": "WB nay", "value": 9.2 }, { "label": "ADB T9", "value": 7.8 }, { "label": "ADB nay", "value": 9.0 } ], "unit": "%", "voice": "Cùng ngày, Ngân hàng Phát triển châu Á cũng nâng dự báo lên chín phần trăm, mức điều chỉnh mạnh nhất Đông Nam Á." },
+    { "type": "points", "heading": "Động lực tăng trưởng", "items": ["Xuất khẩu điện tử, hàng phục vụ AI", "Đầu tư công tăng tốc", "Vốn FDI ổn định"], "voice": "Động lực chính là xuất khẩu điện tử và hàng phục vụ trí tuệ nhân tạo, đầu tư công tăng tốc, cùng dòng vốn nước ngoài ổn định." },
+    { "type": "points", "heading": "Rủi ro cần lưu ý", "items": ["Chính sách thương mại Mỹ, tỷ giá", "Giá năng lượng biến động", "Tín dụng bất động sản cần giám sát"], "voice": "Tuy vậy, các tổ chức vẫn cảnh báo rủi ro từ chính sách thương mại của Mỹ, tỷ giá, giá năng lượng, và đề nghị giám sát chặt tín dụng bất động sản." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Giá cà phê giảm hơn 20.000 đồng/kg từ đầu vụ",
+  "caption": "Giá cà phê nhân xô tại Tây Nguyên ngày 9/12 còn khoảng 70.600–71.500 đồng/kg, giảm 2.000 đồng so với phiên trước và giảm hơn 20.000 đồng/kg so với khoảng 95.000 đồng/kg đầu vụ. Nguyên nhân theo Dân trí: áp lực thu hoạch rộ, lo ngại dư cung khi diện tích trồng mới cho trái và các nước sản xuất lớn phục hồi sản lượng; giá robusta London lùi về dưới 2.700 USD/tấn. Trong khi đó chi phí tăng: công hái khoán lên 2.000 đồng/kg, công nhật 350.000–400.000 đồng/ngày; một hộ 4 ha cho biết vốn đầu tư tăng khoảng 15%. USDA dự báo sản lượng niên vụ 2026/27 của Việt Nam khoảng 33,2 triệu bao, tăng 5%. Vùng bạn giá cà phê đang bao nhiêu? 👇\nNguồn: Dân trí. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#caphe", "#nongsan", "#taynguyen", "#tintuc"],
+  "sources": [
+    { "name": "Dân trí", "title": "Cà phê giảm 20.000 đồng/kg từ đầu vụ, người trồng thấp thỏm lo giữ hay bán", "url": "https://dantri.com.vn/kinh-doanh/ca-phe-giam-20000-dongkg-tu-dau-vu-nguoi-trong-thap-thom-lo-giu-hay-ban-20261209085129997.htm", "date": "09/12/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Cà phê mất hơn 20.000 đồng mỗi ký", "voice": "Giá cà phê mất hơn hai mươi nghìn đồng mỗi ký." },
+    { "type": "stat", "label": "Cà phê nhân Tây Nguyên (9/12)", "value": "71.000", "unit": "đồng/kg", "change": "-2.000 so với phiên trước", "note": "Đầu vụ khoảng 95.000 đồng/kg", "voice": "Ngày chín tháng mười hai, cà phê nhân ở Tây Nguyên chỉ còn khoảng bảy mươi mốt nghìn đồng một ký, giảm thêm hai nghìn so với phiên trước." },
+    { "type": "chart", "heading": "Giá cà phê nhân (nghìn đồng/kg)", "bars": [ { "label": "Đầu vụ", "value": 95 }, { "label": "9/12", "value": 71 } ], "unit": "nghìn đồng/kg", "voice": "So với khoảng chín mươi lăm nghìn đồng hồi đầu vụ, giá đã giảm hơn hai mươi nghìn." },
+    { "type": "points", "heading": "Vì sao giảm?", "items": ["Thu hoạch rộ, nguồn cung dồn dập", "Lo dư cung, nước lớn phục hồi", "Robusta thế giới dưới 2.700 USD/tấn"], "voice": "Nguyên nhân là thu hoạch rộ, thị trường lo dư cung khi các nước sản xuất lớn phục hồi, giá robusta thế giới cũng lùi xuống dưới hai nghìn bảy trăm đô một tấn." },
+    { "type": "points", "heading": "Người trồng chịu áp lực", "items": ["Công hái lên 2.000 đồng/kg", "Công nhật 350.000–400.000 đồng", "Vốn đầu tư tăng khoảng 15%"], "voice": "Trong khi đó, chi phí lại tăng. Công hái lên hai nghìn đồng một ký, công nhật tới bốn trăm nghìn đồng một ngày. Nhà vườn cần tính kỹ chi phí và dòng tiền." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}
