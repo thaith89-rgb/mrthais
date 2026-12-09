@@ -1,0 +1,17 @@
+{
+  "title": "Lắp điện mặt trời mái nhà được hỗ trợ đến 6 triệu đồng",
+  "caption": "HĐND Quảng Ninh và Hải Phòng vừa thông qua chính sách hỗ trợ hộ gia đình lắp điện mặt trời mái nhà. Quảng Ninh: 1 triệu đồng/kWp, tối đa 3 triệu; lắp thêm pin lưu trữ được thêm 1 triệu đồng/kWh, tối đa 3 triệu → tổng tối đa 6 triệu đồng/hộ. Hải Phòng: 2 triệu đồng/hộ nếu chỉ lắp tấm pin, 4 triệu đồng nếu có lưu trữ từ 2 kWh; dự kiến chi khoảng 18 tỷ đồng trong năm 2027 (khoảng 4.500–9.000 hộ). Điều kiện chung: hệ thống mới, từ 1 kWp, mỗi nhà chỉ được hỗ trợ 1 lần, cam kết sử dụng ít nhất 3 năm, đảm bảo an toàn điện và phòng cháy. Chi phí lắp đặt tham khảo khoảng 10 triệu đồng/kWp (không lưu trữ), 16 triệu đồng/kWp (có lưu trữ). Nhà bạn đã lắp điện mặt trời chưa? 👇\nNguồn: Tuổi Trẻ, VnEconomy. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#dienmattroi", "#tiendien", "#chinhsach", "#tintuc"],
+  "sources": [
+    { "name": "Tuổi Trẻ", "title": "Người dân lắp điện mặt trời được Hải Phòng, Quảng Ninh hỗ trợ bao nhiêu tiền?", "url": "https://tuoitre.vn/nguoi-dan-lap-dien-mat-troi-duoc-hai-phong-quang-ninh-ho-tro-bao-nhieu-tien-100261209101929216.htm", "date": "09/12/2026" },
+    { "name": "VnEconomy", "title": "Hải Phòng dự chi 18 tỷ đồng hỗ trợ hộ gia đình lắp điện mặt trời mái nhà", "url": "https://vneconomy.vn/hai-phong-du-chi-18-ty-dong-ho-tro-ho-gia-dinh-lap-dien-mat-troi-mai-nha.htm", "date": "01/12/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Lắp điện mặt trời, được hỗ trợ tiền?", "voice": "Lắp điện mặt trời trên mái nhà, được nhận tiền hỗ trợ?" },
+    { "type": "stat", "label": "Quảng Ninh hỗ trợ mỗi hộ tối đa", "value": "6", "unit": "triệu đồng", "note": "Gồm tấm pin và pin lưu trữ", "voice": "Quảng Ninh vừa thông qua mức hỗ trợ tối đa sáu triệu đồng mỗi hộ lắp điện mặt trời mái nhà." },
+    { "type": "points", "heading": "Quảng Ninh và Hải Phòng", "items": ["QN: 1 triệu/kWp, tối đa 3 triệu", "QN: lưu trữ thêm tối đa 3 triệu", "HP: 2 triệu, có lưu trữ 4 triệu"], "voice": "Quảng Ninh hỗ trợ một triệu mỗi kWp, tối đa ba triệu, lắp thêm pin lưu trữ được thêm tối đa ba triệu. Hải Phòng hỗ trợ hai triệu, có lưu trữ là bốn triệu đồng." },
+    { "type": "points", "heading": "Điều kiện chính", "items": ["Hệ thống mới, từ 1 kWp", "Mỗi nhà chỉ hỗ trợ 1 lần", "Dùng ít nhất 3 năm"], "voice": "Điều kiện là lắp hệ thống mới từ một kWp, mỗi nhà chỉ được hỗ trợ một lần, và phải dùng ít nhất ba năm." },
+    { "type": "points", "heading": "Bạn nên lưu ý", "items": ["Chi phí khoảng 10–16 triệu/kWp", "Kiểm tra mái nhà, an toàn cháy nổ", "Hỏi UBND xã về hồ sơ"], "voice": "Chi phí lắp đặt khoảng mười đến mười sáu triệu đồng mỗi kWp. Hãy kiểm tra kết cấu mái, an toàn phòng cháy, và hỏi ủy ban xã về hồ sơ." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày." }
+  ]
+}
