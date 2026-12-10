@@ -1,0 +1,17 @@
+{
+  "title": "Lãi suất tiết kiệm tiếp tục giảm",
+  "caption": "Lãi suất tiết kiệm tiếp tục đi xuống: chỉ trong 2 tuần đã có 3 ngân hàng giảm lãi suất huy động online – VIB giảm 0,5 điểm % các kỳ từ 6 tháng (kỳ 6 tháng còn 5,5–6,5%/năm), Agribank cuối tháng 11 giảm 1,3–3 điểm (cao nhất còn 5,5%), UOB giảm nhẹ 0,1 điểm. Một ngân hàng khác (MBV) cũng giảm 0,5 điểm kỳ 7–11 tháng, còn 6,5%. Mức niêm yết cao nhất hệ thống hiện khoảng 7,9%/năm; các mức “ưu đãi” 8–9% thường kèm điều kiện về số tiền, kỳ hạn hoặc khách hàng mới. Chuyên gia dự báo lãi huy động có thể giảm thêm khoảng 0,5 điểm cuối năm, nhưng Fed vừa tăng lãi suất nên dư địa giảm tiếp không nhiều. Bạn đang gửi kỳ hạn bao lâu? 👇\nNguồn: VnExpress, Thanh Niên. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#laisuat", "#tietkiem", "#nganhang", "#tintuc"],
+  "sources": [
+    { "name": "VnExpress", "title": "Ngân hàng thứ ba giảm lãi suất trong hai tuần", "url": "https://vnexpress.net/ngan-hang-thu-ba-giam-lai-suat-trong-hai-tuan-5154565.html", "date": "10/12/2026" },
+    { "name": "Thanh Niên", "title": "Lãi suất tiết kiệm giảm, nơi nào còn duy trì 9%/năm?", "url": "https://thanhnien.vn/lai-suat-tiet-kiem-giam-noi-nao-con-duy-tri-9-nam-185261210094519156.htm", "date": "10/12/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Gửi tiết kiệm đang được ít lãi hơn?", "voice": "Gửi tiết kiệm đang được ít lãi hơn?" },
+    { "type": "stat", "label": "Ngân hàng giảm lãi trong 2 tuần", "value": "3", "unit": "ngân hàng", "change": "-0,1 đến -3 điểm %", "note": "Áp dụng gửi online", "voice": "Chỉ trong hai tuần, đã có ba ngân hàng giảm lãi suất gửi tiết kiệm online, mức giảm từ không phẩy một đến ba điểm phần trăm." },
+    { "type": "points", "heading": "Ai đã giảm?", "items": ["VIB: -0,5 điểm, kỳ từ 6 tháng", "Agribank: cao nhất còn 5,5%", "UOB: -0,1 điểm, còn 5,6%"], "voice": "V I B giảm không phẩy năm điểm cho các kỳ từ sáu tháng. Agribank giảm mạnh, mức cao nhất chỉ còn năm phẩy năm phần trăm. U O B giảm nhẹ, còn năm phẩy sáu phần trăm." },
+    { "type": "points", "heading": "Vì sao lãi giảm?", "items": ["Thanh khoản ngân hàng khá dồi dào", "Mặt bằng giảm khoảng 2 tháng nay", "Dự báo giảm thêm ~0,5 điểm"], "voice": "Thanh khoản hệ thống khá dồi dào, lãi suất đã giảm khoảng hai tháng nay. Chuyên gia dự báo có thể giảm thêm khoảng không phẩy năm điểm vào cuối năm." },
+    { "type": "points", "heading": "Bạn nên lưu ý", "items": ["Cao nhất niêm yết khoảng 7,9%", "Mức 8–9% thường kèm điều kiện", "Đọc kỹ điều kiện trước khi gửi"], "voice": "Mức niêm yết cao nhất hiện khoảng bảy phẩy chín phần trăm. Các mức tám đến chín phần trăm thường kèm điều kiện về số tiền và kỳ hạn. Hãy đọc kỹ trước khi gửi." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật tin kinh tế mười bảy giờ mỗi ngày." }
+  ]
+}

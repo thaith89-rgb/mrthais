@@ -1,0 +1,82 @@
+{
+  "title": "Xăng tăng trở lại sau 7 kỳ giảm, diesel giảm gần 1.000 đồng",
+  "caption": "Từ 15h ngày 10/12, giá xăng tăng trở lại sau 7 kỳ giảm liên tiếp: E10 RON95-III lên 18.730 đồng/lít (+150 đồng), E5 RON92 lên 17.920 đồng/lít (+80 đồng). Ngược lại, dầu diesel giảm 980 đồng, còn 23.800 đồng/lít; mazut tăng 780 đồng, lên 18.360 đồng/kg. Kỳ này không trích lập, không chi Quỹ bình ổn. Lý do: giá xăng thế giới bình quân tăng 4,8% (lên 100,7 USD/thùng) khi căng thẳng ở Trung Đông kéo dài, còn diesel thế giới giảm 4,4% do tồn kho Mỹ tăng. Bạn đi xe xăng hay xe dầu? 👇\nNguồn: VnExpress, Dân trí, Tuổi Trẻ. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": [
+    "#kinhte",
+    "#giaxang",
+    "#xangdau",
+    "#taichinh",
+    "#tintuc"
+  ],
+  "sources": [
+    {
+      "name": "VnExpress",
+      "title": "Giá xăng tăng, dầu giảm",
+      "url": "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-10-12-5154601.html",
+      "date": "10/12/2026"
+    },
+    {
+      "name": "Dân trí",
+      "title": "Giá xăng tăng sau 7 phiên giảm, dầu diesel giảm gần 1.000 đồng/lít",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-xang-tang-sau-7-phien-giam-dau-diesel-giam-gan-1000-donglit-20261210134741040.htm",
+      "date": "10/12/2026"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Xăng tăng giá trở lại sau 7 kỳ giảm",
+      "voice": "Giá xăng vừa tăng trở lại, sau bảy kỳ giảm liên tiếp."
+    },
+    {
+      "type": "stat",
+      "label": "Xăng E10 RON95-III (từ 15h 10/12)",
+      "value": "18.730",
+      "unit": "đồng/lít",
+      "change": "+150 đồng",
+      "note": "E5 RON92: 17.920 đồng (+80)",
+      "voice": "Từ mười lăm giờ chiều nay, xăng E mười lên mười tám nghìn bảy trăm ba mươi đồng một lít, tăng một trăm năm mươi đồng. Xăng E năm tăng tám mươi đồng."
+    },
+    {
+      "type": "chart",
+      "heading": "Dầu diesel (đồng/lít)",
+      "bars": [
+        {
+          "label": "Kỳ trước",
+          "value": 24780
+        },
+        {
+          "label": "10/12",
+          "value": 23800
+        }
+      ],
+      "unit": "đồng/lít",
+      "voice": "Ngược lại, dầu diesel giảm mạnh chín trăm tám mươi đồng, còn hai mươi ba nghìn tám trăm đồng một lít."
+    },
+    {
+      "type": "points",
+      "heading": "Vì sao xăng tăng, dầu giảm?",
+      "items": [
+        "Xăng thế giới tăng 4,8%",
+        "Căng thẳng Trung Đông kéo dài",
+        "Tồn kho Mỹ tăng, diesel giảm 4,4%"
+      ],
+      "voice": "Lý do là giá xăng thế giới tăng gần năm phần trăm khi căng thẳng ở Trung Đông kéo dài. Còn tồn kho dầu của Mỹ tăng mạnh, kéo giá diesel đi xuống."
+    },
+    {
+      "type": "points",
+      "heading": "Bạn nên lưu ý",
+      "items": [
+        "Áp dụng từ 15h ngày 10/12",
+        "Kỳ này không dùng Quỹ bình ổn",
+        "Mazut tăng 780 đồng/kg"
+      ],
+      "voice": "Giá mới áp dụng từ mười lăm giờ hôm nay, kỳ này không dùng quỹ bình ổn. Dầu mazut cũng tăng bảy trăm tám mươi đồng một ký. Hãy kiểm tra giá trước khi đổ xăng."
+    },
+    {
+      "type": "cta",
+      "text": "Theo dõi để cập nhật 17h mỗi ngày",
+      "voice": "Theo dõi kênh để cập nhật tin kinh tế mười bảy giờ mỗi ngày."
+    }
+  ]
+}

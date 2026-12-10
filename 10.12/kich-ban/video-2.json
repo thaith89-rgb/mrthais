@@ -1,0 +1,92 @@
+{
+  "title": "Fed tăng lãi suất lần 2: vàng, USD phản ứng ra sao?",
+  "caption": "Rạng sáng 10/12 (giờ Việt Nam), Cục Dự trữ Liên bang Mỹ (Fed) tăng lãi suất 0,25 điểm phần trăm lên 4–4,25%, lần tăng thứ 2 trong năm, vì lạm phát Mỹ vẫn cao. Vàng thế giới rơi xuống dưới 3.720 USD/ounce ngay sau quyết định rồi bật lên khoảng 3.825 USD. Trong nước, vàng miếng SJC đi ngang 132,5–136,5 triệu đồng/lượng, cao hơn giá thế giới quy đổi khoảng 15,9 triệu đồng. Giá USD tại ngân hàng giảm 50–100 đồng; tỷ giá trung tâm 25.692 đồng/USD. Nhiều quan chức Fed dự báo còn tăng thêm trong năm 2027. Bạn nghĩ lãi suất Mỹ sẽ ảnh hưởng gì tới túi tiền của mình? 👇\nNguồn: Tuổi Trẻ, Dân trí, VnExpress. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": [
+    "#kinhte",
+    "#taichinh",
+    "#Fed",
+    "#giavang",
+    "#tintuc"
+  ],
+  "sources": [
+    {
+      "name": "Tuổi Trẻ",
+      "title": "Fed tăng lãi suất, vàng thế giới bật lên 3.825 USD/ounce, SJC bán giá 136,5 triệu/lượng",
+      "url": "https://tuoitre.vn/fed-tang-lai-suat-vang-the-gioi-bat-len-3825-usd-sjc-ban-1365-trieu--luong-100261210064659054.htm",
+      "date": "10/12/2026"
+    },
+    {
+      "name": "Dân trí",
+      "title": "Giá USD đồng loạt giảm sau quyết định lãi suất của Fed",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-usd-dong-loat-giam-sau-quyet-dinh-lai-suat-cua-fed-20261210094108838.htm",
+      "date": "10/12/2026"
+    },
+    {
+      "name": "VnExpress",
+      "title": "Fed tăng lãi suất",
+      "url": "https://vnexpress.net/fed-tang-lai-suat-5154410.html",
+      "date": "10/12/2026"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Mỹ vừa tăng lãi suất, vàng ra sao?",
+      "voice": "Mỹ vừa tăng lãi suất, vàng ra sao?"
+    },
+    {
+      "type": "stat",
+      "label": "Lãi suất Fed (mức trần)",
+      "value": "4,25",
+      "unit": "%/năm",
+      "change": "+0,25 điểm %",
+      "note": "Biên độ 4–4,25%, lần tăng thứ 2 trong năm",
+      "voice": "Rạng sáng nay, Fed tăng lãi suất thêm không phẩy hai lăm điểm phần trăm, lên bốn đến bốn phẩy hai lăm phần trăm, lần tăng thứ hai trong năm."
+    },
+    {
+      "type": "chart",
+      "heading": "Vàng thế giới (USD/ounce)",
+      "bars": [
+        {
+          "label": "Trước họp",
+          "value": 3785
+        },
+        {
+          "label": "Đáy",
+          "value": 3720
+        },
+        {
+          "label": "Sáng 10/12",
+          "value": 3825
+        }
+      ],
+      "unit": "USD/ounce",
+      "voice": "Vàng thế giới rơi xuống dưới ba nghìn bảy trăm hai mươi đô, rồi bật lên khoảng ba nghìn tám trăm hai mươi lăm đô một ounce."
+    },
+    {
+      "type": "points",
+      "heading": "Trong nước sáng 10/12",
+      "items": [
+        "SJC đi ngang: 136,5 triệu/lượng",
+        "Cao hơn thế giới ~15,9 triệu",
+        "USD ngân hàng giảm 50–100 đồng"
+      ],
+      "voice": "Trong nước, vàng miếng đi ngang, bán ra một trăm ba mươi sáu phẩy năm triệu đồng một lượng. Đô la ở ngân hàng giảm năm mươi đến một trăm đồng."
+    },
+    {
+      "type": "points",
+      "heading": "Điều cần để ý",
+      "items": [
+        "Fed có thể tăng tiếp năm 2027",
+        "Lãi suất Mỹ tác động tỷ giá",
+        "Giá vàng biến động mạnh"
+      ],
+      "voice": "Fed có thể tăng tiếp trong năm tới, tác động tới tỷ giá. Giá vàng biến động mạnh, hãy cân nhắc kỹ rủi ro."
+    },
+    {
+      "type": "cta",
+      "text": "Theo dõi để cập nhật 17h mỗi ngày",
+      "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày."
+    }
+  ]
+}
