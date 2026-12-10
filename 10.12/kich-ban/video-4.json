@@ -1,0 +1,92 @@
+{
+  "title": "Gần 500.000 ô tô điện lưu hành, taxi đã điện hoá 63%",
+  "caption": "Theo Cục Đăng kiểm, đến 30/11/2026 cả nước có khoảng 492.000 ô tô điện lưu hành, chiếm khoảng 7,5% tổng số xe. Nhóm taxi và xe hợp đồng chở khách có 221.663 xe điện (63,4%), xe buýt điện có 2.289 chiếc (khoảng 23%). Bộ Xây dựng vừa trình dự thảo chương trình chuyển đổi năng lượng xanh trong giao thông: đến 2030, Hà Nội và TP.HCM 100% xe buýt, taxi dùng điện hoặc năng lượng xanh; các thành phố trực thuộc trung ương khác ít nhất 70% xe buýt, 100% taxi và xe hợp đồng dưới 8 chỗ. Xe cá nhân KHÔNG bắt buộc chuyển đổi, chỉ khuyến khích bằng ưu đãi và hạ tầng sạc. Đây mới là dự thảo. Bạn đã tính chuyển sang xe điện chưa? 👇\nNguồn: Thanh Niên, Tuổi Trẻ, VnExpress. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": [
+    "#kinhte",
+    "#xedien",
+    "#giaothong",
+    "#chinhsach",
+    "#tintuc"
+  ],
+  "sources": [
+    {
+      "name": "Tuổi Trẻ",
+      "title": "Mục tiêu năm 2030, Hà Nội và TP.HCM có 100% xe buýt, taxi sử dụng điện, năng lượng xanh",
+      "url": "https://tuoitre.vn/muc-tieu-nam-2030-ha-noi-va-tphcm-co-100-xe-buyt-taxi-su-dung-dien-nang-luong-xanh-100261209173508097.htm",
+      "date": "10/12/2026"
+    },
+    {
+      "name": "Thanh Niên",
+      "title": "Bộ Xây dựng đề xuất lộ trình chuyển đổi phương tiện cá nhân",
+      "url": "https://thanhnien.vn/bo-xay-dung-de-xuat-lo-trinh-chuyen-doi-phuong-tien-ca-nhan-1852612091817291.htm",
+      "date": "09/12/2026"
+    },
+    {
+      "name": "VnExpress",
+      "title": "Thị trường ôtô điện Việt Nam tăng gần 20 lần sau 3 năm",
+      "url": "https://vnexpress.net/thi-truong-oto-dien-viet-nam-tang-gan-20-lan-sau-3-nam-5154372.html",
+      "date": "10/12/2026"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Cứ 3 ô tô mới bán, 1 xe điện?",
+      "voice": "Cứ ba ô tô mới bán, một là xe điện?"
+    },
+    {
+      "type": "stat",
+      "label": "Ô tô điện đang lưu hành (30/11)",
+      "value": "492.000",
+      "unit": "xe",
+      "change": "≈7,5% tổng số xe",
+      "note": "Cứ 3 ô tô bán ra có 1 xe điện",
+      "voice": "Theo Cục Đăng kiểm, cả nước đã có khoảng bốn trăm chín mươi hai nghìn ô tô điện lưu hành, khoảng bảy phẩy năm phần trăm tổng số xe."
+    },
+    {
+      "type": "chart",
+      "heading": "Tỷ lệ xe điện theo nhóm (%)",
+      "bars": [
+        {
+          "label": "Toàn bộ",
+          "value": 7.5
+        },
+        {
+          "label": "Xe buýt",
+          "value": 23
+        },
+        {
+          "label": "Taxi, xe HĐ",
+          "value": 63.4
+        }
+      ],
+      "unit": "%",
+      "voice": "Taxi và xe hợp đồng chở khách đã điện hoá hơn sáu mươi ba phần trăm. Xe buýt điện chiếm khoảng hai mươi ba phần trăm."
+    },
+    {
+      "type": "points",
+      "heading": "Dự thảo mục tiêu 2030",
+      "items": [
+        "Hà Nội, TP.HCM: 100% buýt, taxi xanh",
+        "Thành phố khác: ≥70% xe buýt",
+        "100% taxi, xe dưới 8 chỗ"
+      ],
+      "voice": "Bộ Xây dựng vừa trình dự thảo: đến năm hai nghìn không trăm ba mươi, Hà Nội và Thành phố Hồ Chí Minh phấn đấu toàn bộ xe buýt, taxi dùng năng lượng xanh."
+    },
+    {
+      "type": "points",
+      "heading": "Xe cá nhân thì sao?",
+      "items": [
+        "Không bắt buộc chuyển đổi",
+        "Khuyến khích bằng ưu đãi, trạm sạc",
+        "Đây mới là dự thảo"
+      ],
+      "voice": "Xe cá nhân không bị bắt buộc chuyển đổi, chỉ được khuyến khích bằng ưu đãi và trạm sạc. Đây mới là dự thảo."
+    },
+    {
+      "type": "cta",
+      "text": "Theo dõi để cập nhật 17h mỗi ngày",
+      "voice": "Theo dõi kênh để cập nhật mười bảy giờ mỗi ngày."
+    }
+  ]
+}
