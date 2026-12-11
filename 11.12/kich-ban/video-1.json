@@ -1,0 +1,18 @@
+{
+  "title": "Vàng giảm 1,2 triệu đồng/lượng sau một đêm",
+  "caption": "Sáng 11/12, vàng miếng SJC giảm 1,2 triệu đồng/lượng, còn 131,3 – 135,3 triệu đồng (mua – bán). Vàng nhẫn cũng giảm khoảng 1,2 triệu. Vàng thế giới giảm mạnh nhất hơn một tháng, quanh 3.650 – 3.660 USD/ounce, mất hơn 200 USD so với đỉnh sau cuộc họp của Fed. Lý do: USD mạnh lên, Fed vừa tăng lãi suất và có thể tăng tiếp. Giá trong nước vẫn cao hơn thế giới quy đổi khoảng 20 triệu đồng/lượng, chênh lệch mua – bán khoảng 4 triệu. Bạn đang theo dõi giá vàng hằng ngày không? 👇\nNguồn: Thanh Niên, Dân trí, VietnamPlus. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#giavang", "#taichinh", "#vangSJC", "#tintuc"],
+  "sources": [
+    { "name": "Thanh Niên", "title": "Giá vàng hôm nay 11.12.2026: Bốc hơi 1,2 triệu đồng sau một đêm", "url": "https://thanhnien.vn/gia-vang-hom-nay-11122026-boc-hoi-12-trieu-dong-sau-mot-dem-185261211084155945.htm", "date": "11/12/2026" },
+    { "name": "Dân trí", "title": "Vàng trong nước, thế giới đồng loạt giảm mạnh", "url": "https://dantri.com.vn/kinh-doanh/vang-trong-nuoc-the-gioi-dong-loat-giam-manh-20261211093558948.htm", "date": "11/12/2026" },
+    { "name": "VietnamPlus", "title": "Giá vàng đồng loạt giảm, thương hiệu SJC xuống ngưỡng 135,3 triệu đồng", "url": "https://www.vietnamplus.vn/gia-vang-dong-loat-giam-thuong-hieu-sjc-xuong-nguong-1353-trieu-dong-post1153927.vnp", "date": "11/12/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Vàng mất 1,2 triệu sau một đêm", "voice": "Vàng vừa mất một phẩy hai triệu đồng chỉ sau một đêm." },
+    { "type": "stat", "label": "Vàng miếng SJC – bán ra (sáng 11/12)", "value": "135,3", "unit": "triệu đồng/lượng", "change": "-1,2 triệu", "note": "Mua vào: 131,3 triệu đồng", "voice": "Sáng nay, vàng miếng bán ra còn một trăm ba mươi lăm phẩy ba triệu đồng một lượng, giảm một phẩy hai triệu. Vàng nhẫn cũng giảm tương tự." },
+    { "type": "chart", "heading": "Vàng thế giới (USD/ounce)", "bars": [ { "label": "Đỉnh sau họp Fed", "value": 3854 }, { "label": "Sáng 11/12", "value": 3655 } ], "unit": "USD/ounce", "voice": "Vàng thế giới giảm mạnh nhất trong hơn một tháng, mất hơn hai trăm đô so với đỉnh, còn khoảng ba nghìn sáu trăm năm mươi đô một ounce." },
+    { "type": "points", "heading": "Vì sao vàng giảm?", "items": ["USD mạnh lên khoảng 1%", "Fed vừa tăng lãi suất", "Fed có thể tăng tiếp"], "voice": "Nguyên nhân là đồng đô la mạnh lên, trong khi Fed vừa tăng lãi suất và phát tín hiệu có thể tăng tiếp." },
+    { "type": "points", "heading": "Bạn nên lưu ý", "items": ["Trong nước cao hơn thế giới ~20 triệu", "Chênh mua – bán khoảng 4 triệu", "Giá thay đổi nhiều lần trong ngày"], "voice": "Giá trong nước vẫn cao hơn thế giới khoảng hai mươi triệu đồng, chênh lệch mua bán khoảng bốn triệu. Giá có thể đổi nhiều lần trong ngày." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật tin kinh tế mười bảy giờ mỗi ngày." }
+  ]
+}
