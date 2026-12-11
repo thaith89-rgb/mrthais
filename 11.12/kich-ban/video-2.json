@@ -1,0 +1,18 @@
+{
+  "title": "Mua sắm online 37 tỷ USD, lần đầu có Ngày TMĐT quốc gia 12/12",
+  "caption": "Năm 2026, người Việt ước chi khoảng 37,2 – 37,8 tỷ USD mua sắm trực tuyến, tăng khoảng 21% so với năm 2025 (khoảng 31 tỷ USD), theo Bộ Công Thương. Ngày 12/12 năm nay lần đầu là Ngày Thương mại điện tử quốc gia; Tuần lễ Thương mại điện tử Việt Nam – Online Friday 2026 diễn ra từ 10 đến 16/12. Mùa sale lớn: nhớ so giá trước – sau, kiểm tra người bán, đọc kỹ chính sách đổi trả và cẩn thận với đường link lạ. Bạn đã lên danh sách mua sắm 12/12 chưa? 👇\nNguồn: Tuổi Trẻ, VietnamPlus, Báo Chính phủ. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#thuongmaidientu", "#muasamonline", "#1212", "#tintuc"],
+  "sources": [
+    { "name": "Tuổi Trẻ", "title": "Thị trường trực tuyến 37 tỉ USD bước vào tuần lễ mua sắm lớn nhất năm", "url": "https://tuoitre.vn/thi-truong-truc-tuyen-37-ti-usd-buoc-vao-tuan-le-mua-sam-lon-nhat-nam-100261211133304385.htm", "date": "11/12/2026" },
+    { "name": "VietnamPlus", "title": "Online Friday 2026: Thu hẹp khoảng cách vùng miền trong mua sắm trực tuyến", "url": "https://www.vietnamplus.vn/online-friday-2026-thu-hep-khoang-cach-vung-mien-trong-mua-sam-truc-tuyen-post1153996.vnp", "date": "11/12/2026" },
+    { "name": "Báo Chính phủ", "title": "Kích hoạt Ngày Thương mại điện tử quốc gia (12/12) và Tuần lễ Thương mại điện tử Việt Nam 2026", "url": "https://baochinhphu.vn/thuong-mai-dien-tu-khong-khoang-cach-mo-rong-co-hoi-phat-trien-cho-moi-nguoi-102261211132506915.htm", "date": "11/12/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Người Việt chi 37 tỷ đô mua online?", "voice": "Người Việt sắp chi ba mươi bảy tỷ đô để mua sắm online?" },
+    { "type": "stat", "label": "Bán lẻ trực tuyến năm 2026 (ước tính)", "value": "37,2–37,8", "unit": "tỷ USD", "change": "+~21%", "note": "Theo Bộ Công Thương", "voice": "Theo Bộ Công Thương, năm nay thị trường bán lẻ trực tuyến ước đạt ba mươi bảy phẩy hai đến ba mươi bảy phẩy tám tỷ đô la, tăng khoảng hai mươi mốt phần trăm." },
+    { "type": "chart", "heading": "Bán lẻ trực tuyến (tỷ USD)", "bars": [ { "label": "2025", "value": 31 }, { "label": "2026 (ước)", "value": 37.5 } ], "unit": "tỷ USD", "voice": "Năm ngoái, con số này khoảng ba mươi mốt tỷ đô." },
+    { "type": "points", "heading": "Có gì mới tuần này?", "items": ["12/12: lần đầu là Ngày TMĐT quốc gia", "Tuần lễ mua sắm từ 10 đến 16/12", "Chủ đề: TMĐT không khoảng cách"], "voice": "Năm nay, ngày mười hai tháng mười hai lần đầu trở thành Ngày Thương mại điện tử quốc gia. Tuần lễ mua sắm trực tuyến diễn ra từ ngày mười đến mười sáu tháng mười hai." },
+    { "type": "points", "heading": "Mua sắm mùa sale, nhớ", "items": ["So giá trước và sau giảm", "Kiểm tra người bán, chính sách đổi trả", "Cẩn thận với đường link lạ"], "voice": "Khi săn sale, hãy so giá trước và sau khi giảm, kiểm tra người bán và chính sách đổi trả, cẩn thận với đường link lạ." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật tin kinh tế mười bảy giờ mỗi ngày." }
+  ]
+}

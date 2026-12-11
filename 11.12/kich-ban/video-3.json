@@ -1,0 +1,17 @@
+{
+  "title": "Từ 15/12, khu sạc xe điện ở chung cư phải là khoang cháy riêng",
+  "caption": "Từ 15/12/2026, Thông tư 31/2026/TT-BXD (sửa đổi quy chuẩn nhà chung cư QCVN 04:2021/BXD) có hiệu lực: khu sạc xe điện trong chung cư phải bố trí thành khoang cháy riêng, có đồng thời báo cháy tự động, chữa cháy tự động và camera giám sát nối phòng trực 24/24; điện tự ngắt khi có tín hiệu cháy và có nút ngắt khẩn cấp. Mỗi khu ở tầng hầm tối đa 25 chỗ sạc ô tô hoặc 50 chỗ xe hai bánh. Chung cư đang sử dụng có 6 tháng để rà soát, chưa đạt thì phải cải tạo. Chung cư nhà bạn đã có khu sạc riêng chưa? 👇\nNguồn: Tuổi Trẻ, Thanh Niên. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#chungcu", "#xedien", "#phapluat", "#tintuc"],
+  "sources": [
+    { "name": "Tuổi Trẻ", "title": "Từ 15-12, chung cư phải có hệ thống báo cháy, chữa cháy tự động tại khu vực sạc xe điện", "url": "https://tuoitre.vn/tu-15-12-chung-cu-phai-co-he-thong-bao-chay-chua-chay-tu-dong-tai-khu-vuc-sac-xe-dien-100261128095836796.htm", "date": "28/11/2026" },
+    { "name": "Thanh Niên", "title": "Các chung cư bắt buộc phải bố trí trạm sạc xe điện", "url": "https://thanhnien.vn/cac-chung-cu-bat-buoc-phai-bo-tri-tram-sac-xe-dien-185261204105206894.htm", "date": "04/12/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Sạc xe điện ở chung cư: quy định mới từ 15/12", "voice": "Sống ở chung cư và đi xe điện? Từ mười lăm tháng mười hai có quy định mới." },
+    { "type": "stat", "label": "Thông tư 31/2026/TT-BXD có hiệu lực", "value": "15/12", "unit": "năm 2026", "note": "Khu sạc phải là khoang cháy riêng", "voice": "Theo thông tư ba mươi mốt của Bộ Xây dựng, khu sạc xe điện trong chung cư phải bố trí thành khoang cháy riêng, tách khỏi khu vực khác." },
+    { "type": "points", "heading": "Khu sạc bắt buộc có", "items": ["Báo cháy và chữa cháy tự động", "Camera nối phòng trực 24/24", "Điện tự ngắt khi có cháy"], "voice": "Khu sạc phải có đồng thời báo cháy và chữa cháy tự động, camera giám sát hai mươi bốn trên hai mươi bốn, và điện tự ngắt khi có tín hiệu cháy." },
+    { "type": "chart", "heading": "Tối đa mỗi khu sạc ở tầng hầm", "bars": [ { "label": "Ô tô", "value": 25 }, { "label": "Xe hai bánh", "value": 50 } ], "unit": "chỗ sạc", "voice": "Ở tầng hầm, mỗi khu sạc tối đa hai mươi lăm ô tô hoặc năm mươi xe hai bánh." },
+    { "type": "points", "heading": "Cư dân nên lưu ý", "items": ["Chung cư cũ có 6 tháng rà soát", "Chưa đạt thì phải cải tạo", "Sạc đúng nơi quy định"], "voice": "Chung cư đang sử dụng có sáu tháng để rà soát, chưa đạt thì phải cải tạo. Hãy sạc xe đúng nơi quy định." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật tin kinh tế mười bảy giờ mỗi ngày." }
+  ]
+}
