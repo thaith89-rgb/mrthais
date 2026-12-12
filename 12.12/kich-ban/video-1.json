@@ -1,0 +1,17 @@
+{
+  "title": "Vàng SJC bật tăng 700.000 đồng, lên 136 triệu/lượng",
+  "caption": "Sáng 12/12, vàng miếng SJC tăng 700.000 đồng mỗi chiều, lên 132 – 136 triệu đồng/lượng (mua – bán), nhưng vẫn thấp hơn đỉnh tuần 138 triệu (ngày 5/12) khoảng 2 triệu. Vàng thế giới hồi lên khoảng 3.730 USD/ounce sau khi xuống 3.641 USD ngày 11/12. Giá trong nước vẫn cao hơn thế giới quy đổi khoảng 17,5 – 17,9 triệu đồng/lượng, chênh lệch mua – bán 4 – 5 triệu. Bạn có theo dõi giá vàng mỗi ngày không? 👇\nNguồn: Thanh Niên, Dân trí. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#giavang", "#taichinh", "#vangSJC", "#tintuc"],
+  "sources": [
+    { "name": "Thanh Niên", "title": "Giá vàng hôm nay 12.12.2026: Bật tăng trở lại, cao hơn thế giới trên 17 triệu đồng", "url": "https://thanhnien.vn/gia-vang-hom-nay-12122026-bat-tang-tro-lai-cao-hon-the-gioi-tren-17-trieu-dong-185261212082334421.htm", "date": "12/12/2026" },
+    { "name": "Dân trí", "title": "Giá vàng miếng SJC lên 136 triệu đồng/lượng, vẫn giảm 2 triệu đồng so với đỉnh tuần", "url": "https://dantri.com.vn/kinh-doanh/gia-vang-mieng-sjc-len-136-trieu-dongluong-van-giam-2-trieu-dong-so-voi-dinh-tuan-20261212131410116.htm", "date": "12/12/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Vàng vừa tăng trở lại 700.000 đồng", "voice": "Sau một ngày giảm mạnh, vàng vừa tăng trở lại bảy trăm nghìn đồng." },
+    { "type": "stat", "label": "Vàng miếng SJC – bán ra (sáng 12/12)", "value": "136", "unit": "triệu đồng/lượng", "change": "+0,7 triệu", "note": "Mua vào: 132 triệu đồng", "voice": "Sáng mười hai tháng mười hai, vàng miếng bán ra lên một trăm ba mươi sáu triệu đồng một lượng, mua vào một trăm ba mươi hai triệu." },
+    { "type": "chart", "heading": "Vàng SJC bán ra (triệu đồng/lượng)", "bars": [ { "label": "5/12 (đỉnh tuần)", "value": 138 }, { "label": "11/12", "value": 135.3 }, { "label": "12/12", "value": 136 } ], "unit": "triệu đồng/lượng", "voice": "Dù tăng lại, giá vẫn thấp hơn đỉnh tuần một trăm ba mươi tám triệu khoảng hai triệu đồng." },
+    { "type": "points", "heading": "Vì sao vàng hồi lên?", "items": ["Vàng thế giới hồi lên ~3.730 USD/ounce", "Giá dầu giảm mạnh ngày 11/12", "USD hạ nhiệt khỏi vùng cao"], "voice": "Vàng thế giới hồi lên khoảng ba nghìn bảy trăm ba mươi đô một ounce, khi giá dầu giảm mạnh và đồng đô la hạ nhiệt." },
+    { "type": "points", "heading": "Bạn nên lưu ý", "items": ["Trong nước cao hơn thế giới ~17,5 triệu", "Chênh mua – bán 4–5 triệu", "Giá đổi nhiều lần trong ngày"], "voice": "Giá trong nước vẫn cao hơn thế giới khoảng mười bảy phẩy năm triệu đồng, chênh lệch mua bán từ bốn đến năm triệu. Giá có thể đổi nhiều lần trong ngày." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật tin kinh tế mười bảy giờ mỗi ngày." }
+  ]
+}
