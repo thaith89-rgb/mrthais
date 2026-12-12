@@ -1,0 +1,17 @@
+{
+  "title": "Gần 300 cổ phiếu HNX sang HoSE từ 28/12, biên độ còn ±7%",
+  "caption": "Từ 28/12, gần 300 cổ phiếu đang niêm yết trên HNX chuyển sang giao dịch trên HoSE. Biên độ giá đổi từ ±10% xuống ±7%: với giá tham chiếu 10.000 đồng, trần là 10.700 và sàn là 9.300 đồng. Phiên đầu chỉ khớp lệnh, lô chẵn 100 cổ phiếu, tối đa 500.000 cổ phiếu mỗi lệnh; từ phiên sau có thêm lô lẻ và giao dịch thỏa thuận. Các mã chuyển sàn được tính vào VN-Index ngay từ ngày đầu. Sau chuyển giao, HoSE lo cổ phiếu, chứng chỉ quỹ, chứng quyền; HNX lo trái phiếu, phái sinh và UPCoM. Bạn có đang giữ mã nào trên HNX không? 👇\nNguồn: VnExpress, Dân trí. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#chungkhoan", "#HoSE", "#HNX", "#tintuc"],
+  "sources": [
+    { "name": "VnExpress", "title": "Cổ phiếu HNX chuyển sang HoSE sẽ có biên độ 7%", "url": "https://vnexpress.net/co-phieu-hnx-chuyen-sang-hose-se-co-bien-do-7-5155186.html", "date": "11/12/2026" },
+    { "name": "Dân trí", "title": "Gần 300 cổ phiếu HNX sang HoSE từ 28/12: Những thay đổi nhà đầu tư cần biết", "url": "https://dantri.com.vn/kinh-doanh/gan-300-co-phieu-hnx-sang-hose-tu-2812-nhung-thay-doi-nha-dau-tu-can-biet-20261211213749278.htm", "date": "11/12/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Gần 300 cổ phiếu sắp đổi sàn", "voice": "Gần ba trăm cổ phiếu sắp đổi sàn giao dịch." },
+    { "type": "stat", "label": "Cổ phiếu HNX chuyển sang HoSE từ", "value": "28/12", "note": "Gần 300 mã", "voice": "Từ ngày hai mươi tám tháng mười hai, gần ba trăm cổ phiếu đang niêm yết trên sàn Hà Nội sẽ chuyển sang sàn Thành phố Hồ Chí Minh." },
+    { "type": "chart", "heading": "Biên độ giá mỗi phiên", "bars": [ { "label": "HNX (cũ)", "value": 10 }, { "label": "HoSE (mới)", "value": 7 } ], "unit": "%", "voice": "Biên độ giá mỗi phiên giảm từ cộng trừ mười phần trăm xuống cộng trừ bảy phần trăm. Giá tham chiếu mười nghìn thì trần là mười nghìn bảy, sàn là chín nghìn ba." },
+    { "type": "points", "heading": "Phiên đầu tiên 28/12", "items": ["Chỉ khớp lệnh, lô chẵn 100 cổ phiếu", "Tối đa 500.000 cổ phiếu mỗi lệnh", "Được tính vào VN-Index ngay"], "voice": "Phiên đầu chỉ khớp lệnh lô chẵn một trăm cổ phiếu, tối đa năm trăm nghìn cổ phiếu mỗi lệnh. Các mã được tính vào VN-Index ngay từ ngày đầu." },
+    { "type": "points", "heading": "Bạn nên lưu ý", "items": ["Biên độ hẹp hơn: ±7%", "Từ phiên sau có lô lẻ, thỏa thuận", "HNX còn trái phiếu, phái sinh, UPCoM"], "voice": "Nếu đang giữ cổ phiếu trên sàn Hà Nội, hãy lưu ý biên độ hẹp hơn. Từ phiên sau sẽ có lô lẻ và giao dịch thỏa thuận. Sàn Hà Nội sẽ tập trung vào trái phiếu, phái sinh và UPCoM." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật tin kinh tế mười bảy giờ mỗi ngày." }
+  ]
+}

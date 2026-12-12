@@ -1,0 +1,17 @@
+{
+  "title": "Giá đầu vào giảm, nhiều hàng quán vẫn tăng giá",
+  "caption": "Từ đầu tháng 11, rau củ ở chợ giảm 15 – 50%, thịt heo giảm 10 – 15%, gà vịt giảm 5 – 10%. Dầu diesel còn 23.800 đồng/lít, giảm 6.440 đồng so với trước kỳ điều hành 1/11. CPI tháng 11 giảm 1,41% so với tháng 10 (Cục Thống kê), chủ yếu do xăng dầu. Vậy mà nhiều quán ăn ở TP.HCM vẫn tăng 5.000 – 10.000 đồng mỗi phần. Trong khi đó, một số nhà xe và ngành đường sắt đã bắt đầu giảm giá vé. Bữa trưa của bạn tháng này đắt hay rẻ hơn? 👇\nNguồn: VnExpress, Dân trí. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#giaca", "#CPI", "#chitieu", "#tintuc"],
+  "sources": [
+    { "name": "VnExpress", "title": "Giá đầu vào giảm, nhiều hàng quán vẫn tăng giá", "url": "https://vnexpress.net/gia-dau-vao-giam-nhieu-hang-quan-van-tang-gia-5154181.html", "date": "12/12/2026" },
+    { "name": "Dân trí", "title": "Giá dầu diesel giảm 6.440 đồng/lít, doanh nghiệp vận tải rục rịch hạ giá", "url": "https://dantri.com.vn/kinh-doanh/gia-dau-diesel-giam-6440-donglit-doanh-nghiep-van-tai-ruc-rich-ha-gia-20261212082149225.htm", "date": "12/12/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Chợ rẻ đi, sao bữa trưa vẫn đắt?", "voice": "Đồ ở chợ rẻ đi, sao bữa trưa vẫn đắt lên?" },
+    { "type": "stat", "label": "CPI tháng 11 so với tháng 10", "value": "-1,41", "unit": "%", "note": "Theo Cục Thống kê, chủ yếu do xăng dầu giảm", "voice": "Chỉ số giá tiêu dùng tháng mười một giảm một phẩy bốn mốt phần trăm so với tháng trước, chủ yếu nhờ xăng dầu giảm." },
+    { "type": "points", "heading": "Đầu vào giảm mạnh", "items": ["Rau củ giảm 15–50%", "Thịt heo giảm 10–15%", "Diesel giảm 6.440 đồng/lít"], "voice": "Từ đầu tháng mười một, rau củ giảm mười lăm đến năm mươi phần trăm, thịt heo giảm mười đến mười lăm phần trăm. Dầu diesel giảm sáu nghìn bốn trăm bốn mươi đồng một lít." },
+    { "type": "points", "heading": "Nhưng hàng quán thì sao?", "items": ["Nhiều quán tăng 5.000–10.000 đồng/phần", "Một số nhà xe giảm giá vé", "Đường sắt giảm vé 10–40% đến 30/12"], "voice": "Thế nhưng nhiều quán ăn ở Thành phố Hồ Chí Minh vẫn tăng năm đến mười nghìn đồng một phần. Ngược lại, một số nhà xe và ngành đường sắt đã giảm giá vé." },
+    { "type": "points", "heading": "Bạn nên lưu ý", "items": ["So sánh giá trước khi chọn quán", "Theo dõi giá vé xe, tàu dịp cuối năm", "Lên kế hoạch chi tiêu Tết sớm"], "voice": "Bạn nên so sánh giá trước khi chọn quán, theo dõi giá vé xe và tàu dịp cuối năm, và lên kế hoạch chi tiêu Tết sớm." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật tin kinh tế mười bảy giờ mỗi ngày." }
+  ]
+}
