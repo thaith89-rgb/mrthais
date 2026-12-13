@@ -1,0 +1,17 @@
+{
+  "title": "Người Việt gửi ngân hàng hơn 11,6 triệu tỷ đồng",
+  "caption": "Theo số liệu Ngân hàng Nhà nước, đến cuối tháng 9/2026 tiền gửi của dân cư tại ngân hàng đạt khoảng 11,61 triệu tỷ đồng. Riêng quý III tăng khoảng 543.400 tỷ (gần 4,9%), riêng tháng 9 tăng khoảng 178.000 tỷ; so với cuối năm 2025 tăng khoảng 12,35%. Tiền gửi của các tổ chức khoảng 6,48 triệu tỷ – dân cư gửi gần gấp đôi. Lý do chính: lãi suất huy động vẫn ở mức cao. Bạn đang giữ tiền nhàn rỗi ở đâu? 👇\nNguồn: Dân trí, Thanh Niên (số liệu NHNN). Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#taichinh", "#nganhang", "#tietkiem", "#tintuc"],
+  "sources": [
+    { "name": "Dân trí", "title": "Tiền gửi dân cư vượt 11,6 triệu tỷ đồng, tăng hơn 543.000 tỷ trong quý III", "url": "https://dantri.com.vn/kinh-doanh/tien-gui-dan-cu-vuot-116-trieu-ty-dong-tang-hon-543000-ty-trong-quy-iii-20261212150744244.htm", "date": "12/12/2026" },
+    { "name": "Thanh Niên", "title": "Lãi suất vẫn hút dòng tiền vào ngân hàng", "url": "https://thanhnien.vn/lai-suat-van-hut-dong-tien-vao-ngan-hang-185261211210114455.htm", "date": "12/12/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Người Việt đang gửi ngân hàng bao nhiêu tiền?", "voice": "Người Việt đang gửi ngân hàng bao nhiêu tiền?" },
+    { "type": "stat", "label": "Tiền gửi dân cư (cuối tháng 9/2026)", "value": "11,61", "unit": "triệu tỷ đồng", "change": "+12,35% từ đầu năm", "note": "Số liệu Ngân hàng Nhà nước", "voice": "Theo Ngân hàng Nhà nước, đến cuối tháng chín, tiền gửi của dân cư đạt khoảng mười một phẩy sáu triệu tỷ đồng, tăng hơn mười hai phần trăm so với đầu năm." },
+    { "type": "chart", "heading": "Tiền gửi dân cư (triệu tỷ đồng)", "bars": [ { "label": "Cuối T6", "value": 11.07 }, { "label": "Cuối T7", "value": 11.22 }, { "label": "Cuối T8", "value": 11.43 }, { "label": "Cuối T9", "value": 11.61 } ], "unit": "triệu tỷ đồng", "voice": "Chỉ trong quý ba, tiền gửi tăng thêm khoảng năm trăm bốn mươi ba nghìn tỷ đồng, riêng tháng chín tăng gần một trăm tám mươi nghìn tỷ." },
+    { "type": "points", "heading": "Vì sao tiền vẫn chảy vào ngân hàng?", "items": ["Lãi suất huy động vẫn ở mức cao", "Dân cư gửi gần gấp đôi doanh nghiệp", "Tiền nhàn rỗi ưu tiên kênh an toàn"], "voice": "Lãi suất huy động còn cao nên tiền nhàn rỗi tiếp tục chảy vào ngân hàng. Dân cư gửi gần gấp đôi khối tổ chức, khoảng sáu phẩy năm triệu tỷ." },
+    { "type": "points", "heading": "Bạn nên lưu ý", "items": ["Lãi suất khác nhau theo kỳ hạn, kênh gửi", "Chỉ gửi tại tổ chức tín dụng được cấp phép", "Cảnh giác lời mời lãi cao trên mạng"], "voice": "Lãi suất khác nhau tùy kỳ hạn và kênh gửi. Hãy chỉ gửi tiền tại tổ chức tín dụng được cấp phép, và cảnh giác với lời mời lãi cao trên mạng xã hội." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật tin kinh tế mười bảy giờ mỗi ngày." }
+  ]
+}

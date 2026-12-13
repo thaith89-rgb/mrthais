@@ -1,0 +1,17 @@
+{
+  "title": "Giá diesel Việt Nam thấp hơn nhiều nước láng giềng",
+  "caption": "Sau kỳ điều hành 10/12, dầu diesel giảm 980 đồng, còn khoảng 23.800 đồng/lít – giảm 7 kỳ liên tiếp từ đầu tháng 11 và thấp hơn gần 47% so với đỉnh 44.780 đồng ngày 3/4. Quy đổi theo Dân trí, diesel ở Lào khoảng 35.200, Thái Lan 30.100, Campuchia 29.600, Trung Quốc 29.600 đồng/lít. Xăng thì tăng nhẹ: E5 RON92 khoảng 17.920, E10 RON95-III khoảng 18.730 đồng/lít. Bạn có thấy chi phí đi lại, vận chuyển dễ thở hơn chưa? 👇\nNguồn: Dân trí, Báo Đầu tư (giá nước ngoài là số quy đổi). Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#giaxang", "#xangdau", "#diesel", "#tintuc"],
+  "sources": [
+    { "name": "Dân trí", "title": "Giá dầu diesel Việt Nam thấp hơn nhiều nước, chênh cả chục nghìn đồng/lít", "url": "https://dantri.com.vn/kinh-doanh/gia-dau-diesel-viet-nam-thap-hon-nhieu-nuoc-chenh-ca-chuc-nghin-donglit-20261213150136094.htm", "date": "13/12/2026" },
+    { "name": "Báo Đầu tư", "title": "Giá xăng tăng nhẹ, dầu điêzen giảm gần 1.000 đồng/lít", "url": "https://baodautu.vn/gia-xang-tang-nhe-dau-diezen-giam-gan-1000-donglit-d757726.html", "date": "10/12/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Dầu diesel ở Việt Nam rẻ hơn Lào 11.000 đồng?", "voice": "Dầu diesel ở Việt Nam đang rẻ hơn Lào hơn mười một nghìn đồng một lít?" },
+    { "type": "stat", "label": "Diesel sau kỳ điều hành 10/12", "value": "23.800", "unit": "đồng/lít", "change": "-980 đồng", "note": "Giảm 7 kỳ liên tiếp từ 1/11", "voice": "Sau kỳ điều hành ngày mười tháng mười hai, diesel giảm chín trăm tám mươi đồng, còn khoảng hai mươi ba nghìn tám trăm đồng một lít." },
+    { "type": "chart", "heading": "Giá diesel quy đổi (nghìn đồng/lít)", "bars": [ { "label": "Lào", "value": 35.2 }, { "label": "Thái Lan", "value": 30.1 }, { "label": "Campuchia", "value": 29.6 }, { "label": "Trung Quốc", "value": 29.6 }, { "label": "Việt Nam", "value": 23.8 } ], "unit": "nghìn đồng/lít", "voice": "Quy đổi ra tiền Việt, diesel ở Lào khoảng ba mươi lăm nghìn, Thái Lan ba mươi nghìn, Campuchia và Trung Quốc gần ba mươi nghìn đồng một lít." },
+    { "type": "points", "heading": "Vì sao đáng chú ý?", "items": ["Thấp hơn gần 47% so với đỉnh 3/4", "Diesel là nhiên liệu chính của xe tải", "Chi phí vận chuyển có thể dễ thở hơn"], "voice": "So với đỉnh hơn bốn mươi tư nghìn hồi tháng tư, diesel đã giảm gần một nửa. Đây là nhiên liệu chính của xe tải, nên chi phí vận chuyển có thể nhẹ hơn." },
+    { "type": "points", "heading": "Bạn nên lưu ý", "items": ["Xăng kỳ này lại tăng nhẹ", "Giá điều chỉnh mỗi tuần theo thế giới", "Giá nước ngoài là số quy đổi"], "voice": "Tuy vậy, xăng kỳ này lại tăng nhẹ. Giá được điều chỉnh hằng tuần theo thị trường thế giới, và giá các nước chỉ là số quy đổi để tham khảo." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật tin kinh tế mười bảy giờ mỗi ngày." }
+  ]
+}
