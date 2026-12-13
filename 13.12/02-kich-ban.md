@@ -63,16 +63,16 @@ Nguồn: Dân trí – "Giá dầu diesel Việt Nam thấp hơn nhiều nước
 Lời đọc: Vé máy bay hai mươi tám Tết về Thanh Hóa đã hết sạch?
 
 **Cảnh 2 (stat)** – Chữ: Chuyến bay dịp cao điểm Tết 2027: 41.000+ chuyến (+21%) – Gần 9 triệu ghế  
-Lời đọc: Dịp Tết năm nay các hãng bay hơn bốn mươi mốt nghìn chuyến, gần chín triệu ghế, tăng hai mươi mốt phần trăm. Nhưng chặng Thành phố Hồ Chí Minh về Thanh Hóa đã hết vé từ hai mươi sáu đến hai mươi tám Tết.
+Lời đọc: Tết này các hãng bay hơn bốn mươi mốt nghìn chuyến, tăng hai mươi mốt phần trăm. Nhưng chặng Sài Gòn về Thanh Hóa đã hết vé từ hai mươi sáu đến hai mươi tám Tết.
 
 **Cảnh 3 (chart)** – Chữ: Số ghế tăng thêm so với Tết trước (%): Toàn mạng 21, Về Thanh Hóa, Vinh, Huế (tối đa) 13  
-Lời đọc: Các chặng về Thanh Hóa, Vinh, Huế, Hải Phòng chỉ tăng sáu đến mười ba phần trăm số ghế, thấp hơn nhiều so với toàn mạng.
+Lời đọc: Các chặng về Thanh Hóa, Vinh, Huế, Hải Phòng chỉ tăng sáu đến mười ba phần trăm số ghế.
 
 **Cảnh 4 (points)** – Chữ: Khách đang xoay xở thế nào?: Bay ra Hà Nội 3,3–3,5 triệu/chiều / Rồi đi xe khách thêm 3–4 tiếng / Hoặc bay 29 Tết, 3,6–5,8 triệu  
-Lời đọc: Nhiều người chọn bay ra Hà Nội khoảng ba triệu rưỡi một chiều rồi đi xe khách thêm ba, bốn tiếng. Hoặc bay ngày hai mươi chín Tết, khoảng ba phẩy sáu đến năm phẩy tám triệu.
+Lời đọc: Nhiều người bay ra Hà Nội khoảng ba triệu rưỡi một chiều rồi đi xe khách thêm ba, bốn tiếng. Hoặc bay ngày hai mươi chín Tết, giá từ ba phẩy sáu triệu.
 
 **Cảnh 5 (points)** – Chữ: Bạn nên lưu ý: Giá trần phổ thông cơ bản: 3,4 triệu / Hạng vé cao hơn không bị khống chế / Xe khách Tết có thể tăng 40–60%  
-Lời đọc: Giá trần chỉ áp cho hạng phổ thông cơ bản, ba phẩy bốn triệu chưa gồm thuế phí. Hạng cao hơn không bị khống chế. Và giá xe khách Tết có thể tăng bốn mươi đến sáu mươi phần trăm.
+Lời đọc: Giá trần ba phẩy bốn triệu chỉ áp cho hạng phổ thông cơ bản, hạng cao hơn không bị khống chế. Xe khách Tết cũng có thể tăng bốn mươi đến sáu mươi phần trăm.
 
 **Cảnh 6 (cta)** – Chữ: Theo dõi để cập nhật 17h mỗi ngày + nguồn + miễn trừ  
 Lời đọc: Theo dõi kênh để cập nhật tin kinh tế mười bảy giờ mỗi ngày.

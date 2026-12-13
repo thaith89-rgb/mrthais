@@ -1,17 +1,82 @@
 {
   "title": "Vé máy bay 28 Tết về Thanh Hóa, Vinh đã hết chỗ",
   "caption": "Chặng TP.HCM – Thanh Hóa đã hết vé các ngày 26–28 Tết (2–4/2/2027); ngày 29 Tết còn vé khoảng 3,6–5,8 triệu đồng/chiều. Nhiều gia đình tính bay ra Hà Nội (khoảng 3,3–3,5 triệu/chiều) rồi đi xe khách – tiết kiệm được tiền nhưng mất thêm 3–4 tiếng, và giá xe khách Tết có thể tăng 40–60%. Cục Hàng không cho biết dịp Tết có hơn 41.000 chuyến, gần 9 triệu ghế (+21%), nhưng các chặng về Thanh Hóa, Vinh, Huế, Hải Phòng chỉ tăng 6–13% số ghế. Giá trần hạng phổ thông cơ bản là 3,4 triệu/chiều (chưa VAT, phí); hạng cao hơn không bị khống chế. Bạn đã mua vé về quê chưa? 👇\nNguồn: Dân trí, VietnamPlus, Tuổi Trẻ. Thông tin tham khảo, không phải lời khuyên đầu tư.",
-  "hashtags": ["#kinhte", "#vemaybay", "#tet2027", "#vetet", "#tintuc"],
+  "hashtags": [
+    "#kinhte",
+    "#vemaybay",
+    "#tet2027",
+    "#vetet",
+    "#tintuc"
+  ],
   "sources": [
-    { "name": "Dân trí", "title": "Vé máy bay 28 Tết về Thanh Hóa, Vinh hết chỗ, khách tính đi vòng ra Hà Nội", "url": "https://dantri.com.vn/kinh-doanh/ve-may-bay-28-tet-ve-thanh-hoa-vinh-het-cho-khach-tinh-di-vong-ra-ha-noi-20261213120128254.htm", "date": "13/12/2026" },
-    { "name": "VietnamPlus", "title": "Hơn 41.000 chuyến bay dịp cao điểm Tết Nguyên đán 2027, tăng cường bay đêm", "url": "https://www.vietnamplus.vn/hon-41000-chuyen-bay-dip-cao-diem-tet-nguyen-dan-2027-tang-cuong-bay-dem-post1152386.vnp", "date": "12/2026" }
+    {
+      "name": "Dân trí",
+      "title": "Vé máy bay 28 Tết về Thanh Hóa, Vinh hết chỗ, khách tính đi vòng ra Hà Nội",
+      "url": "https://dantri.com.vn/kinh-doanh/ve-may-bay-28-tet-ve-thanh-hoa-vinh-het-cho-khach-tinh-di-vong-ra-ha-noi-20261213120128254.htm",
+      "date": "13/12/2026"
+    },
+    {
+      "name": "VietnamPlus",
+      "title": "Hơn 41.000 chuyến bay dịp cao điểm Tết Nguyên đán 2027, tăng cường bay đêm",
+      "url": "https://www.vietnamplus.vn/hon-41000-chuyen-bay-dip-cao-diem-tet-nguyen-dan-2027-tang-cuong-bay-dem-post1152386.vnp",
+      "date": "12/2026"
+    }
   ],
   "scenes": [
-    { "type": "hook", "text": "Vé 28 Tết về Thanh Hóa đã hết sạch?", "voice": "Vé máy bay hai mươi tám Tết về Thanh Hóa đã hết sạch?" },
-    { "type": "stat", "label": "Chuyến bay dịp cao điểm Tết 2027", "value": "41.000+", "unit": "chuyến", "change": "+21%", "note": "Gần 9 triệu ghế", "voice": "Dịp Tết năm nay các hãng bay hơn bốn mươi mốt nghìn chuyến, gần chín triệu ghế, tăng hai mươi mốt phần trăm. Nhưng chặng Thành phố Hồ Chí Minh về Thanh Hóa đã hết vé từ hai mươi sáu đến hai mươi tám Tết." },
-    { "type": "chart", "heading": "Số ghế tăng thêm so với Tết trước (%)", "bars": [ { "label": "Toàn mạng", "value": 21 }, { "label": "Về Thanh Hóa, Vinh, Huế (tối đa)", "value": 13 } ], "unit": "%", "voice": "Các chặng về Thanh Hóa, Vinh, Huế, Hải Phòng chỉ tăng sáu đến mười ba phần trăm số ghế, thấp hơn nhiều so với toàn mạng." },
-    { "type": "points", "heading": "Khách đang xoay xở thế nào?", "items": ["Bay ra Hà Nội 3,3–3,5 triệu/chiều", "Rồi đi xe khách thêm 3–4 tiếng", "Hoặc bay 29 Tết, 3,6–5,8 triệu"], "voice": "Nhiều người chọn bay ra Hà Nội khoảng ba triệu rưỡi một chiều rồi đi xe khách thêm ba, bốn tiếng. Hoặc bay ngày hai mươi chín Tết, khoảng ba phẩy sáu đến năm phẩy tám triệu." },
-    { "type": "points", "heading": "Bạn nên lưu ý", "items": ["Giá trần phổ thông cơ bản: 3,4 triệu", "Hạng vé cao hơn không bị khống chế", "Xe khách Tết có thể tăng 40–60%"], "voice": "Giá trần chỉ áp cho hạng phổ thông cơ bản, ba phẩy bốn triệu chưa gồm thuế phí. Hạng cao hơn không bị khống chế. Và giá xe khách Tết có thể tăng bốn mươi đến sáu mươi phần trăm." },
-    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật tin kinh tế mười bảy giờ mỗi ngày." }
+    {
+      "type": "hook",
+      "text": "Vé 28 Tết về Thanh Hóa đã hết sạch?",
+      "voice": "Vé máy bay hai mươi tám Tết về Thanh Hóa đã hết sạch?"
+    },
+    {
+      "type": "stat",
+      "label": "Chuyến bay dịp cao điểm Tết 2027",
+      "value": "41.000+",
+      "unit": "chuyến",
+      "change": "+21%",
+      "note": "Gần 9 triệu ghế",
+      "voice": "Tết này các hãng bay hơn bốn mươi mốt nghìn chuyến, tăng hai mươi mốt phần trăm. Nhưng chặng Sài Gòn về Thanh Hóa đã hết vé từ hai mươi sáu đến hai mươi tám Tết."
+    },
+    {
+      "type": "chart",
+      "heading": "Số ghế tăng thêm so với Tết trước (%)",
+      "bars": [
+        {
+          "label": "Toàn mạng",
+          "value": 21
+        },
+        {
+          "label": "Về Thanh Hóa, Vinh, Huế (tối đa)",
+          "value": 13
+        }
+      ],
+      "unit": "%",
+      "voice": "Các chặng về Thanh Hóa, Vinh, Huế, Hải Phòng chỉ tăng sáu đến mười ba phần trăm số ghế."
+    },
+    {
+      "type": "points",
+      "heading": "Khách đang xoay xở thế nào?",
+      "items": [
+        "Bay ra Hà Nội 3,3–3,5 triệu/chiều",
+        "Rồi đi xe khách thêm 3–4 tiếng",
+        "Hoặc bay 29 Tết, 3,6–5,8 triệu"
+      ],
+      "voice": "Nhiều người bay ra Hà Nội khoảng ba triệu rưỡi một chiều rồi đi xe khách thêm ba, bốn tiếng. Hoặc bay ngày hai mươi chín Tết, giá từ ba phẩy sáu triệu."
+    },
+    {
+      "type": "points",
+      "heading": "Bạn nên lưu ý",
+      "items": [
+        "Giá trần phổ thông cơ bản: 3,4 triệu",
+        "Hạng vé cao hơn không bị khống chế",
+        "Xe khách Tết có thể tăng 40–60%"
+      ],
+      "voice": "Giá trần ba phẩy bốn triệu chỉ áp cho hạng phổ thông cơ bản, hạng cao hơn không bị khống chế. Xe khách Tết cũng có thể tăng bốn mươi đến sáu mươi phần trăm."
+    },
+    {
+      "type": "cta",
+      "text": "Theo dõi để cập nhật 17h mỗi ngày",
+      "voice": "Theo dõi kênh để cập nhật tin kinh tế mười bảy giờ mỗi ngày."
+    }
   ]
 }
