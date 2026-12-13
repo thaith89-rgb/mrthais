@@ -1,0 +1,17 @@
+{
+  "title": "Mỹ dự kiến ký thỏa thuận thương mại với Việt Nam tuần tới",
+  "caption": "Theo Nhà Trắng, Mỹ dự kiến ký thỏa thuận thương mại với Việt Nam trong dịp hội nghị G20 tại Miami tuần tới (có thể vào thứ Hai 14/12 giờ Mỹ). Chi tiết chưa được công bố. Theo khuôn khổ hai bên công bố tháng 10/2025, Mỹ duy trì thuế đối ứng 20% với hàng Việt Nam, một số sản phẩm có thể hưởng 0%; Việt Nam mở thị trường ưu đãi cho gần như toàn bộ hàng công nghiệp, nông nghiệp Mỹ. Bộ Công Thương cho rằng kết quả đàm phán là căn cứ để Mỹ cân nhắc mức thấp hơn mức bổ sung tối đa 35% đang đề xuất trong điều tra Mục 301. Bạn nghĩ hàng Việt sang Mỹ sẽ thuận lợi hơn? 👇\nNguồn: VnExpress, Tiền Phong. Thông tin tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": ["#kinhte", "#xuatkhau", "#thuongmai", "#VietNamMy", "#tintuc"],
+  "sources": [
+    { "name": "VnExpress", "title": "Mỹ dự kiến ký thỏa thuận thương mại với Việt Nam tuần tới", "url": "https://vnexpress.net/my-du-kien-ky-thoa-thuan-thuong-mai-voi-viet-nam-tuan-toi-5155561.html", "date": "13/12/2026" },
+    { "name": "Tiền Phong", "title": "Nhà Trắng: Mỹ dự kiến ký thỏa thuận thương mại với Việt Nam tại hội nghị thượng đỉnh G20", "url": "https://tienphong.vn/nha-trang-my-du-kien-ky-thoa-thuan-thuong-mai-voi-viet-nam-tai-hoi-nghi-thuong-dinh-g20-post1902611.tpo", "date": "13/12/2026" }
+  ],
+  "scenes": [
+    { "type": "hook", "text": "Việt – Mỹ sắp ký thỏa thuận thương mại?", "voice": "Việt Nam và Mỹ sắp ký thỏa thuận thương mại?" },
+    { "type": "stat", "label": "Thuế đối ứng Mỹ áp với hàng Việt", "value": "20", "unit": "%", "note": "Một số sản phẩm có thể hưởng 0%", "voice": "Nhà Trắng cho biết thỏa thuận dự kiến được ký tuần tới, tại hội nghị G20 ở Miami. Theo khuôn khổ đã công bố, Mỹ giữ thuế đối ứng hai mươi phần trăm, một số mặt hàng có thể về không." },
+    { "type": "points", "heading": "Hai bên cam kết gì?", "items": ["Việt Nam mở cửa cho hầu hết hàng Mỹ", "Gỡ rào cản phi thuế quan", "Thương mại số, dịch vụ, đầu tư"], "voice": "Việt Nam sẽ mở thị trường ưu đãi cho gần như toàn bộ hàng công nghiệp và nông nghiệp của Mỹ, cùng xử lý rào cản phi thuế quan, thương mại số và đầu tư." },
+    { "type": "chart", "heading": "Mức thuế đang được bàn (%)", "bars": [ { "label": "Thuế đối ứng hiện nay", "value": 20 }, { "label": "Đề xuất bổ sung tối đa (Mục 301)", "value": 35 } ], "unit": "%", "voice": "Mỹ còn đề xuất mức bổ sung tối đa ba mươi lăm phần trăm trong một cuộc điều tra. Bộ Công Thương kỳ vọng thỏa thuận giúp Mỹ cân nhắc mức thấp hơn." },
+    { "type": "points", "heading": "Bạn nên lưu ý", "items": ["Chi tiết thỏa thuận chưa công bố", "Chờ thông tin chính thức sau lễ ký", "Người làm xuất khẩu nên theo dõi sát"], "voice": "Chi tiết thỏa thuận vẫn chưa được công bố. Nếu bạn làm trong ngành xuất khẩu, hãy chờ thông tin chính thức sau lễ ký." },
+    { "type": "cta", "text": "Theo dõi để cập nhật 17h mỗi ngày", "voice": "Theo dõi kênh để cập nhật tin kinh tế mười bảy giờ mỗi ngày." }
+  ]
+}
